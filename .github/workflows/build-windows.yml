@@ -1,0 +1,52 @@
+name: Build Windows exe
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: |
+            requirements*.txt
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements-build.txt -r requirements-dev.txt
+
+      - name: Validate route data
+        run: python -m poe2_overlay --validate
+
+      - name: Run tests
+        run: python -m pytest -q
+
+      - name: Build exe
+        run: python tools/build_exe.py
+
+      - name: Smoke test exe (headless replay)
+        shell: pwsh
+        run: |
+          $p = Start-Process -FilePath dist\PoE2LevelingOverlay\PoE2LevelingOverlay.exe `
+            -ArgumentList '--replay','samples\campaign-en.log','--headless','--interval','0','--settings',"$env:RUNNER_TEMP\smoke.json" `
+            -Wait -PassThru
+          if ($p.ExitCode -ne 0) { throw "exe exited with $($p.ExitCode)" }
+          $s = Get-Content "$env:RUNNER_TEMP\smoke.json" -Raw | ConvertFrom-Json
+          if ($s.progress.cursor -lt 130) { throw "replay did not reach the end of the route (cursor=$($s.progress.cursor))" }
+          Write-Host "replay reached step $($s.progress.cursor)"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: PoE2LevelingOverlay-windows
+          path: dist/PoE2LevelingOverlay/
+          if-no-files-found: error

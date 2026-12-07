@@ -2,7 +2,7 @@
 
 Exercises the live-tail path end to end:
 
-    python tools/simulate_client_log.py samples/act1-act2-zh-tw.log %TEMP%\\Client.txt --speed 60
+    python tools/simulate_client_log.py samples/campaign-zh-tw.log %TEMP%\\Client.txt --speed 60
     python -m poe2_overlay --log %TEMP%\\Client.txt
 """
 

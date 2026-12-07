@@ -4,10 +4,22 @@ from __future__ import annotations
 
 import json
 import os
+import sys
 from dataclasses import dataclass, field
 from typing import Optional
 
-DATA_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data")
+
+def _default_data_dir() -> str:
+    if getattr(sys, "frozen", False):
+        # A data folder next to the exe overrides the bundled copy, so route edits need no rebuild.
+        beside = os.path.join(os.path.dirname(sys.executable), "data")
+        if os.path.isfile(os.path.join(beside, "route.json")):
+            return beside
+        return os.path.join(getattr(sys, "_MEIPASS", os.path.dirname(sys.executable)), "data")
+    return os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data")
+
+
+DATA_DIR = _default_data_dir()
 
 
 @dataclass
@@ -66,6 +78,12 @@ class GuideData:
     steps: list[Step]
     classes: dict[str, ClassLayer]
     name_index: dict[str, str]
+    acts: dict[int, str] = field(default_factory=dict)
+
+    def act_label(self, act: Optional[int]) -> str:
+        if act is None:
+            return ""
+        return self.acts.get(act, f"第 {act} 章")
 
     def zone(self, area_id: Optional[str]) -> Optional[Zone]:
         if not area_id:
@@ -121,7 +139,8 @@ def load(data_dir: str = DATA_DIR) -> GuideData:
                                            tips=cj.get("tips", {}))
 
     return GuideData(version=rj.get("version", ""), game_version=rj.get("game_version", ""),
-                     zones=zones, steps=steps, classes=classes, name_index=name_index)
+                     zones=zones, steps=steps, classes=classes, name_index=name_index,
+                     acts={int(k): v for k, v in rj.get("acts", {}).items()})
 
 
 def validate(data: GuideData) -> list[str]:

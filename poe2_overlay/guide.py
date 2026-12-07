@@ -19,6 +19,7 @@ class View:
     area_id: Optional[str]
     zone_name: str
     act: Optional[int]
+    act_label: str
     is_town: bool
     area_level: Optional[int]
     char_level: Optional[int]
@@ -118,6 +119,13 @@ class GuideState:
                 return True
         return False
 
+    def jump_to_step(self, step_id: str) -> bool:
+        for j, s in enumerate(self.data.steps):
+            if s.id == step_id:
+                self.cursor = j
+                return True
+        return False
+
     def step_forward(self) -> None:
         self.cursor = min(self.cursor + 1, len(self.data.steps) - 1)
 
@@ -135,10 +143,12 @@ class GuideState:
         on_route = step is not None and (self.area_id is None or step.area == self.area_id)
         next_zone = self.data.zone(step.next) if step and step.next else None
         layer = self.data.classes.get(self.class_id) if self.class_id else None
+        act = zone.act if zone else (step.act if step else None)
         return View(
             area_id=self.area_id,
             zone_name=zone.name(self.lang) if zone else (self.area_id or "等待進入區域…"),
-            act=zone.act if zone else (step.act if step else None),
+            act=act,
+            act_label=self.data.act_label(act),
             is_town=bool(zone and zone.town),
             area_level=self.area_level,
             char_level=self.char_level,
@@ -158,7 +168,7 @@ class GuideState:
 def render_text(v: View) -> str:
     """Plain-text rendering, used by headless mode and tests."""
     out = []
-    head = f"[第{v.act}章] {v.zone_name}" if v.act else v.zone_name
+    head = f"[{v.act_label}] {v.zone_name}" if v.act_label else v.zone_name
     if v.area_level is not None:
         head += f"  區域等級 {v.area_level}"
     if v.char_level is not None:

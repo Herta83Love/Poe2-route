@@ -1,4 +1,4 @@
-# PoE2 練功導覽覆蓋層（原型）
+# PoE2 練功導覽覆蓋層
 
 《流亡黯道 2》劇情練功用的**唯讀**即時導覽。它只讀取遊戲的 `Client.txt` 記錄檔來判斷你目前在哪個區域，然後用一個置頂、半透明、滑鼠可穿透的小視窗顯示：
 
@@ -9,7 +9,25 @@
 
 **它不會**對遊戲送出任何按鍵或滑鼠輸入、不讀記憶體、不修改客戶端、不截圖、不連網。
 
-## 安裝與執行（Windows）
+## 下載執行檔（Windows，免安裝 Python）
+
+到 GitHub 的 **Actions → Build Windows exe** 打開最新一次成功的建置，下載 `PoE2LevelingOverlay-windows` artifact，解壓縮後執行 `PoE2LevelingOverlay.exe`。
+
+- 第一次執行如果找不到 `Client.txt`，會跳出視窗讓你選擇檔案（只讀取，不修改）。
+- 資料夾裡的 `data\` 是可編輯的路線資料；存在時會優先於 exe 內建的版本，改路線不必重新打包。
+- 單一檔案 exe 未經簽章，Windows SmartScreen 可能會警告，選「其他資訊 → 仍要執行」。
+- 命令列參數與 Python 版相同，例如 `PoE2LevelingOverlay.exe --unlocked`。
+
+### 自己打包
+
+```bat
+pip install -r requirements-build.txt
+python tools\build_exe.py
+```
+
+輸出在 `dist\PoE2LevelingOverlay\`（exe＋data＋samples＋說明），另有同內容的 `dist\PoE2LevelingOverlay.zip`。打包前會先跑 `--validate`，資料有錯就不會打包。
+
+## 用 Python 執行
 
 需要 Python 3.10 以上。
 
@@ -34,7 +52,7 @@ Steam 版通常在 `C:\Program Files (x86)\Steam\steamapps\common\Path of Exile 
 - 系統匣圖示右鍵選單：鎖定／解鎖、上一步／下一步、跳到目前區域的步驟、重設進度、職業提示、透明度、結束。
 - 解鎖後可直接拖曳視窗，右鍵也能開同一個選單。
 - 啟動時加 `--unlocked` 可以直接以解鎖狀態開啟。
-- 中途開始：`--start-area G2_6` 從泰坦之谷的步驟開始；或進入該區後選「跳到目前區域的步驟」。
+- 中途開始：`--start-area G2_6` 從該區域的第一個步驟開始，`--start-step a4-21` 從指定步驟開始；或進入該區後選「跳到目前區域的步驟」。
 - 職業提示：`--class monk`（可用：monk、ranger、sorceress、mercenary、warrior、witch）。
 
 進度、視窗位置與職業選擇會存到 `%APPDATA%\poe2-leveling-overlay\settings.json`。
@@ -42,14 +60,14 @@ Steam 版通常在 `C:\Program Files (x86)\Steam\steamapps\common\Path of Exile 
 ## 不開遊戲試玩（重播模式）
 
 ```bat
-python -m poe2_overlay --replay samples\act1-act2-zh-tw.log --speed 60 --class monk
-python -m poe2_overlay --replay samples\act1-act2-en.log --headless --interval 0
+python -m poe2_overlay --replay samples\campaign-zh-tw.log --speed 60 --class monk
+python -m poe2_overlay --replay samples\campaign-en.log --headless --interval 0
 ```
 
 模擬遊戲即時寫入記錄檔（測試真正的監看路徑）：
 
 ```bat
-python tools\simulate_client_log.py samples\act1-act2-zh-tw.log %TEMP%\Client.txt --speed 60
+python tools\simulate_client_log.py samples\campaign-zh-tw.log %TEMP%\Client.txt --speed 60
 python -m poe2_overlay --log %TEMP%\Client.txt
 ```
 
@@ -91,13 +109,24 @@ python -m pytest -q
 python tools/make_sample_log.py   # 重新產生 samples/
 ```
 
+`.github/workflows/build-windows.yml` 會在 `windows-latest` 上檢查資料、跑測試、打包 exe、用 exe 重播完整劇情做煙霧測試，並上傳 artifact。
+
 ## 目前涵蓋範圍
 
-- 第 1 章：完整主線（28 步）＋主要選做獎勵
-- 第 2 章：完整主線（24 步）
-- 第 3 章之後：尚未建立
-- 職業提示：6 個職業的第 1 章重點（武僧較完整）
+0.5.x 劇情的完整主線，共 138 步、99 個區域：
 
-路線依 0.5.x 版本整理。**1.0 版於 2026-12-11 上線**（新增第 5、6 章並調整前期內容），上線後需要複查。
+| 段落 | 步驟 | 區域 |
+| --- | --- | --- |
+| 第 1 章 | 28 | 河岸 → 奧格姆宅第 |
+| 第 2 章 | 24 | 瓦斯提里郊區 → 無畏隊 |
+| 第 3 章 | 24 | 風沙沼澤 → 漆黑密室 |
+| 第 4 章 | 24 | 金司馬區 → 部族之心 |
+| 間歇 I／II／III | 36 | 依建議順序：瓦斯提里 → 庫萊亞山 → 瓦斯提里 → 奧格姆 |
+| 終局入口 | 2 | 金司馬區 → 高地神塔庇護所 |
+
+- 每一步都有主線待辦，重要的選做獎勵（天賦點、精魂、抗性、永久增益）列在「選做」。
+- 職業提示：6 個職業的第 1 章重點（武僧較完整），目前不再擴充。
+
+路線依 0.5.x 版本整理，資料檔有版本欄位。**1.0 版於 2026-12-11 上線**（新增第 5、6 章、間歇會被取代），上線後需要更新。
 
 資料來源與授權請見 [CREDITS.md](CREDITS.md)。

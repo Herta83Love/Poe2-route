@@ -5,6 +5,7 @@
 
 from __future__ import annotations
 
+import json
 import os
 import random
 import sys
@@ -46,6 +47,8 @@ class Writer:
 
 def build(lang: str, entered_fmt: str, char: str, cls: str, max_act: int, seed: int) -> list[str]:
     gd = guide_data.load()
+    with open(os.path.join(guide_data.DATA_DIR, "zones.json"), encoding="utf-8") as f:
+        raw_ids = {k.upper(): k for k in json.load(f)["zones"]}
     w = Writer(datetime(2026, 12, 7, 20, 0, 0), seed)
     w.emit("INFO", "***** LOG FILE OPENING *****")
     w.emit("INFO", "[HTTP2] User agent: PoE poe2_production Windows x64")
@@ -54,8 +57,8 @@ def build(lang: str, entered_fmt: str, char: str, cls: str, max_act: int, seed: 
         if step.act > max_act:
             break
         zone = gd.zones[step.area]
-        lvl = zone.level or (15 if step.act == 1 else 32)
-        w.enter(step.area, lvl, zone.name(lang), entered_fmt, dt=w.rng.randint(60, 240))
+        lvl = zone.level or {1: 15, 2: 32, 3: 44, 4: 53}.get(step.act, 64)
+        w.enter(raw_ids[step.area], lvl, zone.name(lang), entered_fmt, dt=w.rng.randint(60, 240))
         if i == 3:
             w.emit("INFO", ": Kalandra has joined the area.", 20)
             w.emit("INFO", ": Kalandra (Witch) is now level 9", 15)
@@ -68,6 +71,11 @@ def build(lang: str, entered_fmt: str, char: str, cls: str, max_act: int, seed: 
             town = gd.zones["G1_TOWN"]
             w.enter("G1_town", 15, town.name(lang), entered_fmt, dt=90)
             w.enter("G1_4", 4, zone.name(lang), entered_fmt, dt=40)
+        if step.id == "a3-18":
+            # optional side zone that is not a route step
+            vault = gd.zones["G3_9"]
+            w.enter("G3_9", vault.level, vault.name(lang), entered_fmt, dt=60)
+            w.enter("G3_town", 44, zone.name(lang), entered_fmt, dt=200)
     return w.lines
 
 
@@ -75,8 +83,8 @@ def main() -> None:
     out = os.path.join(ROOT, "samples")
     os.makedirs(out, exist_ok=True)
     variants = {
-        "act1-act2-en.log": build("en", ": You have entered {name}.", "Jackie", "Monk", 3, 1),
-        "act1-act2-zh-tw.log": build("zh-TW", ": 你已進入：{name}。", "Jackie", "武僧", 3, 2),
+        "campaign-en.log": build("en", ": You have entered {name}.", "Jackie", "Monk", 99, 1),
+        "campaign-zh-tw.log": build("zh-TW", ": 你已進入：{name}。", "Jackie", "武僧", 99, 2),
     }
     for fn, lines in variants.items():
         with open(os.path.join(out, fn), "w", encoding="utf-8", newline="\n") as f:

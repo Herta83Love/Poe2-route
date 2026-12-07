@@ -24,6 +24,7 @@ def build_arg_parser() -> argparse.ArgumentParser:
     p.add_argument("--headless", action="store_true", help="不開視窗，只在終端機印出")
     p.add_argument("--class", dest="class_id", help="職業提示層，如 monk / ranger / witch")
     p.add_argument("--start-area", help="從某區域的第一個步驟開始，如 G1_4")
+    p.add_argument("--start-step", help="從指定步驟 ID 開始，如 a4-21")
     p.add_argument("--reset", action="store_true", help="重設進度")
     p.add_argument("--unlocked", action="store_true", help="啟動時不鎖定（可拖曳）")
     p.add_argument("--settings", default=None, help="設定檔路徑")
@@ -50,7 +51,25 @@ def catch_up(state: GuideState, parser: LineParser, path: str, has_progress: boo
             state.jump_to_area(last_area.area_id)
 
 
+def _ensure_std_streams() -> None:
+    # A windowed (no-console) exe has no stdout/stderr; printing would raise.
+    for name in ("stdout", "stderr"):
+        if getattr(sys, name) is None:
+            setattr(sys, name, open(os.devnull, "w", encoding="utf-8"))
+
+
+def ask_for_client_txt() -> str | None:
+    from PySide6.QtWidgets import QApplication, QFileDialog, QMessageBox
+
+    app = QApplication.instance() or QApplication(sys.argv[:1])
+    QMessageBox.information(None, "PoE2 練功導覽",
+                            "找不到 Client.txt。\n請選擇遊戲資料夾裡的 logs\\Client.txt（只會讀取，不會修改）。")
+    path, _ = QFileDialog.getOpenFileName(None, "選擇 Client.txt", "", "Client.txt (Client.txt);;文字檔 (*.txt)")
+    return path or None
+
+
 def main(argv=None) -> int:
+    _ensure_std_streams()
     args = build_arg_parser().parse_args(argv)
     gd = guide_data.load(args.data_dir)
     problems = guide_data.validate(gd)
@@ -77,11 +96,18 @@ def main(argv=None) -> int:
         state.class_id = settings.class_id
     if args.start_area:
         state.jump_to_area(args.start_area)
+    if args.start_step and not state.jump_to_step(args.start_step):
+        print(f"找不到步驟 {args.start_step}", file=sys.stderr)
+        return 2
 
     parser = LineParser(settings.entered_patterns or None)
     log_path = None
     if not replay:
-        log_path = args.log or settings.client_txt or find_client_txt()
+        log_path = args.log or settings.client_txt
+        if not log_path or not os.path.isfile(log_path):
+            log_path = find_client_txt()
+        if (not log_path or not os.path.isfile(log_path)) and not args.headless:
+            log_path = ask_for_client_txt()
         if not log_path or not os.path.isfile(log_path):
             print("找不到 Client.txt，請用 --log 指定，例如：\n"
                   r'  --log "C:\Program Files (x86)\Grinding Gear Games\Path of Exile 2\logs\Client.txt"',
@@ -103,7 +129,7 @@ def main(argv=None) -> int:
     from PySide6.QtWidgets import QApplication
     from .overlay import OverlayWindow
 
-    app = QApplication(sys.argv[:1])
+    app = QApplication.instance() or QApplication(sys.argv[:1])
     app.setQuitOnLastWindowClosed(False)
     win = OverlayWindow(state, settings, save, parser, title_suffix="（重播）" if replay else "")
     win.show()

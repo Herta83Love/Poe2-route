@@ -40,7 +40,8 @@ def test_data_is_consistent():
     assert guide_data.validate(GD) == []
     act1 = {s.area for s in GD.steps if s.act == 1}
     assert {"G1_1", "G1_TOWN", "G1_15"} <= act1
-    assert any(s.act == 2 for s in GD.steps)
+    assert {s.act for s in GD.steps} == {1, 2, 3, 4, 5, 6}
+    assert GD.act_label(5) == "間歇"
 
 
 def test_route_advances_and_town_tasks():
@@ -73,7 +74,7 @@ def test_sell_trip_from_grelwood_keeps_red_vale_step():
 
 
 def test_full_replay_visits_every_step_in_order():
-    _, visited = _replay_all("act1-act2-en.log")
+    _, visited = _replay_all("campaign-en.log")
     assert visited == sorted(visited)
     assert set(visited) == set(range(len(GD.steps)))
 
@@ -134,10 +135,10 @@ def _replay_all(fn):
     return st, visited
 
 
-def test_full_replay_reaches_act3_both_languages():
-    for fn in ("act1-act2-en.log", "act1-act2-zh-tw.log"):
+def test_full_replay_reaches_endgame_both_languages():
+    for fn in ("campaign-en.log", "campaign-zh-tw.log"):
         st, _ = _replay_all(fn)
-        assert st.view().step.id == "a3-00", fn
+        assert st.view().step.id == "e-02", fn
         assert st.character == "Jackie"
 
 

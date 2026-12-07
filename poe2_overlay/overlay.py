@@ -27,7 +27,7 @@ def _e(s: str) -> str:
 def render_html(v: View) -> str:
     c = COLORS
     parts = []
-    act = f"第{v.act}章 · " if v.act else ""
+    act = f"{v.act_label} · " if v.act_label else ""
     meta = []
     if v.area_level is not None:
         meta.append(f"區域 Lv{v.area_level}")
