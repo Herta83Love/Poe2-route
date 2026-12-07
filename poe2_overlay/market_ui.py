@@ -5,6 +5,7 @@ from pathlib import Path
 from PySide6.QtCore import QTimer, Qt
 from PySide6.QtWidgets import QDialog, QFileDialog, QLabel, QPushButton, QVBoxLayout, QPlainTextEdit
 
+from .holdings import load_holdings, suggest
 from .market import Market, load_csv
 
 
@@ -14,6 +15,7 @@ class MarketWindow(QDialog):
         self.setWindowTitle("PoE2 市場觀察")
         self.resize(730, 420)
         self.path = None
+        self.stash_path = None
         self.signature = None
         self.alerted = set()
         self.new_summary = None
@@ -23,6 +25,9 @@ class MarketWindow(QDialog):
         button = QPushButton("選擇行情 CSV")
         button.clicked.connect(self.choose)
         box.addWidget(button)
+        stash_button = QPushButton('選擇持倉 CSV（選用）')
+        stash_button.clicked.connect(self.choose_stash)
+        box.addWidget(stash_button)
         self.body = QPlainTextEdit()
         self.body.setReadOnly(True)
         box.addWidget(self.body)
@@ -37,13 +42,27 @@ class MarketWindow(QDialog):
             self.signature = None
             self.refresh()
 
+    def choose_stash(self):
+        name, _ = QFileDialog.getOpenFileName(self, '選擇本機持倉', '', 'CSV (*.csv)')
+        if name:
+            self.stash_path = Path(name)
+            self.signature = None
+            self.refresh()
+
     def refresh(self):
         if self.path is None:
             return
         now = datetime.now(timezone.utc)
         try:
             info = self.path.stat()
-            key = (info.st_size, info.st_mtime_ns, int(now.timestamp()) // 60)
+            stash_info = None
+            if self.stash_path:
+                try:
+                    stat = self.stash_path.stat()
+                    stash_info = (stat.st_size, stat.st_mtime_ns)
+                except OSError:
+                    pass
+            key = (info.st_size, info.st_mtime_ns, stash_info, int(now.timestamp()) // 60)
             if key == self.signature:
                 return
             market = Market(load_csv(self.path))
@@ -69,6 +88,12 @@ class MarketWindow(QDialog):
             if not stale and side.startswith(("偏低", "偏高")) and alert_id not in self.alerted:
                 first_trades.append(f"{q.item}：{side}")
                 self.alerted.add(alert_id)
+        if self.stash_path is not None:
+            try:
+                output.insert(0, suggest(market, load_holdings(self.stash_path), now)
+                              + '\n持倉為手動匯入快照，交易後請更新。')
+            except (OSError, ValueError) as exc:
+                output.insert(0, f'持倉檔無法讀取：{exc}')
         self.body.setPlainText("\n\n".join(output) or "沒有可用的報價。")
         if first_trades and self.new_summary:
             self.new_summary("；".join(first_trades[:3]))
