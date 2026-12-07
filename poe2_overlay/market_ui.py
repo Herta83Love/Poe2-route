@@ -1,0 +1,75 @@
+"""Market window reads a user-selected local CSV only."""
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+from PySide6.QtCore import QTimer, Qt
+from PySide6.QtWidgets import QDialog, QFileDialog, QLabel, QPushButton, QVBoxLayout, QPlainTextEdit
+
+from .market import Market, load_csv
+
+
+class MarketWindow(QDialog):
+    def __init__(self, parent=None):
+        super().__init__(parent)
+        self.setWindowTitle("PoE2 市場觀察")
+        self.resize(730, 420)
+        self.path = None
+        self.signature = None
+        self.alerted = set()
+        self.new_summary = None
+        box = QVBoxLayout(self)
+        caption = QLabel("歷史訊號不是保證。只讀取本機 CSV，不會操作交易。")
+        box.addWidget(caption)
+        button = QPushButton("選擇行情 CSV")
+        button.clicked.connect(self.choose)
+        box.addWidget(button)
+        self.body = QPlainTextEdit()
+        self.body.setReadOnly(True)
+        box.addWidget(self.body)
+        self.timer = QTimer(self)
+        self.timer.timeout.connect(self.refresh)
+        self.timer.start(15_000)
+
+    def choose(self):
+        name, _ = QFileDialog.getOpenFileName(self, "選擇市場行情", "", "CSV (*.csv)")
+        if name:
+            self.path = Path(name)
+            self.signature = None
+            self.refresh()
+
+    def refresh(self):
+        if self.path is None:
+            return
+        now = datetime.now(timezone.utc)
+        try:
+            info = self.path.stat()
+            key = (info.st_size, info.st_mtime_ns, int(now.timestamp()) // 60)
+            if key == self.signature:
+                return
+            market = Market(load_csv(self.path))
+        except (OSError, ValueError) as exc:
+            self.body.setPlainText(f"無法讀取行情：{exc}")
+            return
+        output = []
+        first_trades = []
+        quotes = market.latest(now)
+        newest = max((q.start for q in quotes), default=None)
+        for q in quotes:
+            if q.start != newest:
+                continue
+            side, n, votes, mid = market.signal(q)
+            stale = now - q.observed > timedelta(hours=2)
+            if stale:
+                side = "行情過期・不提醒"
+            timestamp = q.observed.astimezone().strftime("%m/%d %H:%M %Z")
+            output.append(f"{q.league} D{q.day}  {q.item}  {q.price:g} {q.unit}  ·  {side}"
+                          f"\n　　報價 {timestamp}；歷史方向命中 {votes if votes else '—'}/{n}；"
+                          f"兩日變化中位數 {f'{mid:+.1%}' if mid is not None else '—'}")
+            alert_id = (q.league, q.day, q.item, q.unit, side)
+            if not stale and side.startswith(("偏低", "偏高")) and alert_id not in self.alerted:
+                first_trades.append(f"{q.item}：{side}")
+                self.alerted.add(alert_id)
+        self.body.setPlainText("\n\n".join(output) or "沒有可用的報價。")
+        if first_trades and self.new_summary:
+            self.new_summary("；".join(first_trades[:3]))
+        self.signature = key
