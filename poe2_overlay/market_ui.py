@@ -3,8 +3,9 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from PySide6.QtCore import QTimer, Qt
-from PySide6.QtWidgets import QDialog, QFileDialog, QLabel, QPushButton, QVBoxLayout, QPlainTextEdit
+from PySide6.QtWidgets import QDialog, QFileDialog, QLabel, QInputDialog, QMessageBox, QPushButton, QVBoxLayout, QPlainTextEdit
 
+from .public_stash import from_tab, load_public_csv
 from .holdings import load_holdings, suggest
 from .market import Market, load_csv
 
@@ -16,6 +17,7 @@ class MarketWindow(QDialog):
         self.resize(730, 420)
         self.path = None
         self.stash_path = None
+        self.public_scope = None
         self.signature = None
         self.alerted = set()
         self.new_summary = None
@@ -28,6 +30,9 @@ class MarketWindow(QDialog):
         stash_button = QPushButton('選擇持倉 CSV（選用）')
         stash_button.clicked.connect(self.choose_stash)
         box.addWidget(stash_button)
+        public_button = QPushButton('匯入公開倉庫分頁')
+        public_button.clicked.connect(self.choose_public)
+        box.addWidget(public_button)
         self.body = QPlainTextEdit()
         self.body.setReadOnly(True)
         box.addWidget(self.body)
@@ -46,8 +51,39 @@ class MarketWindow(QDialog):
         name, _ = QFileDialog.getOpenFileName(self, '選擇本機持倉', '', 'CSV (*.csv)')
         if name:
             self.stash_path = Path(name)
+            self.public_scope = None
             self.signature = None
             self.refresh()
+
+    def choose_public(self):
+        if self.path is None:
+            QMessageBox.information(self, '公開倉庫', '請先選擇市場行情 CSV。')
+            return
+        name, _ = QFileDialog.getOpenFileName(self, '選擇公開倉庫匯出檔', '', 'CSV (*.csv)')
+        if not name:
+            return
+        path = Path(name)
+        try:
+            rows = load_public_csv(path)
+            quotes = Market(load_csv(self.path)).latest()
+            scopes = sorted({(q.league, q.unit) for q in quotes})
+            if not scopes:
+                raise ValueError('行情檔沒有可用報價。')
+        except (OSError, ValueError) as exc:
+            QMessageBox.warning(self, '無法匯入', str(exc))
+            return
+        labels = [f'{i+1}. {league} / {unit}' for i, (league, unit) in enumerate(scopes)]
+        chosen, ok = QInputDialog.getItem(self, '確認匯出檔的賽季', '行情賽季 / 基準幣', labels, 0, False)
+        if not ok:
+            return
+        tab, ok = QInputDialog.getItem(self, '選擇公開分頁', '只使用這個分頁的項目',
+                                       sorted({row.tab for row in rows}), 0, False)
+        if not ok:
+            return
+        self.stash_path = path
+        self.public_scope = (*scopes[labels.index(chosen)], tab)
+        self.signature = None
+        self.refresh()
 
     def refresh(self):
         if self.path is None:
@@ -90,8 +126,22 @@ class MarketWindow(QDialog):
                 self.alerted.add(alert_id)
         if self.stash_path is not None:
             try:
-                output.insert(0, suggest(market, load_holdings(self.stash_path), now)
-                              + '\n持倉為手動匯入快照，交易後請更新。')
+                if self.public_scope:
+                    league, unit, tab = self.public_scope
+                    ids = [q.item for q in quotes if (q.league, q.unit) == (league, unit)]
+                    rows = load_public_csv(self.stash_path)
+                    if not any(row.tab == tab for row in rows):
+                        raise ValueError('匯出檔未包含先前指定的公開分頁。')
+                    stash, skipped = from_tab(rows, tab, league, unit, ids)
+                    notes = f'公開分頁：{tab}。只用預估賣出所得，不假設你另有現金。'
+                    if skipped:
+                        notes += '\n未能安全對照行情或數量，已略過：' + '、'.join(skipped[:8])
+                        if len(skipped) > 8:
+                            notes += f'（共 {len(skipped)} 項）'
+                    report = notes + '\n' + suggest(market, stash, now)
+                else:
+                    report = suggest(market, load_holdings(self.stash_path), now)
+                output.insert(0, report + '\n持倉為匯入快照，交易後請重新匯出。')
             except (OSError, ValueError) as exc:
                 output.insert(0, f'持倉檔無法讀取：{exc}')
         self.body.setPlainText("\n\n".join(output) or "沒有可用的報價。")
