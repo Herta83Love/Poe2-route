@@ -1,0 +1,36 @@
+{
+  "id": "ranger",
+  "name": {
+    "en": "Ranger",
+    "zh-TW": "遊俠"
+  },
+  "build": "閃電箭（Lightning Arrow）＋避雷針（Lightning Rod）",
+  "game_version": "1.0（Fubgun，2026-12-05 更新）",
+  "sources": [
+    "https://mobalytics.gg/poe-2/builds/fubgun-deadeye-leveling"
+  ],
+  "tips": {
+    "a1-02": [
+      "第一顆寶石切 Lightning Rod（主攻 Lightning Arrow）"
+    ],
+    "a1-03": [
+      "神秘營區寶石切 Frost Bomb",
+      "建議擊殺順序：吞噬獸 → 貝伊拉 → 阿瑞涅 → 鐵鏽之王"
+    ],
+    "a1-04": [
+      "吞噬獸輔助：Rapid Attacks I"
+    ],
+    "a1-05": [
+      "阿瑞涅必掉輔助：Elemental Armament I（打鐵鏽之王前一定要拿）"
+    ],
+    "a1-06": [
+      "Boss 戰把 Elemental Armament I 換到 Lightning Rod"
+    ],
+    "a1-22": [
+      "精魂寶石：Herald of Thunder"
+    ],
+    "area:G2_town": [
+      "第 2 章中段智力不足時可拿掉 Frost Bomb"
+    ]
+  }
+}

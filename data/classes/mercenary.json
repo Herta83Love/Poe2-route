@@ -1,0 +1,35 @@
+{
+  "id": "mercenary",
+  "name": {
+    "en": "Mercenary",
+    "zh-TW": "傭兵"
+  },
+  "build": "手榴彈（Explosive／Gas Grenade）",
+  "game_version": "0.5.5",
+  "sources": [
+    "https://mobalytics.gg/poe-2/profile/guythatdies/builds/0-4-mercenary-grenades-leaguestarter"
+  ],
+  "tips": {
+    "a1-02": [
+      "倫利的寶石切 Explosive Grenade"
+    ],
+    "a1-03": [
+      "神秘營區寶石切 Frost Bomb"
+    ],
+    "a1-05": [
+      "阿瑞涅輔助：Multishot I 給 Explosive Grenade"
+    ],
+    "a1-06": [
+      "鐵鏽之王 3 級寶石：升級 Explosive Grenade"
+    ],
+    "a1-15": [
+      "拉克朗 3 級寶石：Flash Grenade"
+    ],
+    "a1-17": [
+      "鴉鈴 3 級寶石：Pounce"
+    ],
+    "a1-27": [
+      "目標 14 級打吉恩諾，換上 Gas Grenade＋Elemental Armament I"
+    ]
+  }
+}

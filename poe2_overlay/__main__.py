@@ -1,0 +1,145 @@
+"""Entry point: python -m poe2_overlay [options]"""
+
+from __future__ import annotations
+
+import argparse
+import os
+import sys
+import threading
+
+from . import data as guide_data
+from .guide import GuideState, render_text
+from .logparse import AreaGenerated, LevelUp, LineParser
+from .settings import Settings, default_settings_path
+from .sources import LogTailer, ReplaySource, find_client_txt, read_tail_lines
+
+
+def build_arg_parser() -> argparse.ArgumentParser:
+    p = argparse.ArgumentParser(prog="poe2_overlay", description="PoE2 唯讀練功導覽覆蓋層")
+    p.add_argument("--log", help="Client.txt 路徑（預設自動尋找）")
+    p.add_argument("--replay", metavar="FILE", help="重播一份記錄檔（不需要遊戲）")
+    p.add_argument("--speed", type=float, default=20.0, help="重播倍速，依時間戳記（預設 20）")
+    p.add_argument("--interval", type=float, help="重播時每行固定間隔秒數（覆蓋 --speed）")
+    p.add_argument("--max-gap", type=float, default=3.0, help="重播時兩行最多等待秒數")
+    p.add_argument("--headless", action="store_true", help="不開視窗，只在終端機印出")
+    p.add_argument("--class", dest="class_id", help="職業提示層，如 monk / ranger / witch")
+    p.add_argument("--start-area", help="從某區域的第一個步驟開始，如 G1_4")
+    p.add_argument("--reset", action="store_true", help="重設進度")
+    p.add_argument("--unlocked", action="store_true", help="啟動時不鎖定（可拖曳）")
+    p.add_argument("--settings", default=None, help="設定檔路徑")
+    p.add_argument("--data-dir", default=guide_data.DATA_DIR)
+    p.add_argument("--validate", action="store_true", help="檢查路線資料後結束")
+    return p
+
+
+def catch_up(state: GuideState, parser: LineParser, path: str, has_progress: bool) -> None:
+    """Restore the current area and level from the end of an existing log."""
+    last_area = last_level = None
+    for line in read_tail_lines(path):
+        ev = parser.parse(line)
+        if isinstance(ev, AreaGenerated):
+            last_area = ev
+        elif isinstance(ev, LevelUp):
+            last_level = ev
+    if last_level:
+        state.character, state.char_level, state.char_class = (
+            last_level.character, last_level.level, last_level.char_class)
+    if last_area:
+        state.area_id, state.area_level = last_area.area_id.upper(), last_area.area_level
+        if not has_progress:
+            state.jump_to_area(last_area.area_id)
+
+
+def main(argv=None) -> int:
+    args = build_arg_parser().parse_args(argv)
+    gd = guide_data.load(args.data_dir)
+    problems = guide_data.validate(gd)
+    if args.validate:
+        for pr in problems:
+            print("問題:", pr)
+        print(f"區域 {len(gd.zones)}、步驟 {len(gd.steps)}、職業 {len(gd.classes)}；"
+              f"{'OK' if not problems else f'{len(problems)} 個問題'}")
+        return 1 if problems else 0
+
+    replay = bool(args.replay)
+    settings_path = args.settings or (os.path.join(os.path.dirname(default_settings_path()), "replay.json")
+                                      if replay else default_settings_path())
+    settings = Settings.load(settings_path)
+    if args.class_id:
+        settings.class_id = args.class_id
+    if args.unlocked:
+        settings.click_through = False
+
+    state = GuideState(gd, lang=settings.lang, class_id=settings.class_id)
+    has_progress = bool(settings.progress) and not args.reset and not replay
+    if has_progress:
+        state.load_dict(settings.progress)
+        state.class_id = settings.class_id
+    if args.start_area:
+        state.jump_to_area(args.start_area)
+
+    parser = LineParser(settings.entered_patterns or None)
+    log_path = None
+    if not replay:
+        log_path = args.log or settings.client_txt or find_client_txt()
+        if not log_path or not os.path.isfile(log_path):
+            print("找不到 Client.txt，請用 --log 指定，例如：\n"
+                  r'  --log "C:\Program Files (x86)\Grinding Gear Games\Path of Exile 2\logs\Client.txt"',
+                  file=sys.stderr)
+            return 2
+        settings.client_txt = log_path
+        catch_up(state, parser, log_path, has_progress)
+
+    lock = threading.Lock()
+
+    def save():
+        with lock:
+            settings.progress = state.to_dict()
+            settings.save(settings_path)
+
+    if args.headless:
+        return run_headless(state, parser, args, log_path, save)
+
+    from PySide6.QtWidgets import QApplication
+    from .overlay import OverlayWindow
+
+    app = QApplication(sys.argv[:1])
+    app.setQuitOnLastWindowClosed(False)
+    win = OverlayWindow(state, settings, save, parser, title_suffix="（重播）" if replay else "")
+    win.show()
+    if replay:
+        src = ReplaySource(args.replay, win.bridge.line.emit, speed=args.speed, max_gap=args.max_gap,
+                           fixed_interval=args.interval, on_done=win.bridge.done.emit)
+    else:
+        src = LogTailer(log_path, win.bridge.line.emit)
+    src.start()
+    rc = app.exec()
+    src.stop()
+    save()
+    return rc
+
+
+def run_headless(state, parser, args, log_path, save) -> int:
+    def on_line(line: str) -> None:
+        if state.feed(parser.parse(line)):
+            print(render_text(state.view()), flush=True)
+            print("-" * 40, flush=True)
+            save()
+
+    print(render_text(state.view()), flush=True)
+    if args.replay:
+        ReplaySource(args.replay, on_line, speed=args.speed, max_gap=args.max_gap,
+                     fixed_interval=args.interval).run()
+        return 0
+    tailer = LogTailer(log_path, on_line)
+    tailer.start()
+    try:
+        threading.Event().wait()
+    except KeyboardInterrupt:
+        pass
+    tailer.stop()
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

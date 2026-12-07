@@ -1,0 +1,628 @@
+2026/12/07 20:00:00 18000004 177219d3 [INFO Client 7048] ***** LOG FILE OPENING *****
+2026/12/07 20:00:00 18000010 5c6e4337 [INFO Client 7048] [HTTP2] User agent: PoE poe2_production Windows x64
+2026/12/07 20:01:43 18103030 4067c358 [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 20:01:43 18103044 9b575bd1 [INFO Client 7048] Connecting to instance server at 185.41.141.157:6112
+2026/12/07 20:01:43 18103082 ae662675 [DEBUG Client 7048] Connect time to instance server was 24ms
+2026/12/07 20:01:43 18103110 a372db8f [DEBUG Client 7048] Client-Safe Instance ID = 780249217
+2026/12/07 20:01:43 18103143 f30b94fa [DEBUG Client 7048] Generating level 1 area "G1_1" with seed 1690206282
+2026/12/07 20:01:43 18103178 ef8acd12 [INFO Client 7048] Tile hash: 1697986795
+2026/12/07 20:01:43 18103207 80877b6f [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 20:01:43 18103225 e6b58de7 [INFO Client 7048] [SCENE] Set Source [河岸]
+2026/12/07 20:01:44 18104227 5d300cb9 [INFO Client 7048] [LOADING SCREEN] (河岸) Duration = 1.11 s
+2026/12/07 20:01:44 18104257 ee8d7ee9 [INFO Client 7048] : 你已進入：河岸。
+2026/12/07 20:02:54 18174282 6c71c4a6 [INFO Client 7048] : Jackie (武僧) is now level 2
+2026/12/07 20:02:59 18179316 2a1be9cd [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 20:06:22 18382328 3c729578 [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 20:06:22 18382330 2d3d854e [INFO Client 7048] Connecting to instance server at 185.41.141.61:6112
+2026/12/07 20:06:22 18382342 22fe99a2 [DEBUG Client 7048] Connect time to instance server was 61ms
+2026/12/07 20:06:22 18382375 5c14bc4a [DEBUG Client 7048] Client-Safe Instance ID = 2291149268
+2026/12/07 20:06:22 18382411 2e8d4b8a [DEBUG Client 7048] Generating level 15 area "G1_TOWN" with seed 2206485313
+2026/12/07 20:06:22 18382440 cbf87544 [INFO Client 7048] Tile hash: 3937860530
+2026/12/07 20:06:22 18382467 bc01bfce [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 20:06:22 18382501 e8168561 [INFO Client 7048] [SCENE] Set Source [皆伐營地]
+2026/12/07 20:06:23 18383525 ca2ce6bc [INFO Client 7048] [LOADING SCREEN] (皆伐營地) Duration = 3.73 s
+2026/12/07 20:06:23 18383563 5a91c89b [INFO Client 7048] : 你已進入：皆伐營地。
+2026/12/07 20:08:55 18535592 294365b2 [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 20:08:55 18535618 b714210c [INFO Client 7048] Connecting to instance server at 185.41.141.246:6112
+2026/12/07 20:08:55 18535652 3ff98ff3 [DEBUG Client 7048] Connect time to instance server was 79ms
+2026/12/07 20:08:55 18535670 ecc1cb63 [DEBUG Client 7048] Client-Safe Instance ID = 2204593779
+2026/12/07 20:08:55 18535703 83f0be4e [DEBUG Client 7048] Generating level 2 area "G1_2" with seed 2139174751
+2026/12/07 20:08:55 18535726 a9643a29 [INFO Client 7048] Tile hash: 3671370479
+2026/12/07 20:08:55 18535756 e652c71a [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 20:08:55 18535786 59cc60b1 [INFO Client 7048] [SCENE] Set Source [皆伐]
+2026/12/07 20:08:56 18536822 b9492f25 [INFO Client 7048] [LOADING SCREEN] (皆伐) Duration = 2.70 s
+2026/12/07 20:08:56 18536852 7c9260dc [INFO Client 7048] : 你已進入：皆伐。
+2026/12/07 20:10:50 18650867 f0caeef0 [INFO Client 7048] : Jackie (武僧) is now level 3
+2026/12/07 20:10:55 18655888 d08f1bb2 [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 20:14:54 18894899 e06f291b [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 20:14:54 18894939 44a4a8f6 [INFO Client 7048] Connecting to instance server at 185.41.141.234:6112
+2026/12/07 20:14:54 18894959 4da4daeb [DEBUG Client 7048] Connect time to instance server was 81ms
+2026/12/07 20:14:54 18894992 8feb994a [DEBUG Client 7048] Client-Safe Instance ID = 3532790748
+2026/12/07 20:14:54 18895025 a6c3181c [DEBUG Client 7048] Generating level 3 area "G1_3" with seed 2223709688
+2026/12/07 20:14:54 18895063 681b8f58 [INFO Client 7048] Tile hash: 2744876148
+2026/12/07 20:14:54 18895083 bb1e386c [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 20:14:54 18895097 7d28f934 [INFO Client 7048] [SCENE] Set Source [泥沼陋居]
+2026/12/07 20:14:55 18896137 e1cf4f58 [INFO Client 7048] [LOADING SCREEN] (泥沼陋居) Duration = 2.54 s
+2026/12/07 20:14:55 18896142 c8c69069 [INFO Client 7048] : 你已進入：泥沼陋居。
+2026/12/07 20:15:15 18916164 b9d7d01f [INFO Client 7048] : Kalandra has joined the area.
+2026/12/07 20:15:30 18931165 e85bfcdd [INFO Client 7048] : Kalandra (Witch) is now level 9
+2026/12/07 20:16:24 18985172 0f0ad2a8 [INFO Client 7048] : Jackie (武僧) is now level 4
+2026/12/07 20:16:29 18990209 a7251af0 [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 20:17:41 19062227 9779ac1f [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 20:17:41 19062234 c11e60de [INFO Client 7048] Connecting to instance server at 185.41.141.60:6112
+2026/12/07 20:17:41 19062243 da9c025a [DEBUG Client 7048] Connect time to instance server was 86ms
+2026/12/07 20:17:41 19062259 d322a735 [DEBUG Client 7048] Client-Safe Instance ID = 1241779279
+2026/12/07 20:17:41 19062263 6c4454b9 [DEBUG Client 7048] Generating level 4 area "G1_4" with seed 904000146
+2026/12/07 20:17:41 19062266 0e8a35b1 [INFO Client 7048] Tile hash: 3956742626
+2026/12/07 20:17:41 19062290 5c374746 [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 20:17:41 19062302 3fdf57cd [INFO Client 7048] [SCENE] Set Source [葛瑞爾林]
+2026/12/07 20:17:42 19063308 1d7f4275 [INFO Client 7048] [LOADING SCREEN] (葛瑞爾林) Duration = 3.02 s
+2026/12/07 20:17:42 19063313 067cfdcb [INFO Client 7048] : 你已進入：葛瑞爾林。
+2026/12/07 20:18:17 19098315 5f834da7 [INFO Client 7048] : Jackie (武僧) is now level 5
+2026/12/07 20:18:22 19103332 20b6a846 [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 20:19:52 19193343 bc1b00d9 [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 20:19:52 19193377 b105d83e [INFO Client 7048] Connecting to instance server at 185.41.141.49:6112
+2026/12/07 20:19:52 19193402 96e6bc4d [DEBUG Client 7048] Connect time to instance server was 20ms
+2026/12/07 20:19:52 19193418 26c377c1 [DEBUG Client 7048] Client-Safe Instance ID = 285375070
+2026/12/07 20:19:52 19193419 581d8e83 [DEBUG Client 7048] Generating level 15 area "G1_town" with seed 155774155
+2026/12/07 20:19:52 19193427 49390aa5 [INFO Client 7048] Tile hash: 2742433449
+2026/12/07 20:19:52 19193449 7d1f7157 [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 20:19:52 19193451 4ef25c07 [INFO Client 7048] [SCENE] Set Source [皆伐營地]
+2026/12/07 20:19:53 19194490 bd6d2500 [INFO Client 7048] [LOADING SCREEN] (皆伐營地) Duration = 2.35 s
+2026/12/07 20:19:53 19194493 e6eacb0f [INFO Client 7048] : 你已進入：皆伐營地。
+2026/12/07 20:20:33 19234510 c1731339 [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 20:20:33 19234550 b4917fc0 [INFO Client 7048] Connecting to instance server at 185.41.141.104:6112
+2026/12/07 20:20:33 19234581 f572df00 [DEBUG Client 7048] Connect time to instance server was 39ms
+2026/12/07 20:20:33 19234587 a92c0e6f [DEBUG Client 7048] Client-Safe Instance ID = 1068633549
+2026/12/07 20:20:33 19234608 d6a179fa [DEBUG Client 7048] Generating level 4 area "G1_4" with seed 2952341019
+2026/12/07 20:20:33 19234610 72a47403 [INFO Client 7048] Tile hash: 538297593
+2026/12/07 20:20:33 19234619 84ae65e9 [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 20:20:33 19234657 c7f38608 [INFO Client 7048] [SCENE] Set Source [葛瑞爾林]
+2026/12/07 20:20:34 19235690 53f53d68 [INFO Client 7048] [LOADING SCREEN] (葛瑞爾林) Duration = 2.18 s
+2026/12/07 20:20:34 19235700 dfdb8394 [INFO Client 7048] : 你已進入：葛瑞爾林。
+2026/12/07 20:23:01 19382717 4307c68c [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 20:23:01 19382744 a73fa0b2 [INFO Client 7048] Connecting to instance server at 185.41.141.157:6112
+2026/12/07 20:23:01 19382780 f5810574 [DEBUG Client 7048] Connect time to instance server was 22ms
+2026/12/07 20:23:01 19382784 40c270b0 [DEBUG Client 7048] Client-Safe Instance ID = 703740882
+2026/12/07 20:23:01 19382793 29421c40 [DEBUG Client 7048] Generating level 5 area "G1_5" with seed 144122987
+2026/12/07 20:23:01 19382800 74115c86 [INFO Client 7048] Tile hash: 833197167
+2026/12/07 20:23:01 19382815 821d4606 [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 20:23:01 19382818 fe9934ad [INFO Client 7048] [SCENE] Set Source [赤谷]
+2026/12/07 20:23:02 19383847 12d40507 [INFO Client 7048] [LOADING SCREEN] (赤谷) Duration = 1.74 s
+2026/12/07 20:23:02 19383864 14970246 [INFO Client 7048] : 你已進入：赤谷。
+2026/12/07 20:24:47 19488879 9fc9370d [INFO Client 7048] : Jackie (武僧) is now level 6
+2026/12/07 20:24:52 19493919 b5a1ae51 [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 20:27:24 19645936 af3f5d78 [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 20:27:24 19645954 86b4625b [INFO Client 7048] Connecting to instance server at 185.41.141.110:6112
+2026/12/07 20:27:24 19645964 09167d41 [DEBUG Client 7048] Connect time to instance server was 20ms
+2026/12/07 20:27:24 19645991 290535d8 [DEBUG Client 7048] Client-Safe Instance ID = 1752500565
+2026/12/07 20:27:24 19646024 b948f82a [DEBUG Client 7048] Generating level 15 area "G1_TOWN" with seed 477492863
+2026/12/07 20:27:24 19646040 1a16daff [INFO Client 7048] Tile hash: 477189855
+2026/12/07 20:27:24 19646047 0511baeb [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 20:27:24 19646059 c02659fe [INFO Client 7048] [SCENE] Set Source [皆伐營地]
+2026/12/07 20:27:25 19647073 0641b4fa [INFO Client 7048] [LOADING SCREEN] (皆伐營地) Duration = 1.69 s
+2026/12/07 20:27:25 19647107 ab63ad02 [INFO Client 7048] : 你已進入：皆伐營地。
+2026/12/07 20:30:23 19825137 4f4a353e [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 20:30:23 19825162 36631b3e [INFO Client 7048] Connecting to instance server at 185.41.141.139:6112
+2026/12/07 20:30:23 19825190 6cf40d8a [DEBUG Client 7048] Connect time to instance server was 46ms
+2026/12/07 20:30:23 19825192 94c16aad [DEBUG Client 7048] Client-Safe Instance ID = 2296881536
+2026/12/07 20:30:23 19825196 e1a5dbb0 [DEBUG Client 7048] Generating level 4 area "G1_4" with seed 2539798337
+2026/12/07 20:30:23 19825230 94d2c3a6 [INFO Client 7048] Tile hash: 1895366717
+2026/12/07 20:30:23 19825242 ebad8304 [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 20:30:23 19825249 a9cd8311 [INFO Client 7048] [SCENE] Set Source [葛瑞爾林]
+2026/12/07 20:30:24 19826273 04fcd49f [INFO Client 7048] [LOADING SCREEN] (葛瑞爾林) Duration = 3.41 s
+2026/12/07 20:30:24 19826307 f5ee7733 [INFO Client 7048] : 你已進入：葛瑞爾林。
+2026/12/07 20:31:09 19871347 5dd1d183 [INFO Client 7048] : Jackie (武僧) is now level 7
+2026/12/07 20:31:14 19876366 b0bdb4fe [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 20:33:49 20031386 04e0cb95 [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 20:33:49 20031413 19e5bea1 [INFO Client 7048] Connecting to instance server at 185.41.141.225:6112
+2026/12/07 20:33:49 20031433 32c9c69b [DEBUG Client 7048] Connect time to instance server was 33ms
+2026/12/07 20:33:49 20031435 cfe330cd [DEBUG Client 7048] Client-Safe Instance ID = 3710399695
+2026/12/07 20:33:49 20031439 6921f4be [DEBUG Client 7048] Generating level 15 area "G1_TOWN" with seed 1938849021
+2026/12/07 20:33:49 20031471 769d7068 [INFO Client 7048] Tile hash: 2837160366
+2026/12/07 20:33:49 20031485 e3b904bb [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 20:33:49 20031523 9d120c14 [INFO Client 7048] [SCENE] Set Source [皆伐營地]
+2026/12/07 20:33:50 20032542 062e2b10 [INFO Client 7048] [LOADING SCREEN] (皆伐營地) Duration = 1.22 s
+2026/12/07 20:33:50 20032566 4e4a4f6a [INFO Client 7048] : 你已進入：皆伐營地。
+2026/12/07 20:35:09 20111581 c146a389 [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 20:35:09 20111594 1da2fee7 [INFO Client 7048] Connecting to instance server at 185.41.141.127:6112
+2026/12/07 20:35:09 20111620 b746d6e4 [DEBUG Client 7048] Connect time to instance server was 67ms
+2026/12/07 20:35:09 20111629 c0eaa6f4 [DEBUG Client 7048] Client-Safe Instance ID = 2089533589
+2026/12/07 20:35:09 20111655 e33fc312 [DEBUG Client 7048] Generating level 6 area "G1_6" with seed 1481502122
+2026/12/07 20:35:09 20111672 1f2c5349 [INFO Client 7048] Tile hash: 622824149
+2026/12/07 20:35:09 20111680 149c59af [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 20:35:09 20111720 d99e3ea3 [INFO Client 7048] [SCENE] Set Source [纏縛陰林]
+2026/12/07 20:35:10 20112746 f5acd6d1 [INFO Client 7048] [LOADING SCREEN] (纏縛陰林) Duration = 2.00 s
+2026/12/07 20:35:10 20112760 b151ad75 [INFO Client 7048] : 你已進入：纏縛陰林。
+2026/12/07 20:35:53 20155762 9e412c9d [INFO Client 7048] : Jackie (武僧) is now level 8
+2026/12/07 20:35:58 20160793 c6f75c81 [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 20:37:09 20231825 4a6ec74a [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 20:37:09 20231855 243725d1 [INFO Client 7048] Connecting to instance server at 185.41.141.93:6112
+2026/12/07 20:37:09 20231873 7bf4a206 [DEBUG Client 7048] Connect time to instance server was 67ms
+2026/12/07 20:37:09 20231904 b8343861 [DEBUG Client 7048] Client-Safe Instance ID = 2360457373
+2026/12/07 20:37:09 20231931 ee9b14f6 [DEBUG Client 7048] Generating level 7 area "G1_7" with seed 3126364803
+2026/12/07 20:37:09 20231950 65093662 [INFO Client 7048] Tile hash: 2213645980
+2026/12/07 20:37:09 20231965 2809cc89 [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 20:37:09 20231997 98b7df4f [INFO Client 7048] [SCENE] Set Source [不朽帝國之墓]
+2026/12/07 20:37:10 20233025 b2140e47 [INFO Client 7048] [LOADING SCREEN] (不朽帝國之墓) Duration = 1.78 s
+2026/12/07 20:37:10 20233031 95fd948c [INFO Client 7048] : 你已進入：不朽帝國之墓。
+2026/12/07 20:38:53 20336038 12378865 [INFO Client 7048] : Jackie (武僧) is now level 9
+2026/12/07 20:38:58 20341061 2d1724ab [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 20:42:17 20540071 ce69f788 [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 20:42:17 20540076 cc6f1e06 [INFO Client 7048] Connecting to instance server at 185.41.141.108:6112
+2026/12/07 20:42:17 20540079 20e65bf9 [DEBUG Client 7048] Connect time to instance server was 31ms
+2026/12/07 20:42:17 20540104 3b50aaf2 [DEBUG Client 7048] Client-Safe Instance ID = 1372953231
+2026/12/07 20:42:17 20540126 70583376 [DEBUG Client 7048] Generating level 8 area "G1_9" with seed 3042568395
+2026/12/07 20:42:17 20540160 49781137 [INFO Client 7048] Tile hash: 841013005
+2026/12/07 20:42:17 20540168 27f0ce16 [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 20:42:17 20540203 fc977929 [INFO Client 7048] [SCENE] Set Source [配偶的墓室]
+2026/12/07 20:42:18 20541231 189d9439 [INFO Client 7048] [LOADING SCREEN] (配偶的墓室) Duration = 3.85 s
+2026/12/07 20:42:18 20541253 84396eee [INFO Client 7048] : 你已進入：配偶的墓室。
+2026/12/07 20:43:19 20602286 41dbd351 [INFO Client 7048] : Jackie (武僧) is now level 10
+2026/12/07 20:43:24 20607297 e517f271 [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 20:45:04 20707327 f287e1e5 [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 20:45:04 20707343 6777406b [INFO Client 7048] Connecting to instance server at 185.41.141.182:6112
+2026/12/07 20:45:04 20707380 ba9acb51 [DEBUG Client 7048] Connect time to instance server was 65ms
+2026/12/07 20:45:04 20707410 70f162c0 [DEBUG Client 7048] Client-Safe Instance ID = 721761048
+2026/12/07 20:45:04 20707412 cf4a959b [DEBUG Client 7048] Generating level 7 area "G1_7" with seed 3087516656
+2026/12/07 20:45:04 20707437 e1becaea [INFO Client 7048] Tile hash: 2656210683
+2026/12/07 20:45:04 20707449 64923e42 [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 20:45:04 20707482 0db6eaa3 [INFO Client 7048] [SCENE] Set Source [不朽帝國之墓]
+2026/12/07 20:45:05 20708508 40f3e49e [INFO Client 7048] [LOADING SCREEN] (不朽帝國之墓) Duration = 2.45 s
+2026/12/07 20:45:05 20708535 b4949aea [INFO Client 7048] : 你已進入：不朽帝國之墓。
+2026/12/07 20:46:57 20820566 5c2ff4ed [INFO Client 7048] : Jackie (武僧) is now level 11
+2026/12/07 20:47:02 20825602 54aa8ea2 [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 20:50:50 21053608 c2f8cc94 [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 20:50:50 21053623 88692706 [INFO Client 7048] Connecting to instance server at 185.41.141.211:6112
+2026/12/07 20:50:50 21053649 d0f866ac [DEBUG Client 7048] Connect time to instance server was 44ms
+2026/12/07 20:50:50 21053674 fa2c02f2 [DEBUG Client 7048] Client-Safe Instance ID = 2964622420
+2026/12/07 20:50:50 21053675 501c7091 [DEBUG Client 7048] Generating level 8 area "G1_8" with seed 3783594811
+2026/12/07 20:50:50 21053709 b629e04d [INFO Client 7048] Tile hash: 2095221933
+2026/12/07 20:50:50 21053739 a66bf90e [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 20:50:50 21053751 d0e9f504 [INFO Client 7048] [SCENE] Set Source [政務官陵墓]
+2026/12/07 20:50:51 21054777 f1777e34 [INFO Client 7048] [LOADING SCREEN] (政務官陵墓) Duration = 1.28 s
+2026/12/07 20:50:51 21054791 babe20f3 [INFO Client 7048] : 你已進入：政務官陵墓。
+2026/12/07 20:52:33 21156830 62c2d900 [INFO Client 7048] : Jackie (武僧) is now level 12
+2026/12/07 20:52:38 21161844 e27a5ed8 [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 20:54:03 21246869 d0cc8d52 [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 20:54:03 21246882 463fb7d6 [INFO Client 7048] Connecting to instance server at 185.41.141.144:6112
+2026/12/07 20:54:03 21246914 cddf5b30 [DEBUG Client 7048] Connect time to instance server was 44ms
+2026/12/07 20:54:03 21246923 022c06e7 [DEBUG Client 7048] Client-Safe Instance ID = 2728201616
+2026/12/07 20:54:03 21246951 7b680979 [DEBUG Client 7048] Generating level 7 area "G1_7" with seed 2629910287
+2026/12/07 20:54:03 21246984 90eb93d0 [INFO Client 7048] Tile hash: 1189595031
+2026/12/07 20:54:03 21246996 77930179 [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 20:54:03 21247010 f8ee4777 [INFO Client 7048] [SCENE] Set Source [不朽帝國之墓]
+2026/12/07 20:54:04 21248015 59a92c2a [INFO Client 7048] [LOADING SCREEN] (不朽帝國之墓) Duration = 3.90 s
+2026/12/07 20:54:04 21248016 e7da77d1 [INFO Client 7048] : 你已進入：不朽帝國之墓。
+2026/12/07 20:55:36 21340051 d6522e9e [INFO Client 7048] : Jackie (武僧) is now level 13
+2026/12/07 20:55:41 21345056 c13206a3 [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 20:59:12 21556088 ecc885f5 [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 20:59:12 21556110 75950e86 [INFO Client 7048] Connecting to instance server at 185.41.141.174:6112
+2026/12/07 20:59:12 21556143 75d79381 [DEBUG Client 7048] Connect time to instance server was 54ms
+2026/12/07 20:59:12 21556149 9d0d4608 [DEBUG Client 7048] Client-Safe Instance ID = 218231055
+2026/12/07 20:59:12 21556172 2c779451 [DEBUG Client 7048] Generating level 15 area "G1_TOWN" with seed 3238232423
+2026/12/07 20:59:12 21556198 415adfd1 [INFO Client 7048] Tile hash: 3362560994
+2026/12/07 20:59:12 21556207 0dd82695 [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 20:59:12 21556218 7fde174c [INFO Client 7048] [SCENE] Set Source [皆伐營地]
+2026/12/07 20:59:13 21557248 acf9339d [INFO Client 7048] [LOADING SCREEN] (皆伐營地) Duration = 2.14 s
+2026/12/07 20:59:13 21557267 27e5a977 [INFO Client 7048] : 你已進入：皆伐營地。
+2026/12/07 21:00:15 21619286 8eb32fc8 [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 21:00:15 21619287 5dd04d49 [INFO Client 7048] Connecting to instance server at 185.41.141.121:6112
+2026/12/07 21:00:15 21619322 d99bd235 [DEBUG Client 7048] Connect time to instance server was 24ms
+2026/12/07 21:00:15 21619359 715b5f52 [DEBUG Client 7048] Client-Safe Instance ID = 1742091200
+2026/12/07 21:00:15 21619379 7f8f2441 [DEBUG Client 7048] Generating level 10 area "G1_11" with seed 877956332
+2026/12/07 21:00:15 21619388 7bd96f21 [INFO Client 7048] Tile hash: 2887713997
+2026/12/07 21:00:15 21619423 b60b22dc [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 21:00:15 21619443 13a3878d [INFO Client 7048] [SCENE] Set Source [獵場]
+2026/12/07 21:00:16 21620464 4dde0a31 [INFO Client 7048] [LOADING SCREEN] (獵場) Duration = 1.77 s
+2026/12/07 21:00:16 21620486 a5747574 [INFO Client 7048] : 你已進入：獵場。
+2026/12/07 21:01:25 21689512 84a1330a [INFO Client 7048] : Jackie (武僧) is now level 14
+2026/12/07 21:01:30 21694518 822a6610 [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 21:05:12 21916532 6420d22a [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 21:05:12 21916566 d9209e1d [INFO Client 7048] Connecting to instance server at 185.41.141.154:6112
+2026/12/07 21:05:12 21916599 a0fbab70 [DEBUG Client 7048] Connect time to instance server was 39ms
+2026/12/07 21:05:12 21916619 0a7d1523 [DEBUG Client 7048] Client-Safe Instance ID = 482841414
+2026/12/07 21:05:12 21916649 8fb18c7e [DEBUG Client 7048] Generating level 11 area "G1_12" with seed 1000357230
+2026/12/07 21:05:12 21916683 47095b9b [INFO Client 7048] Tile hash: 1096903012
+2026/12/07 21:05:12 21916687 f52f688e [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 21:05:12 21916695 1ca9ced1 [INFO Client 7048] [SCENE] Set Source [弗雷索恩]
+2026/12/07 21:05:13 21917720 db49f362 [INFO Client 7048] [LOADING SCREEN] (弗雷索恩) Duration = 3.03 s
+2026/12/07 21:05:13 21917744 36b621f5 [INFO Client 7048] : 你已進入：弗雷索恩。
+2026/12/07 21:06:23 21987767 13cf8a54 [INFO Client 7048] : Jackie (武僧) is now level 15
+2026/12/07 21:06:28 21992789 7516de6e [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 21:09:00 22144800 7f61a499 [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 21:09:00 22144819 76082198 [INFO Client 7048] Connecting to instance server at 185.41.141.115:6112
+2026/12/07 21:09:00 22144848 fda04453 [DEBUG Client 7048] Connect time to instance server was 37ms
+2026/12/07 21:09:00 22144862 edfd082b [DEBUG Client 7048] Client-Safe Instance ID = 2847147951
+2026/12/07 21:09:00 22144883 28b33add [DEBUG Client 7048] Generating level 12 area "G1_13_1" with seed 1172673139
+2026/12/07 21:09:00 22144899 78092ff9 [INFO Client 7048] Tile hash: 527582822
+2026/12/07 21:09:00 22144912 c09885d5 [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 21:09:00 22144936 2f721386 [INFO Client 7048] [SCENE] Set Source [奧格姆農地]
+2026/12/07 21:09:01 22145945 3bb12a6b [INFO Client 7048] [LOADING SCREEN] (奧格姆農地) Duration = 2.07 s
+2026/12/07 21:09:01 22145963 cefc3d50 [INFO Client 7048] : 你已進入：奧格姆農地。
+2026/12/07 21:10:41 22245988 6677726e [INFO Client 7048] : Jackie (武僧) is now level 16
+2026/12/07 21:10:46 22251010 47dedcf4 [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 21:14:18 22463043 94b31462 [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 21:14:18 22463064 be1867e9 [INFO Client 7048] Connecting to instance server at 185.41.141.178:6112
+2026/12/07 21:14:18 22463083 882d2ead [DEBUG Client 7048] Connect time to instance server was 71ms
+2026/12/07 21:14:18 22463088 5e102c20 [DEBUG Client 7048] Client-Safe Instance ID = 2773557880
+2026/12/07 21:14:18 22463114 7be76a6b [DEBUG Client 7048] Generating level 13 area "G1_13_2" with seed 1325365128
+2026/12/07 21:14:18 22463131 f52ca203 [INFO Client 7048] Tile hash: 850649586
+2026/12/07 21:14:18 22463154 70d3fdda [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 21:14:18 22463185 1673578d [INFO Client 7048] [SCENE] Set Source [奧格姆村]
+2026/12/07 21:14:19 22464197 509bed1b [INFO Client 7048] [LOADING SCREEN] (奧格姆村) Duration = 3.68 s
+2026/12/07 21:14:19 22464222 2086b972 [INFO Client 7048] : 你已進入：奧格姆村。
+2026/12/07 21:14:52 22497229 59ccb7e5 [INFO Client 7048] : Jackie (武僧) is now level 17
+2026/12/07 21:14:57 22502240 5bf2e125 [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 21:16:16 22581268 02259579 [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 21:16:16 22581289 3c9cf12c [INFO Client 7048] Connecting to instance server at 185.41.141.140:6112
+2026/12/07 21:16:16 22581324 48df0a5a [DEBUG Client 7048] Connect time to instance server was 69ms
+2026/12/07 21:16:16 22581334 5c1d4364 [DEBUG Client 7048] Client-Safe Instance ID = 2113899442
+2026/12/07 21:16:16 22581347 ed19f887 [DEBUG Client 7048] Generating level 15 area "G1_TOWN" with seed 1358715168
+2026/12/07 21:16:16 22581354 f880d97d [INFO Client 7048] Tile hash: 2240832417
+2026/12/07 21:16:16 22581364 c8ac5639 [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 21:16:16 22581378 54d2248c [INFO Client 7048] [SCENE] Set Source [皆伐營地]
+2026/12/07 21:16:17 22582405 5c43f635 [INFO Client 7048] [LOADING SCREEN] (皆伐營地) Duration = 1.75 s
+2026/12/07 21:16:17 22582422 16d1f9fd [INFO Client 7048] : 你已進入：皆伐營地。
+2026/12/07 21:18:44 22729435 3f19679b [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 21:18:44 22729451 ba609a8a [INFO Client 7048] Connecting to instance server at 185.41.141.183:6112
+2026/12/07 21:18:44 22729473 f0aa23af [DEBUG Client 7048] Connect time to instance server was 25ms
+2026/12/07 21:18:44 22729513 0fcace83 [DEBUG Client 7048] Client-Safe Instance ID = 1701116691
+2026/12/07 21:18:44 22729523 2d6ee231 [DEBUG Client 7048] Generating level 11 area "G1_12" with seed 3703537032
+2026/12/07 21:18:44 22729528 6e05e3ec [INFO Client 7048] Tile hash: 3754259582
+2026/12/07 21:18:44 22729557 c75faa83 [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 21:18:44 22729575 21fec043 [INFO Client 7048] [SCENE] Set Source [弗雷索恩]
+2026/12/07 21:18:45 22730612 d86a6e08 [INFO Client 7048] [LOADING SCREEN] (弗雷索恩) Duration = 1.96 s
+2026/12/07 21:18:45 22730620 5689e724 [INFO Client 7048] : 你已進入：弗雷索恩。
+2026/12/07 21:20:37 22842660 f517398f [INFO Client 7048] : Jackie (武僧) is now level 18
+2026/12/07 21:20:42 22847686 3a4e2c4c [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 21:21:55 22920712 c43e432c [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 21:21:55 22920744 9e969d7a [INFO Client 7048] Connecting to instance server at 185.41.141.123:6112
+2026/12/07 21:21:55 22920779 d66f8215 [DEBUG Client 7048] Connect time to instance server was 60ms
+2026/12/07 21:21:55 22920818 172e1ee4 [DEBUG Client 7048] Client-Safe Instance ID = 2769453531
+2026/12/07 21:21:55 22920851 89e0cc49 [DEBUG Client 7048] Generating level 15 area "G1_TOWN" with seed 2525443315
+2026/12/07 21:21:55 22920883 fd2a85fe [INFO Client 7048] Tile hash: 2954768509
+2026/12/07 21:21:55 22920909 d73e1a3d [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 21:21:55 22920939 2b5dfde4 [INFO Client 7048] [SCENE] Set Source [皆伐營地]
+2026/12/07 21:21:56 22921973 73e09d78 [INFO Client 7048] [LOADING SCREEN] (皆伐營地) Duration = 2.24 s
+2026/12/07 21:21:56 22921976 e0fc66c4 [INFO Client 7048] : 你已進入：皆伐營地。
+2026/12/07 21:23:23 23009005 fec93480 [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 21:23:23 23009014 1e52e8ed [INFO Client 7048] Connecting to instance server at 185.41.141.153:6112
+2026/12/07 21:23:23 23009026 13cc5332 [DEBUG Client 7048] Connect time to instance server was 84ms
+2026/12/07 21:23:23 23009046 752b5ccd [DEBUG Client 7048] Client-Safe Instance ID = 1786280789
+2026/12/07 21:23:23 23009047 40c119e0 [DEBUG Client 7048] Generating level 13 area "G1_13_2" with seed 3427073563
+2026/12/07 21:23:23 23009070 38788e48 [INFO Client 7048] Tile hash: 555094630
+2026/12/07 21:23:23 23009082 066279ca [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 21:23:23 23009092 6d63da49 [INFO Client 7048] [SCENE] Set Source [奧格姆村]
+2026/12/07 21:23:24 23010098 5604d4ce [INFO Client 7048] [LOADING SCREEN] (奧格姆村) Duration = 3.01 s
+2026/12/07 21:23:24 23010128 0cbd817c [INFO Client 7048] : 你已進入：奧格姆村。
+2026/12/07 21:24:54 23100144 108affee [INFO Client 7048] : Jackie (武僧) is now level 19
+2026/12/07 21:24:59 23105175 23b61c66 [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 21:28:22 23308177 237d7cf2 [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 21:28:22 23308210 8acaa381 [INFO Client 7048] Connecting to instance server at 185.41.141.180:6112
+2026/12/07 21:28:22 23308214 3319726c [DEBUG Client 7048] Connect time to instance server was 27ms
+2026/12/07 21:28:22 23308215 d271c6b8 [DEBUG Client 7048] Client-Safe Instance ID = 2445720315
+2026/12/07 21:28:22 23308249 566c1496 [DEBUG Client 7048] Generating level 15 area "G1_TOWN" with seed 3497132580
+2026/12/07 21:28:22 23308283 e020f96a [INFO Client 7048] Tile hash: 3028505059
+2026/12/07 21:28:22 23308299 23d4d32a [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 21:28:22 23308323 7dfa74ee [INFO Client 7048] [SCENE] Set Source [皆伐營地]
+2026/12/07 21:28:23 23309358 1dd4497b [INFO Client 7048] [LOADING SCREEN] (皆伐營地) Duration = 1.00 s
+2026/12/07 21:28:23 23309374 1bb55182 [INFO Client 7048] : 你已進入：皆伐營地。
+2026/12/07 21:31:22 23488388 cc460c2c [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 21:31:22 23488428 3718761e [INFO Client 7048] Connecting to instance server at 185.41.141.15:6112
+2026/12/07 21:31:22 23488450 9f68793e [DEBUG Client 7048] Connect time to instance server was 68ms
+2026/12/07 21:31:22 23488476 e778a83f [DEBUG Client 7048] Client-Safe Instance ID = 2881447206
+2026/12/07 21:31:22 23488510 81d07fba [DEBUG Client 7048] Generating level 14 area "G1_14" with seed 3082003210
+2026/12/07 21:31:22 23488521 82cf0482 [INFO Client 7048] Tile hash: 3454145008
+2026/12/07 21:31:22 23488528 d5541b40 [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 21:31:22 23488538 a08bb559 [INFO Client 7048] [SCENE] Set Source [宅第壁壘]
+2026/12/07 21:31:23 23489550 6096be9c [INFO Client 7048] [LOADING SCREEN] (宅第壁壘) Duration = 3.87 s
+2026/12/07 21:31:23 23489563 4c220031 [INFO Client 7048] : 你已進入：宅第壁壘。
+2026/12/07 21:32:36 23562591 24cb0a91 [INFO Client 7048] : Jackie (武僧) is now level 20
+2026/12/07 21:32:41 23567619 216200fb [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 21:35:22 23728640 cc38ae77 [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 21:35:22 23728647 8ffd8f3e [INFO Client 7048] Connecting to instance server at 185.41.141.78:6112
+2026/12/07 21:35:22 23728678 45ba266d [DEBUG Client 7048] Connect time to instance server was 32ms
+2026/12/07 21:35:22 23728712 c3ee458a [DEBUG Client 7048] Client-Safe Instance ID = 1321743156
+2026/12/07 21:35:22 23728730 3aa67e24 [DEBUG Client 7048] Generating level 15 area "G1_15" with seed 2099899940
+2026/12/07 21:35:22 23728739 b2f554ec [INFO Client 7048] Tile hash: 1906778171
+2026/12/07 21:35:22 23728775 a881bbac [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 21:35:22 23728782 07d66403 [INFO Client 7048] [SCENE] Set Source [奧格姆宅第]
+2026/12/07 21:35:23 23729795 365beca3 [INFO Client 7048] [LOADING SCREEN] (奧格姆宅第) Duration = 2.81 s
+2026/12/07 21:35:23 23729808 6437957c [INFO Client 7048] : 你已進入：奧格姆宅第。
+2026/12/07 21:37:07 23833811 a524b7e0 [INFO Client 7048] : Jackie (武僧) is now level 21
+2026/12/07 21:37:12 23838820 a01c5760 [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 21:38:18 23904837 b3e073d9 [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 21:38:18 23904868 8a2872b7 [INFO Client 7048] Connecting to instance server at 185.41.141.186:6112
+2026/12/07 21:38:18 23904883 d5e1bcb0 [DEBUG Client 7048] Connect time to instance server was 26ms
+2026/12/07 21:38:18 23904922 50024fef [DEBUG Client 7048] Client-Safe Instance ID = 720479507
+2026/12/07 21:38:18 23904935 ff44bab9 [DEBUG Client 7048] Generating level 15 area "G1_TOWN" with seed 163936032
+2026/12/07 21:38:18 23904944 a2c64f75 [INFO Client 7048] Tile hash: 565332644
+2026/12/07 21:38:18 23904979 eabea608 [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 21:38:18 23904991 c34c11d3 [INFO Client 7048] [SCENE] Set Source [皆伐營地]
+2026/12/07 21:38:19 23906021 a12c085b [INFO Client 7048] [LOADING SCREEN] (皆伐營地) Duration = 3.87 s
+2026/12/07 21:38:19 23906040 f680a5b0 [INFO Client 7048] : 你已進入：皆伐營地。
+2026/12/07 21:40:12 24019051 d2f9526a [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 21:40:12 24019069 d98c791a [INFO Client 7048] Connecting to instance server at 185.41.141.85:6112
+2026/12/07 21:40:12 24019106 114995f4 [DEBUG Client 7048] Connect time to instance server was 86ms
+2026/12/07 21:40:12 24019133 aaf2cf35 [DEBUG Client 7048] Client-Safe Instance ID = 1872476016
+2026/12/07 21:40:12 24019136 7492728a [DEBUG Client 7048] Generating level 16 area "G2_1" with seed 3094353805
+2026/12/07 21:40:12 24019144 a2eeb01f [INFO Client 7048] Tile hash: 1377399411
+2026/12/07 21:40:12 24019162 f1bc6a0e [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 21:40:12 24019164 36e287de [INFO Client 7048] [SCENE] Set Source [瓦斯提里郊區]
+2026/12/07 21:40:13 24020181 89bb255c [INFO Client 7048] [LOADING SCREEN] (瓦斯提里郊區) Duration = 2.26 s
+2026/12/07 21:40:13 24020207 97f1c632 [INFO Client 7048] : 你已進入：瓦斯提里郊區。
+2026/12/07 21:41:50 24117220 6e02164d [INFO Client 7048] : Jackie (武僧) is now level 22
+2026/12/07 21:41:55 24122229 b17bfddb [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 21:43:38 24225258 df16ffa3 [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 21:43:38 24225281 620312ec [INFO Client 7048] Connecting to instance server at 185.41.141.118:6112
+2026/12/07 21:43:38 24225321 412c1543 [DEBUG Client 7048] Connect time to instance server was 80ms
+2026/12/07 21:43:38 24225334 94b05be9 [DEBUG Client 7048] Client-Safe Instance ID = 2742081090
+2026/12/07 21:43:38 24225363 312f7401 [DEBUG Client 7048] Generating level 32 area "G2_TOWN" with seed 2044857894
+2026/12/07 21:43:38 24225394 d99bbc75 [INFO Client 7048] Tile hash: 3343993364
+2026/12/07 21:43:38 24225431 56772f27 [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 21:43:38 24225451 121dbecc [INFO Client 7048] [SCENE] Set Source [阿杜拉車隊]
+2026/12/07 21:43:39 24226490 a0542e05 [INFO Client 7048] [LOADING SCREEN] (阿杜拉車隊) Duration = 1.51 s
+2026/12/07 21:43:39 24226521 38e5822f [INFO Client 7048] : 你已進入：阿杜拉車隊。
+2026/12/07 21:47:16 24443558 e285283f [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 21:47:16 24443578 de810c0e [INFO Client 7048] Connecting to instance server at 185.41.141.34:6112
+2026/12/07 21:47:16 24443613 d63ca326 [DEBUG Client 7048] Connect time to instance server was 46ms
+2026/12/07 21:47:16 24443633 191d950b [DEBUG Client 7048] Client-Safe Instance ID = 3635891186
+2026/12/07 21:47:16 24443635 32aa009f [DEBUG Client 7048] Generating level 17 area "G2_10_1" with seed 54226585
+2026/12/07 21:47:16 24443639 51a5cacd [INFO Client 7048] Tile hash: 1444681207
+2026/12/07 21:47:16 24443674 4182ba9d [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 21:47:16 24443696 d29883fc [INFO Client 7048] [SCENE] Set Source [莫頓挖石場]
+2026/12/07 21:47:17 24444723 787bd7c3 [INFO Client 7048] [LOADING SCREEN] (莫頓挖石場) Duration = 2.32 s
+2026/12/07 21:47:17 24444725 485a2da0 [INFO Client 7048] : 你已進入：莫頓挖石場。
+2026/12/07 21:49:01 24548762 21c133c8 [INFO Client 7048] : Jackie (武僧) is now level 23
+2026/12/07 21:49:06 24553776 26893d9b [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 21:50:47 24654815 c56c793f [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 21:50:47 24654820 a217014f [INFO Client 7048] Connecting to instance server at 185.41.141.98:6112
+2026/12/07 21:50:47 24654838 a525d10f [DEBUG Client 7048] Connect time to instance server was 77ms
+2026/12/07 21:50:47 24654870 7a92bb16 [DEBUG Client 7048] Client-Safe Instance ID = 453310331
+2026/12/07 21:50:47 24654886 26b9b7a1 [DEBUG Client 7048] Generating level 18 area "G2_10_2" with seed 3439355165
+2026/12/07 21:50:47 24654906 d958a0c4 [INFO Client 7048] Tile hash: 2526267788
+2026/12/07 21:50:47 24654921 33f220a7 [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 21:50:47 24654961 b421e771 [INFO Client 7048] [SCENE] Set Source [莫頓礦坑]
+2026/12/07 21:50:48 24655983 9760ef21 [INFO Client 7048] [LOADING SCREEN] (莫頓礦坑) Duration = 3.77 s
+2026/12/07 21:50:48 24656023 b3c5268d [INFO Client 7048] : 你已進入：莫頓礦坑。
+2026/12/07 21:52:08 24736057 682175f0 [INFO Client 7048] : Jackie (武僧) is now level 24
+2026/12/07 21:52:13 24741073 a4e335c4 [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 21:54:07 24855109 0fd8547e [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 21:54:07 24855125 236b4e8a [INFO Client 7048] Connecting to instance server at 185.41.141.68:6112
+2026/12/07 21:54:07 24855153 1e90ffe0 [DEBUG Client 7048] Connect time to instance server was 70ms
+2026/12/07 21:54:07 24855179 651f95c3 [DEBUG Client 7048] Client-Safe Instance ID = 2057584302
+2026/12/07 21:54:07 24855204 48ea698c [DEBUG Client 7048] Generating level 32 area "G2_TOWN" with seed 2039092998
+2026/12/07 21:54:07 24855220 395d2bc5 [INFO Client 7048] Tile hash: 1023901662
+2026/12/07 21:54:07 24855224 8858a9ef [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 21:54:07 24855258 d142481d [INFO Client 7048] [SCENE] Set Source [阿杜拉車隊]
+2026/12/07 21:54:08 24856297 f2157eae [INFO Client 7048] [LOADING SCREEN] (阿杜拉車隊) Duration = 3.66 s
+2026/12/07 21:54:08 24856332 acad6e51 [INFO Client 7048] : 你已進入：阿杜拉車隊。
+2026/12/07 21:55:08 24916336 63224d94 [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 21:55:08 24916364 66ca8170 [INFO Client 7048] Connecting to instance server at 185.41.141.183:6112
+2026/12/07 21:55:08 24916397 45d490e1 [DEBUG Client 7048] Connect time to instance server was 49ms
+2026/12/07 21:55:08 24916421 82a2906e [DEBUG Client 7048] Client-Safe Instance ID = 533697503
+2026/12/07 21:55:08 24916455 f129b667 [DEBUG Client 7048] Generating level 19 area "G2_2" with seed 1551419738
+2026/12/07 21:55:08 24916487 94b4a52f [INFO Client 7048] Tile hash: 3460613330
+2026/12/07 21:55:08 24916492 b46f38ff [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 21:55:08 24916522 bc0a9d17 [INFO Client 7048] [SCENE] Set Source [叛徒之路]
+2026/12/07 21:55:09 24917540 0656ee54 [INFO Client 7048] [LOADING SCREEN] (叛徒之路) Duration = 3.11 s
+2026/12/07 21:55:09 24917542 7a8159ee [INFO Client 7048] : 你已進入：叛徒之路。
+2026/12/07 21:55:44 24952551 a61e780d [INFO Client 7048] : Jackie (武僧) is now level 25
+2026/12/07 21:55:49 24957561 34dcb577 [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 21:58:11 25099577 89a652fd [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 21:58:11 25099617 25156549 [INFO Client 7048] Connecting to instance server at 185.41.141.14:6112
+2026/12/07 21:58:11 25099624 a4387624 [DEBUG Client 7048] Connect time to instance server was 57ms
+2026/12/07 21:58:11 25099659 162b7c71 [DEBUG Client 7048] Client-Safe Instance ID = 2496399094
+2026/12/07 21:58:11 25099668 6ff8cad8 [DEBUG Client 7048] Generating level 20 area "G2_3" with seed 2913360281
+2026/12/07 21:58:11 25099677 08ad173b [INFO Client 7048] Tile hash: 3137654718
+2026/12/07 21:58:11 25099697 82efb52c [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 21:58:11 25099715 7924e06f [INFO Client 7048] [SCENE] Set Source [哈拉妮關口]
+2026/12/07 21:58:12 25100751 5aece4ea [INFO Client 7048] [LOADING SCREEN] (哈拉妮關口) Duration = 1.14 s
+2026/12/07 21:58:12 25100773 afb36e73 [INFO Client 7048] : 你已進入：哈拉妮關口。
+2026/12/07 21:58:54 25142812 5c0c0310 [INFO Client 7048] : Jackie (武僧) is now level 26
+2026/12/07 21:58:59 25147819 9beca1db [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 22:01:28 25296843 cb8616c1 [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 22:01:28 25296861 ce0e162c [INFO Client 7048] Connecting to instance server at 185.41.141.244:6112
+2026/12/07 22:01:28 25296880 8263b35f [DEBUG Client 7048] Connect time to instance server was 81ms
+2026/12/07 22:01:28 25296890 068c4239 [DEBUG Client 7048] Client-Safe Instance ID = 2677888367
+2026/12/07 22:01:28 25296912 6f1e6168 [DEBUG Client 7048] Generating level 32 area "G2_TOWN" with seed 190318904
+2026/12/07 22:01:28 25296913 59747fe0 [INFO Client 7048] Tile hash: 3698253807
+2026/12/07 22:01:28 25296948 b720408d [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 22:01:28 25296952 dcb649f4 [INFO Client 7048] [SCENE] Set Source [阿杜拉車隊]
+2026/12/07 22:01:29 25297987 81b1ea7a [INFO Client 7048] [LOADING SCREEN] (阿杜拉車隊) Duration = 2.99 s
+2026/12/07 22:01:29 25298027 c524d872 [INFO Client 7048] : 你已進入：阿杜拉車隊。
+2026/12/07 22:04:20 25469055 6b5e860c [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 22:04:20 25469067 299fdd29 [INFO Client 7048] Connecting to instance server at 185.41.141.63:6112
+2026/12/07 22:04:20 25469069 97d3b337 [DEBUG Client 7048] Connect time to instance server was 25ms
+2026/12/07 22:04:20 25469092 ac544c13 [DEBUG Client 7048] Client-Safe Instance ID = 3363720383
+2026/12/07 22:04:20 25469111 0516fa55 [DEBUG Client 7048] Generating level 21 area "G2_5_1" with seed 779132340
+2026/12/07 22:04:20 25469114 f7e77021 [INFO Client 7048] Tile hash: 3984156092
+2026/12/07 22:04:20 25469130 90e03610 [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 22:04:20 25469145 6720a86b [INFO Client 7048] [SCENE] Set Source [乳齒象惡地]
+2026/12/07 22:04:21 25470169 1c61518d [INFO Client 7048] [LOADING SCREEN] (乳齒象惡地) Duration = 1.19 s
+2026/12/07 22:04:21 25470208 e9a56f41 [INFO Client 7048] : 你已進入：乳齒象惡地。
+2026/12/07 22:04:59 25508224 3bbd38cd [INFO Client 7048] : Jackie (武僧) is now level 27
+2026/12/07 22:05:04 25513260 309e97e4 [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 22:06:30 25599261 b131968c [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 22:06:30 25599267 800d197e [INFO Client 7048] Connecting to instance server at 185.41.141.105:6112
+2026/12/07 22:06:30 25599305 a6d221a1 [DEBUG Client 7048] Connect time to instance server was 55ms
+2026/12/07 22:06:30 25599309 868bf690 [DEBUG Client 7048] Client-Safe Instance ID = 1050265483
+2026/12/07 22:06:30 25599343 ebc4e101 [DEBUG Client 7048] Generating level 22 area "G2_5_2" with seed 2222382435
+2026/12/07 22:06:30 25599371 ea3137d5 [INFO Client 7048] Tile hash: 1831484312
+2026/12/07 22:06:30 25599380 27a07bb2 [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 22:06:30 25599408 212eeba1 [INFO Client 7048] [SCENE] Set Source [骨坑]
+2026/12/07 22:06:31 25600432 0d840e3e [INFO Client 7048] [LOADING SCREEN] (骨坑) Duration = 2.38 s
+2026/12/07 22:06:31 25600469 2ec59967 [INFO Client 7048] : 你已進入：骨坑。
+2026/12/07 22:08:07 25696498 f22e6f14 [INFO Client 7048] : Jackie (武僧) is now level 28
+2026/12/07 22:08:12 25701526 9968078e [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 22:11:57 25926555 299291ff [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 22:11:57 25926594 fda3ff5f [INFO Client 7048] Connecting to instance server at 185.41.141.128:6112
+2026/12/07 22:11:57 25926617 25482047 [DEBUG Client 7048] Connect time to instance server was 36ms
+2026/12/07 22:11:57 25926634 b4867fe2 [DEBUG Client 7048] Client-Safe Instance ID = 198925101
+2026/12/07 22:11:57 25926644 a34955ea [DEBUG Client 7048] Generating level 32 area "G2_TOWN" with seed 803862854
+2026/12/07 22:11:57 25926681 a15524e7 [INFO Client 7048] Tile hash: 1870335597
+2026/12/07 22:11:57 25926698 fb193b2e [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 22:11:57 25926727 78542470 [INFO Client 7048] [SCENE] Set Source [阿杜拉車隊]
+2026/12/07 22:11:58 25927755 6f74328f [INFO Client 7048] [LOADING SCREEN] (阿杜拉車隊) Duration = 2.39 s
+2026/12/07 22:11:58 25927773 c65adf39 [INFO Client 7048] : 你已進入：阿杜拉車隊。
+2026/12/07 22:13:54 26043796 c02c24ea [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 22:13:54 26043799 d23e1f18 [INFO Client 7048] Connecting to instance server at 185.41.141.163:6112
+2026/12/07 22:13:54 26043839 d5f348cc [DEBUG Client 7048] Connect time to instance server was 70ms
+2026/12/07 22:13:54 26043867 4d6013aa [DEBUG Client 7048] Client-Safe Instance ID = 219854470
+2026/12/07 22:13:54 26043869 f903f776 [DEBUG Client 7048] Generating level 21 area "G2_4_1" with seed 3999757045
+2026/12/07 22:13:54 26043900 91a4b4dc [INFO Client 7048] Tile hash: 2453002736
+2026/12/07 22:13:54 26043917 afb64ee2 [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 22:13:54 26043935 3f43c29b [INFO Client 7048] [SCENE] Set Source [凱斯城]
+2026/12/07 22:13:55 26044965 5d734e49 [INFO Client 7048] [LOADING SCREEN] (凱斯城) Duration = 2.40 s
+2026/12/07 22:13:55 26044999 d8d8e75e [INFO Client 7048] : 你已進入：凱斯城。
+2026/12/07 22:15:44 26154029 e84c275a [INFO Client 7048] : Jackie (武僧) is now level 29
+2026/12/07 22:15:49 26159045 8e5c3cef [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 22:19:05 26355056 75fbb3ca [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 22:19:05 26355080 6b795aa8 [INFO Client 7048] Connecting to instance server at 185.41.141.75:6112
+2026/12/07 22:19:05 26355113 af3e8492 [DEBUG Client 7048] Connect time to instance server was 34ms
+2026/12/07 22:19:05 26355129 bf3c9ed1 [DEBUG Client 7048] Client-Safe Instance ID = 3956220161
+2026/12/07 22:19:05 26355154 1dfec06b [DEBUG Client 7048] Generating level 22 area "G2_4_2" with seed 2804913553
+2026/12/07 22:19:05 26355193 762255d6 [INFO Client 7048] Tile hash: 1958236995
+2026/12/07 22:19:05 26355233 8572f656 [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 22:19:05 26355263 171453c8 [INFO Client 7048] [SCENE] Set Source [失落之城]
+2026/12/07 22:19:06 26356288 73da16b2 [INFO Client 7048] [LOADING SCREEN] (失落之城) Duration = 3.89 s
+2026/12/07 22:19:06 26356328 f1053937 [INFO Client 7048] : 你已進入：失落之城。
+2026/12/07 22:21:05 26475352 e9cc4e7f [INFO Client 7048] : Jackie (武僧) is now level 30
+2026/12/07 22:21:10 26480388 594ade28 [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 22:22:52 26582398 3bc1d4db [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 22:22:52 26582410 6893926f [INFO Client 7048] Connecting to instance server at 185.41.141.172:6112
+2026/12/07 22:22:52 26582442 b55323dc [DEBUG Client 7048] Connect time to instance server was 77ms
+2026/12/07 22:22:52 26582454 683120b0 [DEBUG Client 7048] Client-Safe Instance ID = 3201143079
+2026/12/07 22:22:52 26582475 9201f39e [DEBUG Client 7048] Generating level 23 area "G2_4_3" with seed 1133761033
+2026/12/07 22:22:52 26582495 a5978a81 [INFO Client 7048] Tile hash: 1839126552
+2026/12/07 22:22:52 26582512 ab991787 [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 22:22:52 26582533 aadb7166 [INFO Client 7048] [SCENE] Set Source [掩埋神殿]
+2026/12/07 22:22:53 26583571 0a4f618b [INFO Client 7048] [LOADING SCREEN] (掩埋神殿) Duration = 1.03 s
+2026/12/07 22:22:53 26583585 7469026f [INFO Client 7048] : 你已進入：掩埋神殿。
+2026/12/07 22:23:35 26625593 02bc4161 [INFO Client 7048] : Jackie (武僧) is now level 31
+2026/12/07 22:23:40 26630617 52907123 [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 22:27:14 26844638 bbb069c1 [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 22:27:14 26844650 bf66107b [INFO Client 7048] Connecting to instance server at 185.41.141.105:6112
+2026/12/07 22:27:14 26844656 86e1b5ca [DEBUG Client 7048] Connect time to instance server was 61ms
+2026/12/07 22:27:14 26844687 66ffe372 [DEBUG Client 7048] Client-Safe Instance ID = 2675997723
+2026/12/07 22:27:14 26844703 71d67bbb [DEBUG Client 7048] Generating level 32 area "G2_TOWN" with seed 2662964404
+2026/12/07 22:27:14 26844710 9a6ee972 [INFO Client 7048] Tile hash: 3901370886
+2026/12/07 22:27:14 26844712 5835b564 [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 22:27:14 26844714 4d911afa [INFO Client 7048] [SCENE] Set Source [阿杜拉車隊]
+2026/12/07 22:27:15 26845718 0268ab7e [INFO Client 7048] [LOADING SCREEN] (阿杜拉車隊) Duration = 2.48 s
+2026/12/07 22:27:15 26845740 67e24b7e [INFO Client 7048] : 你已進入：阿杜拉車隊。
+2026/12/07 22:30:17 27027780 f8786bb1 [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 22:30:17 27027811 a38da98c [INFO Client 7048] Connecting to instance server at 185.41.141.3:6112
+2026/12/07 22:30:17 27027826 bdaaf8a5 [DEBUG Client 7048] Connect time to instance server was 46ms
+2026/12/07 22:30:17 27027847 2a7aff3e [DEBUG Client 7048] Client-Safe Instance ID = 2729671560
+2026/12/07 22:30:17 27027867 c7edb70a [DEBUG Client 7048] Generating level 21 area "G2_6" with seed 1434423944
+2026/12/07 22:30:17 27027893 9170ae1a [INFO Client 7048] Tile hash: 3665660836
+2026/12/07 22:30:17 27027932 b9e8625d [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 22:30:17 27027964 77231cc8 [INFO Client 7048] [SCENE] Set Source [泰坦之谷]
+2026/12/07 22:30:18 27028970 80f215e0 [INFO Client 7048] [LOADING SCREEN] (泰坦之谷) Duration = 3.29 s
+2026/12/07 22:30:18 27028984 92bbe3ed [INFO Client 7048] : 你已進入：泰坦之谷。
+2026/12/07 22:31:34 27105000 5c9779fe [INFO Client 7048] : Jackie (武僧) is now level 32
+2026/12/07 22:31:39 27110024 fb2cb2bd [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 22:33:25 27216040 8a03c75e [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 22:33:25 27216080 39971b17 [INFO Client 7048] Connecting to instance server at 185.41.141.209:6112
+2026/12/07 22:33:25 27216118 77eb3e95 [DEBUG Client 7048] Connect time to instance server was 46ms
+2026/12/07 22:33:25 27216144 dce25ca6 [DEBUG Client 7048] Client-Safe Instance ID = 1122824581
+2026/12/07 22:33:25 27216182 341aaa9b [DEBUG Client 7048] Generating level 22 area "G2_7" with seed 1141545539
+2026/12/07 22:33:25 27216193 0066212b [INFO Client 7048] Tile hash: 2293953947
+2026/12/07 22:33:25 27216219 c46218ed [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 22:33:25 27216250 bd5f601c [INFO Client 7048] [SCENE] Set Source [泰坦石窟]
+2026/12/07 22:33:26 27217262 ad48da01 [INFO Client 7048] [LOADING SCREEN] (泰坦石窟) Duration = 2.09 s
+2026/12/07 22:33:26 27217275 ba047f17 [INFO Client 7048] : 你已進入：泰坦石窟。
+2026/12/07 22:35:25 27336314 ecc9bafa [INFO Client 7048] : Jackie (武僧) is now level 33
+2026/12/07 22:35:30 27341326 d80d7a39 [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 22:38:34 27525366 01b2b965 [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 22:38:34 27525375 eaec982c [INFO Client 7048] Connecting to instance server at 185.41.141.204:6112
+2026/12/07 22:38:34 27525389 005efedc [DEBUG Client 7048] Connect time to instance server was 46ms
+2026/12/07 22:38:34 27525395 74db9775 [DEBUG Client 7048] Client-Safe Instance ID = 2767894535
+2026/12/07 22:38:34 27525408 bdbcc369 [DEBUG Client 7048] Generating level 32 area "G2_TOWN" with seed 3344984272
+2026/12/07 22:38:34 27525426 653bf826 [INFO Client 7048] Tile hash: 894078610
+2026/12/07 22:38:34 27525466 d63a0219 [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 22:38:34 27525468 02a9a6fa [INFO Client 7048] [SCENE] Set Source [阿杜拉車隊]
+2026/12/07 22:38:35 27526476 4e0abf27 [INFO Client 7048] [LOADING SCREEN] (阿杜拉車隊) Duration = 2.08 s
+2026/12/07 22:38:35 27526479 922eed65 [INFO Client 7048] : 你已進入：阿杜拉車隊。
+2026/12/07 22:41:08 27679510 61649ba4 [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 22:41:08 27679515 f554e4c3 [INFO Client 7048] Connecting to instance server at 185.41.141.33:6112
+2026/12/07 22:41:08 27679527 2494c0bd [DEBUG Client 7048] Connect time to instance server was 79ms
+2026/12/07 22:41:08 27679557 e90e2383 [DEBUG Client 7048] Client-Safe Instance ID = 3557188712
+2026/12/07 22:41:08 27679562 445551ad [DEBUG Client 7048] Generating level 28 area "G2_8" with seed 2752001962
+2026/12/07 22:41:08 27679593 89a9eeb8 [INFO Client 7048] Tile hash: 734734297
+2026/12/07 22:41:08 27679598 e96e6c26 [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 22:41:08 27679632 b51c992c [INFO Client 7048] [SCENE] Set Source [戴斯哈]
+2026/12/07 22:41:09 27680651 ea706464 [INFO Client 7048] [LOADING SCREEN] (戴斯哈) Duration = 3.40 s
+2026/12/07 22:41:09 27680653 8c0587ae [INFO Client 7048] : 你已進入：戴斯哈。
+2026/12/07 22:42:50 27781667 13ea77a9 [INFO Client 7048] : Jackie (武僧) is now level 34
+2026/12/07 22:42:55 27786694 e947ab72 [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 22:44:27 27878706 963be8a0 [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 22:44:27 27878736 ecd297ea [INFO Client 7048] Connecting to instance server at 185.41.141.80:6112
+2026/12/07 22:44:27 27878739 b242ae02 [DEBUG Client 7048] Connect time to instance server was 45ms
+2026/12/07 22:44:27 27878769 c89521f5 [DEBUG Client 7048] Client-Safe Instance ID = 1550358460
+2026/12/07 22:44:27 27878779 fba80ccb [DEBUG Client 7048] Generating level 29 area "G2_9_1" with seed 268200648
+2026/12/07 22:44:27 27878819 59d6c06d [INFO Client 7048] Tile hash: 1080880660
+2026/12/07 22:44:27 27878839 cdeb1a40 [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 22:44:27 27878846 d98d5a3d [INFO Client 7048] [SCENE] Set Source [悼念之路]
+2026/12/07 22:44:28 27879861 07609a22 [INFO Client 7048] [LOADING SCREEN] (悼念之路) Duration = 1.57 s
+2026/12/07 22:44:28 27879882 1e756385 [INFO Client 7048] : 你已進入：悼念之路。
+2026/12/07 22:45:32 27943889 5f7d8026 [INFO Client 7048] : Jackie (武僧) is now level 35
+2026/12/07 22:45:37 27948894 812edc00 [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 22:49:14 28165903 59f1d4ea [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 22:49:14 28165931 bb8a97e9 [INFO Client 7048] Connecting to instance server at 185.41.141.35:6112
+2026/12/07 22:49:14 28165951 8d9a6507 [DEBUG Client 7048] Connect time to instance server was 45ms
+2026/12/07 22:49:14 28165953 c0975c4e [DEBUG Client 7048] Client-Safe Instance ID = 3368308186
+2026/12/07 22:49:14 28165975 a388c609 [DEBUG Client 7048] Generating level 30 area "G2_9_2" with seed 75026647
+2026/12/07 22:49:14 28165980 dc70e0e3 [INFO Client 7048] Tile hash: 742595846
+2026/12/07 22:49:14 28166015 c0d367af [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 22:49:14 28166019 230b50ca [INFO Client 7048] [SCENE] Set Source [戴斯哈尖塔]
+2026/12/07 22:49:15 28167051 fb3011a1 [INFO Client 7048] [LOADING SCREEN] (戴斯哈尖塔) Duration = 3.92 s
+2026/12/07 22:49:15 28167078 ad4458ce [INFO Client 7048] : 你已進入：戴斯哈尖塔。
+2026/12/07 22:50:30 28242109 a9a5235a [INFO Client 7048] : Jackie (武僧) is now level 36
+2026/12/07 22:50:35 28247128 4c0c5d80 [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 22:51:51 28323138 f638695f [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 22:51:51 28323146 01c48e86 [INFO Client 7048] Connecting to instance server at 185.41.141.191:6112
+2026/12/07 22:51:51 28323156 5a2d1bd0 [DEBUG Client 7048] Connect time to instance server was 31ms
+2026/12/07 22:51:51 28323166 f2d23012 [DEBUG Client 7048] Client-Safe Instance ID = 3922953196
+2026/12/07 22:51:51 28323203 adaa6a07 [DEBUG Client 7048] Generating level 32 area "G2_TOWN" with seed 1291308276
+2026/12/07 22:51:51 28323238 210ae8a1 [INFO Client 7048] Tile hash: 3877434399
+2026/12/07 22:51:51 28323244 fdfb0286 [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 22:51:51 28323259 9254308a [INFO Client 7048] [SCENE] Set Source [阿杜拉車隊]
+2026/12/07 22:51:52 28324274 ce178561 [INFO Client 7048] [LOADING SCREEN] (阿杜拉車隊) Duration = 3.18 s
+2026/12/07 22:51:52 28324296 fd2a6c63 [INFO Client 7048] : 你已進入：阿杜拉車隊。
+2026/12/07 22:53:15 28407308 aad54531 [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 22:53:15 28407322 693a8b7d [INFO Client 7048] Connecting to instance server at 185.41.141.113:6112
+2026/12/07 22:53:15 28407344 6ddfdb07 [DEBUG Client 7048] Connect time to instance server was 24ms
+2026/12/07 22:53:15 28407380 584765a6 [DEBUG Client 7048] Client-Safe Instance ID = 2236465464
+2026/12/07 22:53:15 28407392 86eb4b6a [DEBUG Client 7048] Generating level 31 area "G2_12" with seed 3969779651
+2026/12/07 22:53:15 28407395 2010a6e4 [INFO Client 7048] Tile hash: 605032339
+2026/12/07 22:53:15 28407420 2517246c [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 22:53:15 28407447 c41651ec [INFO Client 7048] [SCENE] Set Source [無畏隊]
+2026/12/07 22:53:16 28408462 a22bce35 [INFO Client 7048] [LOADING SCREEN] (無畏隊) Duration = 3.30 s
+2026/12/07 22:53:16 28408480 9d89913c [INFO Client 7048] : 你已進入：無畏隊。
+2026/12/07 22:54:55 28507488 160b1bf2 [INFO Client 7048] : Jackie (武僧) is now level 37
+2026/12/07 22:55:00 28512521 d583d933 [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 22:58:26 28718561 2d63a41a [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 22:58:26 28718601 acb7d00b [INFO Client 7048] Connecting to instance server at 185.41.141.52:6112
+2026/12/07 22:58:26 28718636 f2503cae [DEBUG Client 7048] Connect time to instance server was 29ms
+2026/12/07 22:58:26 28718645 80a9eba7 [DEBUG Client 7048] Client-Safe Instance ID = 1447249337
+2026/12/07 22:58:26 28718661 ad8686db [DEBUG Client 7048] Generating level 32 area "G2_TOWN" with seed 1019052324
+2026/12/07 22:58:26 28718687 74b8c953 [INFO Client 7048] Tile hash: 2055599144
+2026/12/07 22:58:26 28718694 504a5c7f [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 22:58:26 28718709 0c39107e [INFO Client 7048] [SCENE] Set Source [阿杜拉車隊]
+2026/12/07 22:58:27 28719735 04ab91b4 [INFO Client 7048] [LOADING SCREEN] (阿杜拉車隊) Duration = 2.03 s
+2026/12/07 22:58:27 28719772 1df82379 [INFO Client 7048] : 你已進入：阿杜拉車隊。
+2026/12/07 23:00:33 28845795 8dfffea8 [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 23:00:33 28845817 6c4f3066 [INFO Client 7048] Connecting to instance server at 185.41.141.63:6112
+2026/12/07 23:00:33 28845820 23cb6d83 [DEBUG Client 7048] Connect time to instance server was 49ms
+2026/12/07 23:00:33 28845829 eeac1c4f [DEBUG Client 7048] Client-Safe Instance ID = 818770884
+2026/12/07 23:00:33 28845840 64510387 [DEBUG Client 7048] Generating level 29 area "G3_1" with seed 3127871448
+2026/12/07 23:00:33 28845847 a5185dff [INFO Client 7048] Tile hash: 748572751
+2026/12/07 23:00:33 28845867 c38dca49 [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 23:00:33 28845895 76a9abc7 [INFO Client 7048] [SCENE] Set Source [風沙沼澤]
+2026/12/07 23:00:34 28846923 00605189 [INFO Client 7048] [LOADING SCREEN] (風沙沼澤) Duration = 1.02 s
+2026/12/07 23:00:34 28846930 d57efb05 [INFO Client 7048] : 你已進入：風沙沼澤。
+2026/12/07 23:01:08 28880943 6f132ba0 [INFO Client 7048] : Jackie (武僧) is now level 38
+2026/12/07 23:01:13 28885944 315441d7 [INFO Client 7048] #Global chat: hello exiles

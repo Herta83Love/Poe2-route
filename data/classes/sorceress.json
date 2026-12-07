@@ -1,0 +1,32 @@
+{
+  "id": "sorceress",
+  "name": {
+    "en": "Sorceress",
+    "zh-TW": "女巫師"
+  },
+  "build": "電球（Spark）全程主技能",
+  "game_version": "1.0（Bigdaddy）",
+  "sources": [
+    "https://mobalytics.gg/poe-2/builds/lightning-caster-leveling"
+  ],
+  "tips": {
+    "a1-02": [
+      "第一顆寶石切 Ice Nova，與 Frost Bomb 搭配清怪"
+    ],
+    "a1-03": [
+      "神秘營區寶石切 Frost Bomb；撿冰冷殘餘給 Spark 加傷"
+    ],
+    "a1-04": [
+      "吞噬獸的輔助寶石給 Spark"
+    ],
+    "a1-05": [
+      "阿瑞涅輔助寶石給 Spark"
+    ],
+    "a1-06": [
+      "拿到 3 級寶石就學 Orb of Storms，與 Spark 一起用"
+    ],
+    "a1-25": [
+      "拿到 5 級寶石學 Arc，配合閃電灌注爆發"
+    ]
+  }
+}

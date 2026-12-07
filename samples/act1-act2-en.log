@@ -1,0 +1,628 @@
+2026/12/07 20:00:00 18000009 91b7584a [INFO Client 7048] ***** LOG FILE OPENING *****
+2026/12/07 20:00:00 18000014 414c343c [INFO Client 7048] [HTTP2] User agent: PoE poe2_production Windows x64
+2026/12/07 20:01:30 18090046 c2ce6f44 [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 20:01:30 18090077 a6cecc1b [INFO Client 7048] Connecting to instance server at 185.41.141.117:6112
+2026/12/07 20:01:30 18090091 18072e8c [DEBUG Client 7048] Connect time to instance server was 68ms
+2026/12/07 20:01:30 18090093 e4b06ce6 [DEBUG Client 7048] Client-Safe Instance ID = 2195328386
+2026/12/07 20:01:30 18090118 6ec9d286 [DEBUG Client 7048] Generating level 1 area "G1_1" with seed 3589583795
+2026/12/07 20:01:30 18090119 b2221a58 [INFO Client 7048] Tile hash: 2708926326
+2026/12/07 20:01:30 18090148 442e3d43 [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 20:01:30 18090163 9755d4c1 [INFO Client 7048] [SCENE] Set Source [The Riverbank]
+2026/12/07 20:01:31 18091184 07d4bedc [INFO Client 7048] [LOADING SCREEN] (The Riverbank) Duration = 3.84 s
+2026/12/07 20:01:31 18091186 06839eb9 [INFO Client 7048] : You have entered The Riverbank.
+2026/12/07 20:03:24 18204221 025b413f [INFO Client 7048] : Jackie (Monk) is now level 2
+2026/12/07 20:03:29 18209246 afbd67f9 [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 20:05:24 18324274 b9d179e0 [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 20:05:24 18324308 38c0c8fd [INFO Client 7048] Connecting to instance server at 185.41.141.9:6112
+2026/12/07 20:05:24 18324340 8d88348a [DEBUG Client 7048] Connect time to instance server was 76ms
+2026/12/07 20:05:24 18324363 3b1a11df [DEBUG Client 7048] Client-Safe Instance ID = 1101090105
+2026/12/07 20:05:24 18324378 c2cd789a [DEBUG Client 7048] Generating level 15 area "G1_TOWN" with seed 2907042366
+2026/12/07 20:05:24 18324397 ed2f89d9 [INFO Client 7048] Tile hash: 2073981844
+2026/12/07 20:05:24 18324399 6a8ac4ba [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 20:05:24 18324435 ec148cb4 [INFO Client 7048] [SCENE] Set Source [Clearfell Encampment]
+2026/12/07 20:05:25 18325447 a11d459a [INFO Client 7048] [LOADING SCREEN] (Clearfell Encampment) Duration = 2.93 s
+2026/12/07 20:05:25 18325466 1ef2a4f0 [INFO Client 7048] : You have entered Clearfell Encampment.
+2026/12/07 20:07:50 18470499 efba91fc [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 20:07:50 18470527 81f9c1f6 [INFO Client 7048] Connecting to instance server at 185.41.141.249:6112
+2026/12/07 20:07:50 18470547 48beab13 [DEBUG Client 7048] Connect time to instance server was 44ms
+2026/12/07 20:07:50 18470579 d8a064df [DEBUG Client 7048] Client-Safe Instance ID = 2623639457
+2026/12/07 20:07:50 18470605 96c8da19 [DEBUG Client 7048] Generating level 2 area "G1_2" with seed 2170177478
+2026/12/07 20:07:50 18470608 7af027bc [INFO Client 7048] Tile hash: 3764843848
+2026/12/07 20:07:50 18470624 be6521cc [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 20:07:50 18470650 6a107b75 [INFO Client 7048] [SCENE] Set Source [Clearfell]
+2026/12/07 20:07:51 18471674 8c7e134f [INFO Client 7048] [LOADING SCREEN] (Clearfell) Duration = 2.99 s
+2026/12/07 20:07:51 18471698 1622bd79 [INFO Client 7048] : You have entered Clearfell.
+2026/12/07 20:09:17 18557731 1ba16215 [INFO Client 7048] : Jackie (Monk) is now level 3
+2026/12/07 20:09:22 18562742 855c3844 [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 20:12:02 18722766 7d5c8dfc [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 20:12:02 18722768 78255d68 [INFO Client 7048] Connecting to instance server at 185.41.141.189:6112
+2026/12/07 20:12:02 18722788 b410d93c [DEBUG Client 7048] Connect time to instance server was 25ms
+2026/12/07 20:12:02 18722828 97dae38d [DEBUG Client 7048] Client-Safe Instance ID = 3743427490
+2026/12/07 20:12:02 18722854 a5ac06d8 [DEBUG Client 7048] Generating level 3 area "G1_3" with seed 2483246606
+2026/12/07 20:12:02 18722865 8092b4d4 [INFO Client 7048] Tile hash: 831644238
+2026/12/07 20:12:02 18722880 fb695ffb [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 20:12:02 18722881 c541013d [INFO Client 7048] [SCENE] Set Source [Mud Burrow]
+2026/12/07 20:12:03 18723917 3b6fe507 [INFO Client 7048] [LOADING SCREEN] (Mud Burrow) Duration = 1.60 s
+2026/12/07 20:12:03 18723943 83868a29 [INFO Client 7048] : You have entered Mud Burrow.
+2026/12/07 20:12:23 18743966 f3d4e711 [INFO Client 7048] : Kalandra has joined the area.
+2026/12/07 20:12:38 18759003 5a702cfa [INFO Client 7048] : Kalandra (Witch) is now level 9
+2026/12/07 20:14:06 18847021 a8c24d42 [INFO Client 7048] : Jackie (Monk) is now level 4
+2026/12/07 20:14:11 18852057 9be3cecb [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 20:15:12 18913082 c89da11b [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 20:15:12 18913115 cf23cae8 [INFO Client 7048] Connecting to instance server at 185.41.141.221:6112
+2026/12/07 20:15:12 18913149 c7038069 [DEBUG Client 7048] Connect time to instance server was 36ms
+2026/12/07 20:15:12 18913163 6d14475b [DEBUG Client 7048] Client-Safe Instance ID = 2511013676
+2026/12/07 20:15:12 18913194 deb8fc4c [DEBUG Client 7048] Generating level 4 area "G1_4" with seed 241047739
+2026/12/07 20:15:12 18913231 8ded3c96 [INFO Client 7048] Tile hash: 1666529388
+2026/12/07 20:15:12 18913244 f0e642f4 [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 20:15:12 18913277 69d495dd [INFO Client 7048] [SCENE] Set Source [The Grelwood]
+2026/12/07 20:15:13 18914300 6a17b9af [INFO Client 7048] [LOADING SCREEN] (The Grelwood) Duration = 2.45 s
+2026/12/07 20:15:13 18914323 0067dba8 [INFO Client 7048] : You have entered The Grelwood.
+2026/12/07 20:16:51 19012358 9f9d0129 [INFO Client 7048] : Jackie (Monk) is now level 5
+2026/12/07 20:16:56 19017398 54c56c9a [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 20:18:26 19107428 99901c04 [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 20:18:26 19107443 a2a7ae1f [INFO Client 7048] Connecting to instance server at 185.41.141.9:6112
+2026/12/07 20:18:26 19107479 959f3a51 [DEBUG Client 7048] Connect time to instance server was 42ms
+2026/12/07 20:18:26 19107485 cc667e97 [DEBUG Client 7048] Client-Safe Instance ID = 876461326
+2026/12/07 20:18:26 19107502 084f3dd6 [DEBUG Client 7048] Generating level 15 area "G1_town" with seed 2366652116
+2026/12/07 20:18:26 19107507 154ed512 [INFO Client 7048] Tile hash: 3715266496
+2026/12/07 20:18:26 19107509 73f7ba8e [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 20:18:26 19107510 c10faa40 [INFO Client 7048] [SCENE] Set Source [Clearfell Encampment]
+2026/12/07 20:18:27 19108526 44c5b476 [INFO Client 7048] [LOADING SCREEN] (Clearfell Encampment) Duration = 3.27 s
+2026/12/07 20:18:27 19108534 cc1b0c3e [INFO Client 7048] : You have entered Clearfell Encampment.
+2026/12/07 20:19:07 19148574 2f429ce5 [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 20:19:07 19148593 11cbc288 [INFO Client 7048] Connecting to instance server at 185.41.141.90:6112
+2026/12/07 20:19:07 19148604 4155d7ef [DEBUG Client 7048] Connect time to instance server was 41ms
+2026/12/07 20:19:07 19148615 a81aa40a [DEBUG Client 7048] Client-Safe Instance ID = 2365081540
+2026/12/07 20:19:07 19148634 7467537a [DEBUG Client 7048] Generating level 4 area "G1_4" with seed 1172158590
+2026/12/07 20:19:07 19148655 7f1a355e [INFO Client 7048] Tile hash: 3117753764
+2026/12/07 20:19:07 19148686 1d3b993f [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 20:19:07 19148688 4fdf8e1a [INFO Client 7048] [SCENE] Set Source [The Grelwood]
+2026/12/07 20:19:08 19149715 cbd3f5e0 [INFO Client 7048] [LOADING SCREEN] (The Grelwood) Duration = 2.16 s
+2026/12/07 20:19:08 19149728 4227de21 [INFO Client 7048] : You have entered The Grelwood.
+2026/12/07 20:20:35 19236745 e65a8149 [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 20:20:35 19236778 fa0b8518 [INFO Client 7048] Connecting to instance server at 185.41.141.188:6112
+2026/12/07 20:20:35 19236817 6e80fa48 [DEBUG Client 7048] Connect time to instance server was 46ms
+2026/12/07 20:20:35 19236819 39b21c95 [DEBUG Client 7048] Client-Safe Instance ID = 3609158628
+2026/12/07 20:20:35 19236845 257e8454 [DEBUG Client 7048] Generating level 5 area "G1_5" with seed 76727542
+2026/12/07 20:20:35 19236856 721754ef [INFO Client 7048] Tile hash: 251724219
+2026/12/07 20:20:35 19236889 ad9cedde [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 20:20:35 19236917 8b7199cd [INFO Client 7048] [SCENE] Set Source [The Red Vale]
+2026/12/07 20:20:36 19237951 736a947a [INFO Client 7048] [LOADING SCREEN] (The Red Vale) Duration = 3.50 s
+2026/12/07 20:20:36 19237966 861e02ec [INFO Client 7048] : You have entered The Red Vale.
+2026/12/07 20:22:29 19350968 6518093d [INFO Client 7048] : Jackie (Monk) is now level 6
+2026/12/07 20:22:34 19356005 cdaaac43 [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 20:24:56 19498033 0f0c8a89 [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 20:24:56 19498053 202cc828 [INFO Client 7048] Connecting to instance server at 185.41.141.190:6112
+2026/12/07 20:24:56 19498057 4e6f5a94 [DEBUG Client 7048] Connect time to instance server was 47ms
+2026/12/07 20:24:56 19498062 4f73fd94 [DEBUG Client 7048] Client-Safe Instance ID = 403769600
+2026/12/07 20:24:56 19498082 be6c6fe9 [DEBUG Client 7048] Generating level 15 area "G1_TOWN" with seed 3939242255
+2026/12/07 20:24:56 19498109 909ff497 [INFO Client 7048] Tile hash: 779495568
+2026/12/07 20:24:56 19498126 21615022 [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 20:24:56 19498127 8f8b2b83 [INFO Client 7048] [SCENE] Set Source [Clearfell Encampment]
+2026/12/07 20:24:57 19499130 973082d6 [INFO Client 7048] [LOADING SCREEN] (Clearfell Encampment) Duration = 3.64 s
+2026/12/07 20:24:57 19499144 f652d008 [INFO Client 7048] : You have entered Clearfell Encampment.
+2026/12/07 20:28:22 19704174 2be88b46 [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 20:28:22 19704214 82458cc8 [INFO Client 7048] Connecting to instance server at 185.41.141.213:6112
+2026/12/07 20:28:22 19704239 334de73d [DEBUG Client 7048] Connect time to instance server was 24ms
+2026/12/07 20:28:22 19704246 34accd78 [DEBUG Client 7048] Client-Safe Instance ID = 1590056820
+2026/12/07 20:28:22 19704274 976699cc [DEBUG Client 7048] Generating level 4 area "G1_4" with seed 2462659966
+2026/12/07 20:28:22 19704306 1abb8ba3 [INFO Client 7048] Tile hash: 933733246
+2026/12/07 20:28:22 19704331 4bcb6b22 [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 20:28:22 19704364 7ff2e341 [INFO Client 7048] [SCENE] Set Source [The Grelwood]
+2026/12/07 20:28:23 19705404 df229650 [INFO Client 7048] [LOADING SCREEN] (The Grelwood) Duration = 1.05 s
+2026/12/07 20:28:23 19705430 e65150b5 [INFO Client 7048] : You have entered The Grelwood.
+2026/12/07 20:29:29 19771432 282ee0bc [INFO Client 7048] : Jackie (Monk) is now level 7
+2026/12/07 20:29:34 19776445 db87872d [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 20:31:57 19919482 c85f0d46 [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 20:31:57 19919504 6de2b33b [INFO Client 7048] Connecting to instance server at 185.41.141.36:6112
+2026/12/07 20:31:57 19919522 aca91679 [DEBUG Client 7048] Connect time to instance server was 47ms
+2026/12/07 20:31:57 19919547 eea3d685 [DEBUG Client 7048] Client-Safe Instance ID = 514056766
+2026/12/07 20:31:57 19919570 ea190b2a [DEBUG Client 7048] Generating level 15 area "G1_TOWN" with seed 2352037998
+2026/12/07 20:31:57 19919605 7c081bb7 [INFO Client 7048] Tile hash: 3889849943
+2026/12/07 20:31:57 19919640 3c116549 [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 20:31:57 19919645 b9b81635 [INFO Client 7048] [SCENE] Set Source [Clearfell Encampment]
+2026/12/07 20:31:58 19920654 2b711343 [INFO Client 7048] [LOADING SCREEN] (Clearfell Encampment) Duration = 1.12 s
+2026/12/07 20:31:58 19920665 e9367ed9 [INFO Client 7048] : You have entered Clearfell Encampment.
+2026/12/07 20:35:15 20117679 449c4ca2 [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 20:35:15 20117701 99a74924 [INFO Client 7048] Connecting to instance server at 185.41.141.196:6112
+2026/12/07 20:35:15 20117718 5e3c536c [DEBUG Client 7048] Connect time to instance server was 84ms
+2026/12/07 20:35:15 20117740 1d296588 [DEBUG Client 7048] Client-Safe Instance ID = 1555356473
+2026/12/07 20:35:15 20117756 de0f39a7 [DEBUG Client 7048] Generating level 6 area "G1_6" with seed 1250760153
+2026/12/07 20:35:15 20117788 22a608bf [INFO Client 7048] Tile hash: 2694085196
+2026/12/07 20:35:15 20117826 8d19821f [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 20:35:15 20117833 521b18a9 [INFO Client 7048] [SCENE] Set Source [The Grim Tangle]
+2026/12/07 20:35:16 20118838 6156c4df [INFO Client 7048] [LOADING SCREEN] (The Grim Tangle) Duration = 1.12 s
+2026/12/07 20:35:16 20118848 d418f7af [INFO Client 7048] : You have entered The Grim Tangle.
+2026/12/07 20:36:02 20164870 1d5c4825 [INFO Client 7048] : Jackie (Monk) is now level 8
+2026/12/07 20:36:07 20169910 96605d95 [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 20:38:43 20325915 921ebce6 [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 20:38:43 20325930 90e32e82 [INFO Client 7048] Connecting to instance server at 185.41.141.142:6112
+2026/12/07 20:38:43 20325948 5d698c8b [DEBUG Client 7048] Connect time to instance server was 30ms
+2026/12/07 20:38:43 20325967 907f9669 [DEBUG Client 7048] Client-Safe Instance ID = 3925819984
+2026/12/07 20:38:43 20325975 75305db7 [DEBUG Client 7048] Generating level 7 area "G1_7" with seed 2294776055
+2026/12/07 20:38:43 20325993 1b943cfc [INFO Client 7048] Tile hash: 3951552371
+2026/12/07 20:38:43 20325996 d3e89d32 [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 20:38:43 20326015 032b7328 [INFO Client 7048] [SCENE] Set Source [Cemetery of the Eternals]
+2026/12/07 20:38:44 20327016 17788b95 [INFO Client 7048] [LOADING SCREEN] (Cemetery of the Eternals) Duration = 2.84 s
+2026/12/07 20:38:44 20327043 1d775b7c [INFO Client 7048] : You have entered Cemetery of the Eternals.
+2026/12/07 20:39:19 20362056 3d589cab [INFO Client 7048] : Jackie (Monk) is now level 9
+2026/12/07 20:39:24 20367094 6bc78bf5 [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 20:41:05 20468102 736ebf51 [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 20:41:05 20468118 28b09a93 [INFO Client 7048] Connecting to instance server at 185.41.141.44:6112
+2026/12/07 20:41:05 20468146 e927db48 [DEBUG Client 7048] Connect time to instance server was 33ms
+2026/12/07 20:41:05 20468181 e8c2d219 [DEBUG Client 7048] Client-Safe Instance ID = 1724688486
+2026/12/07 20:41:05 20468200 8cda80a3 [DEBUG Client 7048] Generating level 8 area "G1_9" with seed 3514786965
+2026/12/07 20:41:05 20468231 50806f01 [INFO Client 7048] Tile hash: 1188388250
+2026/12/07 20:41:05 20468238 35263b45 [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 20:41:05 20468259 0a248cff [INFO Client 7048] [SCENE] Set Source [Tomb of the Consort]
+2026/12/07 20:41:06 20469278 b9fad67e [INFO Client 7048] [LOADING SCREEN] (Tomb of the Consort) Duration = 1.08 s
+2026/12/07 20:41:06 20469317 51fbfcc7 [INFO Client 7048] : You have entered Tomb of the Consort.
+2026/12/07 20:42:33 20556343 50332cb8 [INFO Client 7048] : Jackie (Monk) is now level 10
+2026/12/07 20:42:38 20561369 101e75eb [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 20:43:54 20637390 f845aed9 [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 20:43:54 20637420 1c823d9e [INFO Client 7048] Connecting to instance server at 185.41.141.155:6112
+2026/12/07 20:43:54 20637434 c8fea5d7 [DEBUG Client 7048] Connect time to instance server was 52ms
+2026/12/07 20:43:54 20637469 de1bf0cd [DEBUG Client 7048] Client-Safe Instance ID = 2753460321
+2026/12/07 20:43:54 20637500 a96dfb2c [DEBUG Client 7048] Generating level 7 area "G1_7" with seed 2955752709
+2026/12/07 20:43:54 20637517 2ee7af97 [INFO Client 7048] Tile hash: 1628265272
+2026/12/07 20:43:54 20637552 3534ccae [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 20:43:54 20637572 32ffd03d [INFO Client 7048] [SCENE] Set Source [Cemetery of the Eternals]
+2026/12/07 20:43:55 20638578 d1ea0418 [INFO Client 7048] [LOADING SCREEN] (Cemetery of the Eternals) Duration = 1.74 s
+2026/12/07 20:43:55 20638596 16e3e380 [INFO Client 7048] : You have entered Cemetery of the Eternals.
+2026/12/07 20:45:22 20725602 a6ea2981 [INFO Client 7048] : Jackie (Monk) is now level 11
+2026/12/07 20:45:27 20730639 a4ba3161 [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 20:47:53 20876654 63f666e0 [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 20:47:53 20876674 0a826695 [INFO Client 7048] Connecting to instance server at 185.41.141.249:6112
+2026/12/07 20:47:53 20876686 51158de5 [DEBUG Client 7048] Connect time to instance server was 61ms
+2026/12/07 20:47:53 20876724 e4bc6e82 [DEBUG Client 7048] Client-Safe Instance ID = 3504757168
+2026/12/07 20:47:53 20876744 3eefe734 [DEBUG Client 7048] Generating level 8 area "G1_8" with seed 3957174425
+2026/12/07 20:47:53 20876751 8b525b4f [INFO Client 7048] Tile hash: 1535951070
+2026/12/07 20:47:53 20876791 943863a5 [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 20:47:53 20876830 179030da [INFO Client 7048] [SCENE] Set Source [Mausoleum of the Praetor]
+2026/12/07 20:47:54 20877832 ceea590b [INFO Client 7048] [LOADING SCREEN] (Mausoleum of the Praetor) Duration = 1.74 s
+2026/12/07 20:47:54 20877848 66daa365 [INFO Client 7048] : You have entered Mausoleum of the Praetor.
+2026/12/07 20:48:33 20916866 8d1bc13a [INFO Client 7048] : Jackie (Monk) is now level 12
+2026/12/07 20:48:38 20921871 baaad651 [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 20:49:57 21000873 a2a866b4 [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 20:49:57 21000892 c02fc22a [INFO Client 7048] Connecting to instance server at 185.41.141.4:6112
+2026/12/07 20:49:57 21000924 780587f0 [DEBUG Client 7048] Connect time to instance server was 65ms
+2026/12/07 20:49:57 21000934 19d6d73b [DEBUG Client 7048] Client-Safe Instance ID = 3805049129
+2026/12/07 20:49:57 21000955 13bd488e [DEBUG Client 7048] Generating level 7 area "G1_7" with seed 2153623659
+2026/12/07 20:49:57 21000967 2df810b9 [INFO Client 7048] Tile hash: 2287298114
+2026/12/07 20:49:57 21000977 fc2222d2 [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 20:49:57 21000987 d2511c38 [INFO Client 7048] [SCENE] Set Source [Cemetery of the Eternals]
+2026/12/07 20:49:58 21002007 1b5c56d3 [INFO Client 7048] [LOADING SCREEN] (Cemetery of the Eternals) Duration = 3.60 s
+2026/12/07 20:49:58 21002040 d5ae305b [INFO Client 7048] : You have entered Cemetery of the Eternals.
+2026/12/07 20:51:45 21109059 20552f5f [INFO Client 7048] : Jackie (Monk) is now level 13
+2026/12/07 20:51:50 21114073 24452ecf [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 20:55:09 21313076 c79d4440 [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 20:55:09 21313116 cdc98666 [INFO Client 7048] Connecting to instance server at 185.41.141.82:6112
+2026/12/07 20:55:09 21313130 2d9b8ebf [DEBUG Client 7048] Connect time to instance server was 90ms
+2026/12/07 20:55:09 21313158 899918a7 [DEBUG Client 7048] Client-Safe Instance ID = 1383879010
+2026/12/07 20:55:09 21313162 b6febc3a [DEBUG Client 7048] Generating level 15 area "G1_TOWN" with seed 678162218
+2026/12/07 20:55:09 21313178 40a980bd [INFO Client 7048] Tile hash: 3802686968
+2026/12/07 20:55:09 21313183 ae9c8563 [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 20:55:09 21313212 cee9a4fd [INFO Client 7048] [SCENE] Set Source [Clearfell Encampment]
+2026/12/07 20:55:10 21314229 8a97b9d8 [INFO Client 7048] [LOADING SCREEN] (Clearfell Encampment) Duration = 2.29 s
+2026/12/07 20:55:10 21314258 d9ee50e2 [INFO Client 7048] : You have entered Clearfell Encampment.
+2026/12/07 20:58:27 21511288 02c8261b [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 20:58:27 21511310 2be893f4 [INFO Client 7048] Connecting to instance server at 185.41.141.103:6112
+2026/12/07 20:58:27 21511342 063fa2b6 [DEBUG Client 7048] Connect time to instance server was 53ms
+2026/12/07 20:58:27 21511369 f9ef954e [DEBUG Client 7048] Client-Safe Instance ID = 3506197132
+2026/12/07 20:58:27 21511371 0ff44f65 [DEBUG Client 7048] Generating level 10 area "G1_11" with seed 2450723964
+2026/12/07 20:58:27 21511394 947f8143 [INFO Client 7048] Tile hash: 3070843554
+2026/12/07 20:58:27 21511403 97f2a702 [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 20:58:27 21511412 237475e1 [INFO Client 7048] [SCENE] Set Source [Hunting Grounds]
+2026/12/07 20:58:28 21512430 65d60b6e [INFO Client 7048] [LOADING SCREEN] (Hunting Grounds) Duration = 1.78 s
+2026/12/07 20:58:28 21512467 66ad51fd [INFO Client 7048] : You have entered Hunting Grounds.
+2026/12/07 20:59:20 21564507 16d8e80e [INFO Client 7048] : Jackie (Monk) is now level 14
+2026/12/07 20:59:25 21569522 7c6a47a7 [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 21:00:26 21630534 8758ff4d [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 21:00:26 21630567 e49df6bb [INFO Client 7048] Connecting to instance server at 185.41.141.83:6112
+2026/12/07 21:00:26 21630582 3d061f79 [DEBUG Client 7048] Connect time to instance server was 76ms
+2026/12/07 21:00:26 21630614 afdbe9d2 [DEBUG Client 7048] Client-Safe Instance ID = 1444259828
+2026/12/07 21:00:26 21630629 b67d153d [DEBUG Client 7048] Generating level 11 area "G1_12" with seed 2056545795
+2026/12/07 21:00:26 21630651 8f76dc87 [INFO Client 7048] Tile hash: 1870583656
+2026/12/07 21:00:26 21630691 e82d2fef [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 21:00:26 21630709 f8ec2d34 [INFO Client 7048] [SCENE] Set Source [Freythorn]
+2026/12/07 21:00:27 21631713 ebee3521 [INFO Client 7048] [LOADING SCREEN] (Freythorn) Duration = 2.94 s
+2026/12/07 21:00:27 21631718 c360b3b7 [INFO Client 7048] : You have entered Freythorn.
+2026/12/07 21:02:02 21726742 28d2e08e [INFO Client 7048] : Jackie (Monk) is now level 15
+2026/12/07 21:02:07 21731775 c41a66d9 [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 21:03:59 21843795 4c78c7ab [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 21:03:59 21843815 d9577b6b [INFO Client 7048] Connecting to instance server at 185.41.141.179:6112
+2026/12/07 21:03:59 21843839 2a4926f0 [DEBUG Client 7048] Connect time to instance server was 90ms
+2026/12/07 21:03:59 21843869 9836404c [DEBUG Client 7048] Client-Safe Instance ID = 3111986093
+2026/12/07 21:03:59 21843877 e587dd21 [DEBUG Client 7048] Generating level 12 area "G1_13_1" with seed 364957142
+2026/12/07 21:03:59 21843910 923c4e5d [INFO Client 7048] Tile hash: 2703201867
+2026/12/07 21:03:59 21843935 2d206ada [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 21:03:59 21843945 40270546 [INFO Client 7048] [SCENE] Set Source [Ogham Farmlands]
+2026/12/07 21:04:00 21844982 b8378d82 [INFO Client 7048] [LOADING SCREEN] (Ogham Farmlands) Duration = 2.28 s
+2026/12/07 21:04:00 21844986 7eba0352 [INFO Client 7048] : You have entered Ogham Farmlands.
+2026/12/07 21:05:57 21962012 b7975b28 [INFO Client 7048] : Jackie (Monk) is now level 16
+2026/12/07 21:06:02 21967035 624c4b62 [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 21:09:13 22158046 8b5230ed [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 21:09:13 22158049 863043d7 [INFO Client 7048] Connecting to instance server at 185.41.141.188:6112
+2026/12/07 21:09:13 22158066 a0e20045 [DEBUG Client 7048] Connect time to instance server was 31ms
+2026/12/07 21:09:13 22158084 bca5f87b [DEBUG Client 7048] Client-Safe Instance ID = 533991149
+2026/12/07 21:09:13 22158090 f59dc887 [DEBUG Client 7048] Generating level 13 area "G1_13_2" with seed 3920716277
+2026/12/07 21:09:13 22158130 d788c7cc [INFO Client 7048] Tile hash: 697542297
+2026/12/07 21:09:13 22158136 71ef5e7a [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 21:09:13 22158152 f8a10e70 [INFO Client 7048] [SCENE] Set Source [Ogham Village]
+2026/12/07 21:09:14 22159180 65b184f7 [INFO Client 7048] [LOADING SCREEN] (Ogham Village) Duration = 3.55 s
+2026/12/07 21:09:14 22159191 e8fb46b5 [INFO Client 7048] : You have entered Ogham Village.
+2026/12/07 21:10:25 22230220 20572aeb [INFO Client 7048] : Jackie (Monk) is now level 17
+2026/12/07 21:10:30 22235260 e8acabff [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 21:13:34 22419274 1e830596 [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 21:13:34 22419313 88b7cc6b [INFO Client 7048] Connecting to instance server at 185.41.141.112:6112
+2026/12/07 21:13:34 22419321 a9172a05 [DEBUG Client 7048] Connect time to instance server was 72ms
+2026/12/07 21:13:34 22419339 3f8b1baa [DEBUG Client 7048] Client-Safe Instance ID = 1369057688
+2026/12/07 21:13:34 22419375 0106bb05 [DEBUG Client 7048] Generating level 15 area "G1_TOWN" with seed 1627146235
+2026/12/07 21:13:34 22419409 70536e9b [INFO Client 7048] Tile hash: 915351010
+2026/12/07 21:13:34 22419447 05628748 [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 21:13:34 22419449 a0a59518 [INFO Client 7048] [SCENE] Set Source [Clearfell Encampment]
+2026/12/07 21:13:35 22420465 d5d8575d [INFO Client 7048] [LOADING SCREEN] (Clearfell Encampment) Duration = 3.92 s
+2026/12/07 21:13:35 22420482 34e41e75 [INFO Client 7048] : You have entered Clearfell Encampment.
+2026/12/07 21:15:19 22524501 25fe3a18 [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 21:15:19 22524514 45f21e94 [INFO Client 7048] Connecting to instance server at 185.41.141.140:6112
+2026/12/07 21:15:19 22524552 c1e6415a [DEBUG Client 7048] Connect time to instance server was 59ms
+2026/12/07 21:15:19 22524581 ca84ebca [DEBUG Client 7048] Client-Safe Instance ID = 1177530946
+2026/12/07 21:15:19 22524592 8b9dd3d4 [DEBUG Client 7048] Generating level 11 area "G1_12" with seed 3699002351
+2026/12/07 21:15:19 22524624 6b82ed5c [INFO Client 7048] Tile hash: 1633111874
+2026/12/07 21:15:19 22524632 c4e199a1 [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 21:15:19 22524646 920f3663 [INFO Client 7048] [SCENE] Set Source [Freythorn]
+2026/12/07 21:15:20 22525660 48b75541 [INFO Client 7048] [LOADING SCREEN] (Freythorn) Duration = 3.64 s
+2026/12/07 21:15:20 22525667 e76db5ef [INFO Client 7048] : You have entered Freythorn.
+2026/12/07 21:15:53 22558675 91be34eb [INFO Client 7048] : Jackie (Monk) is now level 18
+2026/12/07 21:15:58 22563676 8b97ef45 [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 21:18:13 22698685 133f3b0a [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 21:18:13 22698709 92947d94 [INFO Client 7048] Connecting to instance server at 185.41.141.130:6112
+2026/12/07 21:18:13 22698737 80c6bcbd [DEBUG Client 7048] Connect time to instance server was 59ms
+2026/12/07 21:18:13 22698760 c234472f [DEBUG Client 7048] Client-Safe Instance ID = 3008822078
+2026/12/07 21:18:13 22698781 00375c0d [DEBUG Client 7048] Generating level 15 area "G1_TOWN" with seed 2269434817
+2026/12/07 21:18:13 22698810 b7ccba58 [INFO Client 7048] Tile hash: 632149800
+2026/12/07 21:18:13 22698839 59a78b13 [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 21:18:13 22698859 8a0f4283 [INFO Client 7048] [SCENE] Set Source [Clearfell Encampment]
+2026/12/07 21:18:14 22699896 7e0750ea [INFO Client 7048] [LOADING SCREEN] (Clearfell Encampment) Duration = 2.20 s
+2026/12/07 21:18:14 22699904 a5cd95e7 [INFO Client 7048] : You have entered Clearfell Encampment.
+2026/12/07 21:20:50 22855929 3433b60c [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 21:20:50 22855930 fead3bed [INFO Client 7048] Connecting to instance server at 185.41.141.144:6112
+2026/12/07 21:20:50 22855969 b8e7df9b [DEBUG Client 7048] Connect time to instance server was 55ms
+2026/12/07 21:20:50 22856002 32e9c069 [DEBUG Client 7048] Client-Safe Instance ID = 3886713440
+2026/12/07 21:20:50 22856032 99d026a7 [DEBUG Client 7048] Generating level 13 area "G1_13_2" with seed 3965579976
+2026/12/07 21:20:50 22856066 68b1f3c9 [INFO Client 7048] Tile hash: 3684551726
+2026/12/07 21:20:50 22856086 b3f0b94c [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 21:20:50 22856097 730b19ec [INFO Client 7048] [SCENE] Set Source [Ogham Village]
+2026/12/07 21:20:51 22857131 32864238 [INFO Client 7048] [LOADING SCREEN] (Ogham Village) Duration = 2.86 s
+2026/12/07 21:20:51 22857155 86b46f01 [INFO Client 7048] : You have entered Ogham Village.
+2026/12/07 21:21:21 22887180 9450085b [INFO Client 7048] : Jackie (Monk) is now level 19
+2026/12/07 21:21:26 22892208 f86668c1 [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 21:24:09 23055230 dc7a9283 [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 21:24:09 23055268 f977edf4 [INFO Client 7048] Connecting to instance server at 185.41.141.161:6112
+2026/12/07 21:24:09 23055300 fcd58c0f [DEBUG Client 7048] Connect time to instance server was 28ms
+2026/12/07 21:24:09 23055316 a3ee54d4 [DEBUG Client 7048] Client-Safe Instance ID = 3303050647
+2026/12/07 21:24:09 23055335 a1326797 [DEBUG Client 7048] Generating level 15 area "G1_TOWN" with seed 2786340444
+2026/12/07 21:24:09 23055362 b8a61715 [INFO Client 7048] Tile hash: 189233600
+2026/12/07 21:24:09 23055372 a23c4b27 [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 21:24:09 23055398 c850320a [INFO Client 7048] [SCENE] Set Source [Clearfell Encampment]
+2026/12/07 21:24:10 23056410 c47addc9 [INFO Client 7048] [LOADING SCREEN] (Clearfell Encampment) Duration = 1.81 s
+2026/12/07 21:24:10 23056415 d0b93207 [INFO Client 7048] : You have entered Clearfell Encampment.
+2026/12/07 21:27:44 23270416 59758f83 [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 21:27:44 23270433 cc5d375a [INFO Client 7048] Connecting to instance server at 185.41.141.235:6112
+2026/12/07 21:27:44 23270468 4dbd3dc9 [DEBUG Client 7048] Connect time to instance server was 72ms
+2026/12/07 21:27:44 23270498 d53dde5e [DEBUG Client 7048] Client-Safe Instance ID = 753135532
+2026/12/07 21:27:44 23270530 2b6c5763 [DEBUG Client 7048] Generating level 14 area "G1_14" with seed 1113903450
+2026/12/07 21:27:44 23270563 0b9e8d4d [INFO Client 7048] Tile hash: 2106190521
+2026/12/07 21:27:44 23270581 82a1c54c [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 21:27:44 23270588 bea7c879 [INFO Client 7048] [SCENE] Set Source [The Manor Ramparts]
+2026/12/07 21:27:45 23271593 5aece68f [INFO Client 7048] [LOADING SCREEN] (The Manor Ramparts) Duration = 2.77 s
+2026/12/07 21:27:45 23271598 a826e5f1 [INFO Client 7048] : You have entered The Manor Ramparts.
+2026/12/07 21:29:11 23357600 2a04ff67 [INFO Client 7048] : Jackie (Monk) is now level 20
+2026/12/07 21:29:16 23362633 b5d28dee [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 21:30:57 23463639 66e47927 [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 21:30:57 23463657 9ae0e1b9 [INFO Client 7048] Connecting to instance server at 185.41.141.164:6112
+2026/12/07 21:30:57 23463671 873116f0 [DEBUG Client 7048] Connect time to instance server was 58ms
+2026/12/07 21:30:57 23463687 e2d28da8 [DEBUG Client 7048] Client-Safe Instance ID = 992100480
+2026/12/07 21:30:57 23463705 118cc43e [DEBUG Client 7048] Generating level 15 area "G1_15" with seed 1434284685
+2026/12/07 21:30:57 23463739 a8a62175 [INFO Client 7048] Tile hash: 421627648
+2026/12/07 21:30:57 23463763 77cab1f9 [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 21:30:57 23463796 8ec23615 [INFO Client 7048] [SCENE] Set Source [Ogham Manor]
+2026/12/07 21:30:58 23464807 4c001508 [INFO Client 7048] [LOADING SCREEN] (Ogham Manor) Duration = 3.21 s
+2026/12/07 21:30:58 23464843 450f0864 [INFO Client 7048] : You have entered Ogham Manor.
+2026/12/07 21:32:13 23539883 bd6679c0 [INFO Client 7048] : Jackie (Monk) is now level 21
+2026/12/07 21:32:18 23544898 647ec154 [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 21:35:41 23747924 2c1ffacc [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 21:35:41 23747941 dde138d8 [INFO Client 7048] Connecting to instance server at 185.41.141.125:6112
+2026/12/07 21:35:41 23747956 423e96d0 [DEBUG Client 7048] Connect time to instance server was 62ms
+2026/12/07 21:35:41 23747972 d802cb08 [DEBUG Client 7048] Client-Safe Instance ID = 2719716315
+2026/12/07 21:35:41 23747974 da0dbc78 [DEBUG Client 7048] Generating level 15 area "G1_TOWN" with seed 2838287071
+2026/12/07 21:35:41 23748014 6710b0e7 [INFO Client 7048] Tile hash: 3962864854
+2026/12/07 21:35:41 23748035 ed9140c0 [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 21:35:41 23748063 eee133ea [INFO Client 7048] [SCENE] Set Source [Clearfell Encampment]
+2026/12/07 21:35:42 23749081 309d57ed [INFO Client 7048] [LOADING SCREEN] (Clearfell Encampment) Duration = 3.28 s
+2026/12/07 21:35:42 23749086 a03a1915 [INFO Client 7048] : You have entered Clearfell Encampment.
+2026/12/07 21:37:24 23851124 718e3baf [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 21:37:24 23851134 9b33d947 [INFO Client 7048] Connecting to instance server at 185.41.141.150:6112
+2026/12/07 21:37:24 23851164 86cec133 [DEBUG Client 7048] Connect time to instance server was 53ms
+2026/12/07 21:37:24 23851173 c7495df9 [DEBUG Client 7048] Client-Safe Instance ID = 798085933
+2026/12/07 21:37:24 23851202 5c706106 [DEBUG Client 7048] Generating level 16 area "G2_1" with seed 593126358
+2026/12/07 21:37:24 23851228 3d90fd27 [INFO Client 7048] Tile hash: 1430417078
+2026/12/07 21:37:24 23851236 b7d9365c [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 21:37:24 23851250 b7ee1a9a [INFO Client 7048] [SCENE] Set Source [Vastiri Outskirts]
+2026/12/07 21:37:25 23852255 1b3c137b [INFO Client 7048] [LOADING SCREEN] (Vastiri Outskirts) Duration = 3.04 s
+2026/12/07 21:37:25 23852270 65a24e8a [INFO Client 7048] : You have entered Vastiri Outskirts.
+2026/12/07 21:38:36 23923302 edb924d8 [INFO Client 7048] : Jackie (Monk) is now level 22
+2026/12/07 21:38:41 23928309 f48fe7d3 [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 21:40:28 24035312 0e2af641 [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 21:40:28 24035351 05f5e71b [INFO Client 7048] Connecting to instance server at 185.41.141.209:6112
+2026/12/07 21:40:28 24035354 7e94f5ab [DEBUG Client 7048] Connect time to instance server was 47ms
+2026/12/07 21:40:28 24035388 d09dfa6c [DEBUG Client 7048] Client-Safe Instance ID = 3123328802
+2026/12/07 21:40:28 24035428 7139bed1 [DEBUG Client 7048] Generating level 32 area "G2_TOWN" with seed 3109392977
+2026/12/07 21:40:28 24035446 1e39a54c [INFO Client 7048] Tile hash: 1570782177
+2026/12/07 21:40:28 24035486 b150a78d [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 21:40:28 24035498 18610c9f [INFO Client 7048] [SCENE] Set Source [The Ardura Caravan]
+2026/12/07 21:40:29 24036513 7eb9d1c8 [INFO Client 7048] [LOADING SCREEN] (The Ardura Caravan) Duration = 1.67 s
+2026/12/07 21:40:29 24036542 60bdadce [INFO Client 7048] : You have entered The Ardura Caravan.
+2026/12/07 21:42:12 24139557 3c593e7f [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 21:42:12 24139576 766b5e3c [INFO Client 7048] Connecting to instance server at 185.41.141.211:6112
+2026/12/07 21:42:12 24139614 63bc6601 [DEBUG Client 7048] Connect time to instance server was 90ms
+2026/12/07 21:42:12 24139643 b705fbf3 [DEBUG Client 7048] Client-Safe Instance ID = 1010133698
+2026/12/07 21:42:12 24139665 7f0fad3b [DEBUG Client 7048] Generating level 17 area "G2_10_1" with seed 1107564394
+2026/12/07 21:42:12 24139673 e8d424ee [INFO Client 7048] Tile hash: 2649572427
+2026/12/07 21:42:12 24139687 fe909103 [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 21:42:12 24139693 0bd4f091 [INFO Client 7048] [SCENE] Set Source [Mawdun Quarry]
+2026/12/07 21:42:13 24140694 db8ae021 [INFO Client 7048] [LOADING SCREEN] (Mawdun Quarry) Duration = 1.05 s
+2026/12/07 21:42:13 24140725 51cfa14e [INFO Client 7048] : You have entered Mawdun Quarry.
+2026/12/07 21:43:32 24219763 4986f3a6 [INFO Client 7048] : Jackie (Monk) is now level 23
+2026/12/07 21:43:37 24224776 6661b877 [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 21:45:17 24324786 cb320db8 [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 21:45:17 24324788 03e2e7c4 [INFO Client 7048] Connecting to instance server at 185.41.141.235:6112
+2026/12/07 21:45:17 24324798 e055af1c [DEBUG Client 7048] Connect time to instance server was 69ms
+2026/12/07 21:45:17 24324833 0e9f654f [DEBUG Client 7048] Client-Safe Instance ID = 2955342422
+2026/12/07 21:45:17 24324858 4111329a [DEBUG Client 7048] Generating level 18 area "G2_10_2" with seed 2425557486
+2026/12/07 21:45:17 24324864 767fe953 [INFO Client 7048] Tile hash: 658254957
+2026/12/07 21:45:17 24324884 e7f524f3 [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 21:45:17 24324885 091489cd [INFO Client 7048] [SCENE] Set Source [Mawdun Mine]
+2026/12/07 21:45:18 24325919 d733230a [INFO Client 7048] [LOADING SCREEN] (Mawdun Mine) Duration = 2.61 s
+2026/12/07 21:45:18 24325928 0af5e8d2 [INFO Client 7048] : You have entered Mawdun Mine.
+2026/12/07 21:46:23 24390936 6eb8f85f [INFO Client 7048] : Jackie (Monk) is now level 24
+2026/12/07 21:46:28 24395942 30ab1c2e [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 21:47:35 24462974 a3340d96 [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 21:47:35 24462992 afd03fb9 [INFO Client 7048] Connecting to instance server at 185.41.141.35:6112
+2026/12/07 21:47:35 24463021 63c3817c [DEBUG Client 7048] Connect time to instance server was 44ms
+2026/12/07 21:47:35 24463039 f8375d93 [DEBUG Client 7048] Client-Safe Instance ID = 1516501627
+2026/12/07 21:47:35 24463055 3ed43ab3 [DEBUG Client 7048] Generating level 32 area "G2_TOWN" with seed 1116016041
+2026/12/07 21:47:35 24463093 ef6709e9 [INFO Client 7048] Tile hash: 358488709
+2026/12/07 21:47:35 24463131 2cdeec51 [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 21:47:35 24463154 6db076bd [INFO Client 7048] [SCENE] Set Source [The Ardura Caravan]
+2026/12/07 21:47:36 24464190 a36cf2b9 [INFO Client 7048] [LOADING SCREEN] (The Ardura Caravan) Duration = 2.82 s
+2026/12/07 21:47:36 24464224 f819b750 [INFO Client 7048] : You have entered The Ardura Caravan.
+2026/12/07 21:48:51 24539247 8c0354be [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 21:48:51 24539282 3309cdb1 [INFO Client 7048] Connecting to instance server at 185.41.141.107:6112
+2026/12/07 21:48:51 24539310 eb7fec92 [DEBUG Client 7048] Connect time to instance server was 88ms
+2026/12/07 21:48:51 24539315 b6aafae5 [DEBUG Client 7048] Client-Safe Instance ID = 2944924776
+2026/12/07 21:48:51 24539355 b89b02f9 [DEBUG Client 7048] Generating level 19 area "G2_2" with seed 1147164352
+2026/12/07 21:48:51 24539360 406797b6 [INFO Client 7048] Tile hash: 3330710916
+2026/12/07 21:48:51 24539372 f9f59771 [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 21:48:51 24539379 26a89353 [INFO Client 7048] [SCENE] Set Source [Traitor's Passage]
+2026/12/07 21:48:52 24540393 dac504e5 [INFO Client 7048] [LOADING SCREEN] (Traitor's Passage) Duration = 1.18 s
+2026/12/07 21:48:52 24540421 da277078 [INFO Client 7048] : You have entered Traitor's Passage.
+2026/12/07 21:49:27 24575425 a31a7b19 [INFO Client 7048] : Jackie (Monk) is now level 25
+2026/12/07 21:49:32 24580431 e9901243 [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 21:52:43 24771462 8049e97a [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 21:52:43 24771469 fc147a78 [INFO Client 7048] Connecting to instance server at 185.41.141.96:6112
+2026/12/07 21:52:43 24771472 206a985a [DEBUG Client 7048] Connect time to instance server was 60ms
+2026/12/07 21:52:43 24771475 717f5eed [DEBUG Client 7048] Client-Safe Instance ID = 2382625035
+2026/12/07 21:52:43 24771484 e539d34d [DEBUG Client 7048] Generating level 20 area "G2_3" with seed 2852959990
+2026/12/07 21:52:43 24771513 064d7a2f [INFO Client 7048] Tile hash: 1797320663
+2026/12/07 21:52:43 24771547 451e07ea [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 21:52:43 24771553 40008e26 [INFO Client 7048] [SCENE] Set Source [The Halani Gates]
+2026/12/07 21:52:44 24772559 4d455c71 [INFO Client 7048] [LOADING SCREEN] (The Halani Gates) Duration = 3.40 s
+2026/12/07 21:52:44 24772562 dc14f827 [INFO Client 7048] : You have entered The Halani Gates.
+2026/12/07 21:54:03 24851566 bb8c1409 [INFO Client 7048] : Jackie (Monk) is now level 26
+2026/12/07 21:54:08 24856583 502e5056 [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 21:55:41 24949600 cb6915c1 [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 21:55:41 24949608 db19a0bb [INFO Client 7048] Connecting to instance server at 185.41.141.99:6112
+2026/12/07 21:55:41 24949615 6cc1aeaf [DEBUG Client 7048] Connect time to instance server was 58ms
+2026/12/07 21:55:41 24949631 80b38011 [DEBUG Client 7048] Client-Safe Instance ID = 3713727055
+2026/12/07 21:55:41 24949645 5481e736 [DEBUG Client 7048] Generating level 32 area "G2_TOWN" with seed 2393059119
+2026/12/07 21:55:41 24949678 c89b69d3 [INFO Client 7048] Tile hash: 1554547940
+2026/12/07 21:55:41 24949704 f4cfd336 [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 21:55:41 24949742 7b2cce17 [INFO Client 7048] [SCENE] Set Source [The Ardura Caravan]
+2026/12/07 21:55:42 24950771 86143e14 [INFO Client 7048] [LOADING SCREEN] (The Ardura Caravan) Duration = 1.31 s
+2026/12/07 21:55:42 24950807 b82962a8 [INFO Client 7048] : You have entered The Ardura Caravan.
+2026/12/07 21:59:10 25158841 891e53cb [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 21:59:10 25158860 be40f38e [INFO Client 7048] Connecting to instance server at 185.41.141.9:6112
+2026/12/07 21:59:10 25158873 5ecf615d [DEBUG Client 7048] Connect time to instance server was 40ms
+2026/12/07 21:59:10 25158907 53001b63 [DEBUG Client 7048] Client-Safe Instance ID = 1771766755
+2026/12/07 21:59:10 25158934 586ac6e6 [DEBUG Client 7048] Generating level 21 area "G2_5_1" with seed 418244292
+2026/12/07 21:59:10 25158971 109ada70 [INFO Client 7048] Tile hash: 642741065
+2026/12/07 21:59:10 25158974 4ced509a [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 21:59:10 25159009 504b60b5 [INFO Client 7048] [SCENE] Set Source [Mastodon Badlands]
+2026/12/07 21:59:11 25160030 5a450d23 [INFO Client 7048] [LOADING SCREEN] (Mastodon Badlands) Duration = 2.25 s
+2026/12/07 21:59:11 25160048 53461eb3 [INFO Client 7048] : You have entered Mastodon Badlands.
+2026/12/07 22:00:47 25256081 02345a9d [INFO Client 7048] : Jackie (Monk) is now level 27
+2026/12/07 22:00:52 25261115 1f327a74 [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 22:02:30 25359136 ea174c4e [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 22:02:30 25359157 c8e2896a [INFO Client 7048] Connecting to instance server at 185.41.141.188:6112
+2026/12/07 22:02:30 25359194 119fe69f [DEBUG Client 7048] Connect time to instance server was 61ms
+2026/12/07 22:02:30 25359212 7acd7a45 [DEBUG Client 7048] Client-Safe Instance ID = 2040525319
+2026/12/07 22:02:30 25359236 ed7852ce [DEBUG Client 7048] Generating level 22 area "G2_5_2" with seed 1950525645
+2026/12/07 22:02:30 25359261 d0cd14a1 [INFO Client 7048] Tile hash: 3285307850
+2026/12/07 22:02:30 25359267 ec1b2724 [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 22:02:30 25359305 cd266ea8 [INFO Client 7048] [SCENE] Set Source [The Bone Pits]
+2026/12/07 22:02:31 25360309 8611f8b9 [INFO Client 7048] [LOADING SCREEN] (The Bone Pits) Duration = 1.17 s
+2026/12/07 22:02:31 25360341 935ac8d9 [INFO Client 7048] : You have entered The Bone Pits.
+2026/12/07 22:03:33 25422357 b3f2513d [INFO Client 7048] : Jackie (Monk) is now level 28
+2026/12/07 22:03:38 25427394 bf246424 [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 22:06:04 25573418 fd983df5 [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 22:06:04 25573442 670f2134 [INFO Client 7048] Connecting to instance server at 185.41.141.243:6112
+2026/12/07 22:06:04 25573472 9927a8fd [DEBUG Client 7048] Connect time to instance server was 59ms
+2026/12/07 22:06:04 25573507 81ee476c [DEBUG Client 7048] Client-Safe Instance ID = 1562228800
+2026/12/07 22:06:04 25573509 25fa97dd [DEBUG Client 7048] Generating level 32 area "G2_TOWN" with seed 720684931
+2026/12/07 22:06:04 25573524 90120ea1 [INFO Client 7048] Tile hash: 1174280873
+2026/12/07 22:06:04 25573533 e8247487 [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 22:06:04 25573541 2f41f7cd [INFO Client 7048] [SCENE] Set Source [The Ardura Caravan]
+2026/12/07 22:06:05 25574581 0cd3aee8 [INFO Client 7048] [LOADING SCREEN] (The Ardura Caravan) Duration = 3.30 s
+2026/12/07 22:06:05 25574588 fa85459d [INFO Client 7048] : You have entered The Ardura Caravan.
+2026/12/07 22:09:24 25773606 b6f3d08a [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 22:09:24 25773620 42fe9ca9 [INFO Client 7048] Connecting to instance server at 185.41.141.29:6112
+2026/12/07 22:09:24 25773657 86c0abfe [DEBUG Client 7048] Connect time to instance server was 28ms
+2026/12/07 22:09:24 25773663 daeb22a5 [DEBUG Client 7048] Client-Safe Instance ID = 2853212332
+2026/12/07 22:09:24 25773677 a4ab4eec [DEBUG Client 7048] Generating level 21 area "G2_4_1" with seed 312722764
+2026/12/07 22:09:24 25773689 82f01b58 [INFO Client 7048] Tile hash: 3700314812
+2026/12/07 22:09:24 25773717 0597ebc1 [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 22:09:24 25773755 5e3c1d96 [INFO Client 7048] [SCENE] Set Source [Keth]
+2026/12/07 22:09:25 25774787 b5d4ce45 [INFO Client 7048] [LOADING SCREEN] (Keth) Duration = 3.70 s
+2026/12/07 22:09:25 25774806 384da682 [INFO Client 7048] : You have entered Keth.
+2026/12/07 22:10:20 25829845 7e5d933d [INFO Client 7048] : Jackie (Monk) is now level 29
+2026/12/07 22:10:25 25834861 6ce9e732 [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 22:13:20 26009885 8b62ccba [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 22:13:20 26009898 cc544333 [INFO Client 7048] Connecting to instance server at 185.41.141.235:6112
+2026/12/07 22:13:20 26009903 d0646cf9 [DEBUG Client 7048] Connect time to instance server was 81ms
+2026/12/07 22:13:20 26009920 68457e41 [DEBUG Client 7048] Client-Safe Instance ID = 3711217251
+2026/12/07 22:13:20 26009921 bf2d288b [DEBUG Client 7048] Generating level 22 area "G2_4_2" with seed 864850216
+2026/12/07 22:13:20 26009946 83a81a4e [INFO Client 7048] Tile hash: 2384872442
+2026/12/07 22:13:20 26009978 138fcc23 [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 22:13:20 26010004 9da7fdf2 [INFO Client 7048] [SCENE] Set Source [The Lost City]
+2026/12/07 22:13:21 26011042 95a8303b [INFO Client 7048] [LOADING SCREEN] (The Lost City) Duration = 3.65 s
+2026/12/07 22:13:21 26011070 0a453e8c [INFO Client 7048] : You have entered The Lost City.
+2026/12/07 22:14:36 26086100 01a38311 [INFO Client 7048] : Jackie (Monk) is now level 30
+2026/12/07 22:14:41 26091113 f5e4c4bb [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 22:16:57 26227114 8a70103f [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 22:16:57 26227134 8332ac33 [INFO Client 7048] Connecting to instance server at 185.41.141.32:6112
+2026/12/07 22:16:57 26227169 a521dadd [DEBUG Client 7048] Connect time to instance server was 60ms
+2026/12/07 22:16:57 26227205 48525e8a [DEBUG Client 7048] Client-Safe Instance ID = 2556584804
+2026/12/07 22:16:57 26227232 8ac32bbd [DEBUG Client 7048] Generating level 23 area "G2_4_3" with seed 2257551701
+2026/12/07 22:16:57 26227266 6886663a [INFO Client 7048] Tile hash: 3615720848
+2026/12/07 22:16:57 26227305 a14566e6 [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 22:16:57 26227343 4ec9521c [INFO Client 7048] [SCENE] Set Source [Buried Shrines]
+2026/12/07 22:16:58 26228352 819e0387 [INFO Client 7048] [LOADING SCREEN] (Buried Shrines) Duration = 2.36 s
+2026/12/07 22:16:58 26228381 9615a32e [INFO Client 7048] : You have entered Buried Shrines.
+2026/12/07 22:17:45 26275417 c5c32896 [INFO Client 7048] : Jackie (Monk) is now level 31
+2026/12/07 22:17:50 26280428 40b3d0c6 [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 22:21:32 26502429 fe99958f [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 22:21:32 26502466 0947aa92 [INFO Client 7048] Connecting to instance server at 185.41.141.110:6112
+2026/12/07 22:21:32 26502493 66f292ed [DEBUG Client 7048] Connect time to instance server was 67ms
+2026/12/07 22:21:32 26502495 e6145787 [DEBUG Client 7048] Client-Safe Instance ID = 1309269418
+2026/12/07 22:21:32 26502501 d8a9f8f4 [DEBUG Client 7048] Generating level 32 area "G2_TOWN" with seed 388595129
+2026/12/07 22:21:32 26502526 44d50172 [INFO Client 7048] Tile hash: 120694714
+2026/12/07 22:21:32 26502556 459f0390 [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 22:21:32 26502580 a2c63133 [INFO Client 7048] [SCENE] Set Source [The Ardura Caravan]
+2026/12/07 22:21:33 26503611 c4c5475d [INFO Client 7048] [LOADING SCREEN] (The Ardura Caravan) Duration = 3.25 s
+2026/12/07 22:21:33 26503633 6372099a [INFO Client 7048] : You have entered The Ardura Caravan.
+2026/12/07 22:24:29 26679641 7bd55800 [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 22:24:29 26679651 6a4a2ead [INFO Client 7048] Connecting to instance server at 185.41.141.92:6112
+2026/12/07 22:24:29 26679653 feb89fff [DEBUG Client 7048] Connect time to instance server was 38ms
+2026/12/07 22:24:29 26679670 5e25e8a0 [DEBUG Client 7048] Client-Safe Instance ID = 839052080
+2026/12/07 22:24:29 26679679 96ee86ef [DEBUG Client 7048] Generating level 21 area "G2_6" with seed 3684583871
+2026/12/07 22:24:29 26679698 f31aeb00 [INFO Client 7048] Tile hash: 3476518736
+2026/12/07 22:24:29 26679725 4207158a [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 22:24:29 26679758 498afb13 [INFO Client 7048] [SCENE] Set Source [Valley of the Titans]
+2026/12/07 22:24:30 26680776 6efa083b [INFO Client 7048] [LOADING SCREEN] (Valley of the Titans) Duration = 3.22 s
+2026/12/07 22:24:30 26680798 c6e95218 [INFO Client 7048] : You have entered Valley of the Titans.
+2026/12/07 22:26:02 26772812 b728b7f9 [INFO Client 7048] : Jackie (Monk) is now level 32
+2026/12/07 22:26:07 26777844 f3085db8 [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 22:28:49 26939872 17647fa2 [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 22:28:49 26939881 34c590e7 [INFO Client 7048] Connecting to instance server at 185.41.141.18:6112
+2026/12/07 22:28:49 26939896 baec1fcf [DEBUG Client 7048] Connect time to instance server was 39ms
+2026/12/07 22:28:49 26939903 40d3458c [DEBUG Client 7048] Client-Safe Instance ID = 212253473
+2026/12/07 22:28:49 26939934 c652fc97 [DEBUG Client 7048] Generating level 22 area "G2_7" with seed 668781489
+2026/12/07 22:28:49 26939960 a65023ba [INFO Client 7048] Tile hash: 524997160
+2026/12/07 22:28:49 26939972 d598c859 [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 22:28:49 26939973 16d35266 [INFO Client 7048] [SCENE] Set Source [The Titan Grotto]
+2026/12/07 22:28:50 26940977 8cb25244 [INFO Client 7048] [LOADING SCREEN] (The Titan Grotto) Duration = 2.28 s
+2026/12/07 22:28:50 26940991 88d4161a [INFO Client 7048] : You have entered The Titan Grotto.
+2026/12/07 22:30:14 27025014 0c0a78d0 [INFO Client 7048] : Jackie (Monk) is now level 33
+2026/12/07 22:30:19 27030021 bc098fd8 [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 22:33:40 27231048 d5bc9f74 [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 22:33:40 27231056 fec08e90 [INFO Client 7048] Connecting to instance server at 185.41.141.173:6112
+2026/12/07 22:33:40 27231074 2dd5ad98 [DEBUG Client 7048] Connect time to instance server was 53ms
+2026/12/07 22:33:40 27231078 c9530f5e [DEBUG Client 7048] Client-Safe Instance ID = 2160351363
+2026/12/07 22:33:40 27231084 ddcc33fe [DEBUG Client 7048] Generating level 32 area "G2_TOWN" with seed 920067136
+2026/12/07 22:33:40 27231092 ab300794 [INFO Client 7048] Tile hash: 1773822090
+2026/12/07 22:33:40 27231121 4b53d283 [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 22:33:40 27231154 7f7a6583 [INFO Client 7048] [SCENE] Set Source [The Ardura Caravan]
+2026/12/07 22:33:41 27232162 9b2a1bb0 [INFO Client 7048] [LOADING SCREEN] (The Ardura Caravan) Duration = 3.72 s
+2026/12/07 22:33:41 27232193 1b17a754 [INFO Client 7048] : You have entered The Ardura Caravan.
+2026/12/07 22:35:19 27330218 9d173f5b [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 22:35:19 27330231 2ac899d7 [INFO Client 7048] Connecting to instance server at 185.41.141.233:6112
+2026/12/07 22:35:19 27330248 6aa68fdb [DEBUG Client 7048] Connect time to instance server was 86ms
+2026/12/07 22:35:19 27330283 49e133b0 [DEBUG Client 7048] Client-Safe Instance ID = 3291921139
+2026/12/07 22:35:19 27330315 a237b196 [DEBUG Client 7048] Generating level 28 area "G2_8" with seed 3732030088
+2026/12/07 22:35:19 27330350 e9bd00a8 [INFO Client 7048] Tile hash: 3944017850
+2026/12/07 22:35:19 27330364 c9e901e1 [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 22:35:19 27330404 564b7be9 [INFO Client 7048] [SCENE] Set Source [Deshar]
+2026/12/07 22:35:20 27331411 02311cea [INFO Client 7048] [LOADING SCREEN] (Deshar) Duration = 3.58 s
+2026/12/07 22:35:20 27331434 ed02121d [INFO Client 7048] : You have entered Deshar.
+2026/12/07 22:37:20 27451452 0e72c596 [INFO Client 7048] : Jackie (Monk) is now level 34
+2026/12/07 22:37:25 27456487 a01d9d30 [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 22:40:17 27628507 c285df1a [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 22:40:17 27628514 3a82eb36 [INFO Client 7048] Connecting to instance server at 185.41.141.233:6112
+2026/12/07 22:40:17 27628532 4534d94e [DEBUG Client 7048] Connect time to instance server was 85ms
+2026/12/07 22:40:17 27628548 69617062 [DEBUG Client 7048] Client-Safe Instance ID = 3133370254
+2026/12/07 22:40:17 27628557 419def82 [DEBUG Client 7048] Generating level 29 area "G2_9_1" with seed 637101866
+2026/12/07 22:40:17 27628584 8f93d205 [INFO Client 7048] Tile hash: 938852606
+2026/12/07 22:40:17 27628623 e74b7fb6 [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 22:40:17 27628627 88644451 [INFO Client 7048] [SCENE] Set Source [The Path of Mourning]
+2026/12/07 22:40:18 27629660 261b5841 [INFO Client 7048] [LOADING SCREEN] (The Path of Mourning) Duration = 3.50 s
+2026/12/07 22:40:18 27629687 452959cf [INFO Client 7048] : You have entered The Path of Mourning.
+2026/12/07 22:41:23 27694718 b2073b39 [INFO Client 7048] : Jackie (Monk) is now level 35
+2026/12/07 22:41:28 27699738 445ddd25 [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 22:44:33 27884752 7fae9d40 [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 22:44:33 27884791 7875e73f [INFO Client 7048] Connecting to instance server at 185.41.141.96:6112
+2026/12/07 22:44:33 27884813 2d18be2f [DEBUG Client 7048] Connect time to instance server was 50ms
+2026/12/07 22:44:33 27884825 bd3caa1f [DEBUG Client 7048] Client-Safe Instance ID = 2701599794
+2026/12/07 22:44:33 27884863 b1b536f9 [DEBUG Client 7048] Generating level 30 area "G2_9_2" with seed 3779185923
+2026/12/07 22:44:33 27884898 264103c5 [INFO Client 7048] Tile hash: 2037518309
+2026/12/07 22:44:33 27884902 8102a241 [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 22:44:33 27884923 874a9033 [INFO Client 7048] [SCENE] Set Source [The Spires of Deshar]
+2026/12/07 22:44:34 27885937 50bbd9b0 [INFO Client 7048] [LOADING SCREEN] (The Spires of Deshar) Duration = 3.07 s
+2026/12/07 22:44:34 27885977 7e652242 [INFO Client 7048] : You have entered The Spires of Deshar.
+2026/12/07 22:46:05 27976999 1e4fed4c [INFO Client 7048] : Jackie (Monk) is now level 36
+2026/12/07 22:46:10 27982008 e3231fe9 [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 22:47:45 28077025 399b6c99 [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 22:47:45 28077060 d43b1dd5 [INFO Client 7048] Connecting to instance server at 185.41.141.24:6112
+2026/12/07 22:47:45 28077097 2c0dacc3 [DEBUG Client 7048] Connect time to instance server was 26ms
+2026/12/07 22:47:45 28077105 39eb63b0 [DEBUG Client 7048] Client-Safe Instance ID = 3041050805
+2026/12/07 22:47:45 28077118 80c5b52f [DEBUG Client 7048] Generating level 32 area "G2_TOWN" with seed 2419184790
+2026/12/07 22:47:45 28077138 6c198787 [INFO Client 7048] Tile hash: 2537715409
+2026/12/07 22:47:45 28077159 0115a71d [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 22:47:45 28077161 d25c8062 [INFO Client 7048] [SCENE] Set Source [The Ardura Caravan]
+2026/12/07 22:47:46 28078201 38636231 [INFO Client 7048] [LOADING SCREEN] (The Ardura Caravan) Duration = 1.92 s
+2026/12/07 22:47:46 28078207 be38915f [INFO Client 7048] : You have entered The Ardura Caravan.
+2026/12/07 22:49:43 28195225 ae41bc78 [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 22:49:43 28195247 44e20d0d [INFO Client 7048] Connecting to instance server at 185.41.141.162:6112
+2026/12/07 22:49:43 28195272 05eb8165 [DEBUG Client 7048] Connect time to instance server was 86ms
+2026/12/07 22:49:43 28195294 58d683c0 [DEBUG Client 7048] Client-Safe Instance ID = 622510083
+2026/12/07 22:49:43 28195302 4035d97c [DEBUG Client 7048] Generating level 31 area "G2_12" with seed 598895314
+2026/12/07 22:49:43 28195312 ae634acc [INFO Client 7048] Tile hash: 3959499069
+2026/12/07 22:49:43 28195349 0a807a90 [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 22:49:43 28195372 13cedb3b [INFO Client 7048] [SCENE] Set Source [The Dreadnought]
+2026/12/07 22:49:44 28196379 4ccbe4bf [INFO Client 7048] [LOADING SCREEN] (The Dreadnought) Duration = 1.28 s
+2026/12/07 22:49:44 28196400 3fbb550a [INFO Client 7048] : You have entered The Dreadnought.
+2026/12/07 22:50:48 28260434 0cbd7f93 [INFO Client 7048] : Jackie (Monk) is now level 37
+2026/12/07 22:50:53 28265458 07fac177 [INFO Client 7048] #Global chat: hello exiles
+2026/12/07 22:52:13 28345467 ecfeba26 [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 22:52:13 28345491 ef0756b9 [INFO Client 7048] Connecting to instance server at 185.41.141.104:6112
+2026/12/07 22:52:13 28345498 adfd295b [DEBUG Client 7048] Connect time to instance server was 50ms
+2026/12/07 22:52:13 28345516 0209da6c [DEBUG Client 7048] Client-Safe Instance ID = 1512277968
+2026/12/07 22:52:13 28345537 f57dd6ab [DEBUG Client 7048] Generating level 32 area "G2_TOWN" with seed 2212930427
+2026/12/07 22:52:13 28345560 ec5f80dd [INFO Client 7048] Tile hash: 581947297
+2026/12/07 22:52:13 28345569 9b2d537d [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 22:52:13 28345587 67b8c2f8 [INFO Client 7048] [SCENE] Set Source [The Ardura Caravan]
+2026/12/07 22:52:14 28346624 9ee213b9 [INFO Client 7048] [LOADING SCREEN] (The Ardura Caravan) Duration = 1.27 s
+2026/12/07 22:52:14 28346658 79bffa46 [INFO Client 7048] : You have entered The Ardura Caravan.
+2026/12/07 22:55:38 28550685 8927b27d [DEBUG Client 7048] Got Instance Details from login server
+2026/12/07 22:55:38 28550711 4d149354 [INFO Client 7048] Connecting to instance server at 185.41.141.241:6112
+2026/12/07 22:55:38 28550731 8c93547a [DEBUG Client 7048] Connect time to instance server was 48ms
+2026/12/07 22:55:38 28550735 999f975c [DEBUG Client 7048] Client-Safe Instance ID = 671762917
+2026/12/07 22:55:38 28550743 2cd66a72 [DEBUG Client 7048] Generating level 29 area "G3_1" with seed 2184111630
+2026/12/07 22:55:38 28550757 e5b0fcb2 [INFO Client 7048] Tile hash: 1133289649
+2026/12/07 22:55:38 28550785 46453b16 [INFO Client 7048] [SCENE] Set Source [(null)]
+2026/12/07 22:55:38 28550820 051dcf52 [INFO Client 7048] [SCENE] Set Source [Sandswept Marsh]
+2026/12/07 22:55:39 28551838 f1e09e06 [INFO Client 7048] [LOADING SCREEN] (Sandswept Marsh) Duration = 1.75 s
+2026/12/07 22:55:39 28551872 4301b666 [INFO Client 7048] : You have entered Sandswept Marsh.
+2026/12/07 22:57:09 28641881 673dd93b [INFO Client 7048] : Jackie (Monk) is now level 38
+2026/12/07 22:57:14 28646888 beb2cca9 [INFO Client 7048] #Global chat: hello exiles

@@ -1,0 +1,57 @@
+{
+  "id": "monk",
+  "name": {
+    "en": "Monk",
+    "zh-TW": "武僧"
+  },
+  "build": "冰擊（Ice Strike）＋暴風鐘（Tempest Bell），14 級前用 Glacial Cascade／Frozen Locus 過渡",
+  "game_version": "0.5.5",
+  "sources": [
+    "https://mobalytics.gg/poe-2/builds/lightning-leveling-mrronit",
+    "https://mobalytics.gg/poe-2/builds/martial-artist-league-starter-build-kevlarpeterson",
+    "https://www.youtube.com/watch?v=ZgCDORgDMps"
+  ],
+  "tips": {
+    "a1-02": [
+      "倫利的寶石切 Glacial Cascade",
+      "Boss 戰用 Quarterstaff Strike，翻滾後再打"
+    ],
+    "a1-03": [
+      "神秘營區寶石切 Frozen Locus：先放冰晶再用 Cascade 打爆"
+    ],
+    "a1-04": [
+      "吞噬獸獎勵：技能切 Frost Bomb；輔助 Concentrated Area 給 Cascade"
+    ],
+    "a1-05": [
+      "阿瑞涅的輔助寶石：Rage I 給 Glacial Cascade"
+    ],
+    "a1-06": [
+      "鐵鏽之王的 3 級寶石：升級 Glacial Cascade"
+    ],
+    "a1-12": [
+      "鬧鬼寶藏的輔助：Ice Bite I 給 Frozen Locus"
+    ],
+    "a1-15": [
+      "拉克朗的寶石切 Pounce（第二武器欄配護符可變狼人）"
+    ],
+    "a1-17": [
+      "鴉鈴的寶石先留著，14 級做 Tempest Bell"
+    ],
+    "a1-22": [
+      "精魂寶石：Herald of Ice"
+    ],
+    "a1-24": [
+      "劊子手輔助：Cold Attunement 給 Herald of Ice",
+      "Leitis 的 5 級寶石留給 Ice Strike（14 級）"
+    ],
+    "a1-26": [
+      "絞刑架輔助留給 Ice Strike 的 Rapid Attacks I"
+    ],
+    "a1-27": [
+      "14 級起：Ice Strike＋Rapid Attacks I；Tempest Bell 打 Boss"
+    ],
+    "area:G1_town": [
+      "武器找物理傷害％／元素傷害／＋近戰技能等級的長棍"
+    ]
+  }
+}

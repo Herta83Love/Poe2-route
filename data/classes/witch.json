@@ -1,0 +1,27 @@
+{
+  "id": "witch",
+  "name": {
+    "en": "Witch",
+    "zh-TW": "女巫"
+  },
+  "build": "召喚（骷髏＋Raging Spirits）",
+  "game_version": "0.5.5",
+  "sources": [
+    "https://poe2source.com/build-guides/witch-minions-leveling",
+    "https://game-vault.net/wiki/Guide:Path_of_Exile_2_Minion_Witch_Walkthrough_Guide_Act_1"
+  ],
+  "tips": {
+    "a1-02": [
+      "權杖的 Skeletal Warriors；清怪用 Contagion＋Unearth"
+    ],
+    "a1-06": [
+      "6 級左右用 Essence Drain 取代 Unearth"
+    ],
+    "a1-22": [
+      "迷霧之王後解鎖 Raging Spirits，搭配 Flame Wall"
+    ],
+    "area:G1_town": [
+      "最大升級：權杖／頭盔的 +召喚物技能等級，可找費恩賭"
+    ]
+  }
+}

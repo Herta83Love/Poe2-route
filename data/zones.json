@@ -1,0 +1,204 @@
+{
+  "version": "2026-12-07",
+  "game_version": "0.5.x（1.0 前）",
+  "zones": {
+    "G1_1": {
+      "act": 1, "level": 1,
+      "name": {"en": "The Riverbank", "zh-TW": "河岸"},
+      "hints": ["區域中段的大箱子內有第一顆技能寶石", "頭目：浮腫米勒（翻滾閃避後再攻擊）"]
+    },
+    "G1_town": {
+      "act": 1, "town": true,
+      "name": {"en": "Clearfell Encampment", "zh-TW": "皆伐營地"},
+      "npcs": ["倫利：武器／護甲／腰帶", "烏娜：法器／藥劑／戒指／護身符", "費恩：用金幣賭裝備"]
+    },
+    "G1_2": {
+      "act": 1, "level": 2,
+      "name": {"en": "Clearfell", "zh-TW": "皆伐"},
+      "hints": ["神秘營區（附近有傳送點的小營地）箱子必出 1 級未切割技能寶石", "腐敗獸群．貝伊拉：+10% 冰冷抗性（永久）", "泥沼陋居入口也在此區"]
+    },
+    "G1_3": {
+      "act": 1, "level": 3,
+      "name": {"en": "Mud Burrow", "zh-TW": "泥沼陋居"},
+      "hints": ["頭目：吞噬獸（擊敗後回報倫利：2 級技能寶石＋輔助寶石）"]
+    },
+    "G1_4": {
+      "act": 1, "level": 4,
+      "name": {"en": "The Grelwood", "zh-TW": "葛瑞爾林"},
+      "hints": ["女巫小屋：忘卻女巫．阿瑞涅必掉輔助寶石＋中型藥劑，強烈建議打", "跟著發光的樹根找傳送點", "藍綠色蘑菇指向纏縛陰林入口（先記位置）", "沿河往上游走是赤谷"]
+    },
+    "G1_5": {
+      "act": 1, "level": 5,
+      "name": {"en": "The Red Vale", "zh-TW": "赤谷"},
+      "hints": ["清 3 座方尖碑取得符文，之後鐵鏽之王現身", "精製武器架：近戰武器升級"]
+    },
+    "G1_6": {
+      "act": 1, "level": 6,
+      "name": {"en": "The Grim Tangle", "zh-TW": "纏縛陰林"},
+      "hints": ["腐敗的德魯伊．厄維格：選做，掉輔助寶石"]
+    },
+    "G1_7": {
+      "act": 1, "level": 7,
+      "name": {"en": "Cemetery of the Eternals", "zh-TW": "不朽帝國之墓"},
+      "hints": ["古老遺跡（邊緣）：戒指", "兩塊鑰匙碎片分別在政務官陵墓、配偶的墓室"]
+    },
+    "G1_8": {
+      "act": 1, "level": 8,
+      "name": {"en": "Mausoleum of the Praetor", "zh-TW": "政務官陵墓"},
+      "hints": ["永恆政務官．德雷文：鑰匙碎片", "被隱藏的錢財：輔助寶石"]
+    },
+    "G1_9": {
+      "act": 1, "level": 8,
+      "name": {"en": "Tomb of the Consort", "zh-TW": "配偶的墓室"},
+      "hints": ["政務官配偶．阿席妮雅：鑰匙碎片", "爭戰的寶庫：稀有怪掉輔助寶石"]
+    },
+    "G1_10": {
+      "act": 1, "level": 15,
+      "name": {"en": "The Root Hollow", "zh-TW": "盤根魔域"},
+      "hints": ["黑衣幽魂的請求相關區域，主線不需特別進入"]
+    },
+    "G1_11": {
+      "act": 1, "level": 10,
+      "name": {"en": "Hunting Grounds", "zh-TW": "獵場"},
+      "hints": ["沿區域邊緣走：奧格姆農地入口（拿傳送點）與鴉鈴", "鴉鈴：專精之書 +2 天賦點", "樹靈祭祀：輔助寶石"]
+    },
+    "G1_12": {
+      "act": 1, "level": 11,
+      "name": {"en": "Freythorn", "zh-TW": "弗雷索恩"},
+      "hints": ["找齊 3 個祭祀，完成的祭祀會指向下一個", "迷霧之王：+30 精魂（永久）＋精魂寶石"]
+    },
+    "G1_13_1": {
+      "act": 1, "level": 12,
+      "name": {"en": "Ogham Farmlands", "zh-TW": "奧格姆農地"},
+      "hints": ["道路指向烏娜的小屋：魯特琴（交給烏娜 +2 天賦點）", "麥田圈：伏擊怪掉 4 級技能寶石"]
+    },
+    "G1_13_2": {
+      "act": 1, "level": 13,
+      "name": {"en": "Ogham Village", "zh-TW": "奧格姆村"},
+      "hints": ["倫利的工作坊：工具（解鎖拆解台）＋鐵匠箱子（工匠石＋空白符文）", "劊子手：擊敗後解救 Leitis，取得 5 級技能寶石"]
+    },
+    "G1_14": {
+      "act": 1, "level": 14,
+      "name": {"en": "The Manor Ramparts", "zh-TW": "宅第壁壘"},
+      "hints": ["絞刑架（外圍）：吊屍掉輔助寶石"]
+    },
+    "G1_15": {
+      "act": 1, "level": 15,
+      "name": {"en": "Ogham Manor", "zh-TW": "奧格姆宅第"},
+      "hints": ["1 樓：存活儀式．燭光 +20 最大生命（永久）", "3 樓：吉恩諾伯爵（第 1 章最終頭目，建議冰冷抗性）"]
+    },
+    "G2_1": {
+      "act": 2, "level": 16,
+      "name": {"en": "Vastiri Outskirts", "zh-TW": "瓦斯提里郊區"},
+      "hints": ["帳篷箱子：2 級輔助寶石", "頭目：撕裂者，跟著地上的長矛線找"]
+    },
+    "G2_town": {
+      "act": 2, "town": true,
+      "name": {"en": "The Ardura Caravan", "zh-TW": "阿杜拉車隊"},
+      "npcs": ["黑衣幽魂：免費鑑定、重置天賦", "夏布林：武器／護甲／腰帶", "札卡：法器／藥劑／戒指／護符", "絲克瑪．阿薩拉：主線、沙漠地圖", "芮蘇：賭裝備（擊敗魯賈後）"],
+      "hints": ["沙漠地圖上有金色鑿子圖示的地點就是任務地點"]
+    },
+    "G2_2": {
+      "act": 2, "level": 19,
+      "name": {"en": "Traitor's Passage", "zh-TW": "叛徒之路"},
+      "hints": ["鳴鐘寶箱：技能寶石", "丁字路口：貼符咒那一側是叛徒．芭芭拉（巨靈之幣＝昇華試煉鑰匙）", "沿著空白牆面走找哈拉妮關口"]
+    },
+    "G2_3a": {
+      "act": 2, "level": 20,
+      "name": {"en": "The Halani Gates", "zh-TW": "哈拉妮關口"},
+      "hints": ["關口尚未開放：先完成叛徒之路"]
+    },
+    "G2_3": {
+      "act": 2, "level": 20,
+      "name": {"en": "The Halani Gates", "zh-TW": "哈拉妮關口"},
+      "hints": ["保護阿薩拉打開三道門", "前線指揮營帳：選做", "崛起之王．賈嫚拉撤退後，走競技場角落出現的階梯"]
+    },
+    "G2_4_1": {
+      "act": 2, "level": 21,
+      "name": {"en": "Keth", "zh-TW": "凱斯城"},
+      "hints": ["殺蛇會掉卡巴拉部落聖物（給泰坦之谷祭壇用）", "蛇群會帶你到蟒蛇女王．卡巴拉：+2 天賦點", "失落之城入口在區域遠端"]
+    },
+    "G2_4_2": {
+      "act": 2, "level": 22,
+      "name": {"en": "The Lost City", "zh-TW": "失落之城"},
+      "hints": ["第一條走廊大致指出方向", "沿邊緣找 V 形橋，橋後是掩埋神殿"]
+    },
+    "G2_4_3": {
+      "act": 2, "level": 23,
+      "name": {"en": "Buried Shrines", "zh-TW": "掩埋神殿"},
+      "hints": ["元素奉獻：三選一抗性戒指（建議火）", "遺忘之子．阿薩里恩是火系頭目，帶火抗；別讓他打破四角的鍋", "打完與水之女神互動，取得水之精髓"]
+    },
+    "G2_5_1": {
+      "act": 2, "level": 21,
+      "name": {"en": "Mastodon Badlands", "zh-TW": "乳齒象惡地"},
+      "hints": ["無光通道附近有傳送點", "跟著地面裂縫找骨坑"]
+    },
+    "G2_5_2": {
+      "act": 2, "level": 22,
+      "name": {"en": "The Bone Pits", "zh-TW": "骨坑"},
+      "hints": ["殺鬣狗取得太陽部落聖物（給泰坦之谷祭壇用）", "擊敗遠古之蹄．埃克巴勃取得乳齒象象牙"]
+    },
+    "G2_6": {
+      "act": 2, "level": 21,
+      "name": {"en": "Valley of the Titans", "zh-TW": "泰坦之谷"},
+      "hints": ["三條峽谷盡頭各有一個古代封印", "傳送點附近祭壇：放入兩個聖物，二選一護符增益（可回來更換）"]
+    },
+    "G2_7": {
+      "act": 2, "level": 22,
+      "name": {"en": "The Titan Grotto", "zh-TW": "泰坦石窟"},
+      "hints": ["頭目：巨像．札爾瑪拉斯 → 火焰紅寶石"]
+    },
+    "G2_8": {
+      "act": 2, "level": 28,
+      "name": {"en": "Deshar", "zh-TW": "戴斯哈"},
+      "hints": ["找戰死部下的屍體拿遺書（交給夏布林 +2 天賦點）", "悼念之路入口在高塔附近"]
+    },
+    "G2_9_1": {
+      "act": 2, "level": 29,
+      "name": {"en": "The Path of Mourning", "zh-TW": "悼念之路"},
+      "hints": ["沒有任務，直接找戴斯哈尖塔"]
+    },
+    "G2_9_2": {
+      "act": 2, "level": 30,
+      "name": {"en": "The Spires of Deshar", "zh-TW": "戴斯哈尖塔"},
+      "hints": ["卡洛翰的姐妹神像：+10% 閃電抗性（永久）", "玷汙者托爾．谷爾在區域最遠端"]
+    },
+    "G2_10_1": {
+      "act": 2, "level": 17,
+      "name": {"en": "Mawdun Quarry", "zh-TW": "莫頓挖石場"},
+      "aliases": ["法里登挖石場"],
+      "hints": ["沿外牆走可找到法里登戰爭密盒（工匠石），錯過不必回頭"]
+    },
+    "G2_10_2": {
+      "act": 2, "level": 18,
+      "name": {"en": "Mawdun Mine", "zh-TW": "莫頓礦坑"},
+      "aliases": ["法里登鑄造廠"],
+      "hints": ["恐懼工程師．魯賈：火系，建議紅玉護符或火抗", "擊敗後放出芮蘇"]
+    },
+    "G2_12": {
+      "act": 2, "level": 31,
+      "name": {"en": "The Dreadnought", "zh-TW": "無畏隊"},
+      "hints": ["怪物密度高，第 2 章最終頭目：憎惡者．賈嫚拉"]
+    },
+    "G2_13": {
+      "act": 2, "level": 22,
+      "name": {"en": "Trial of the Sekhemas", "zh-TW": "絲克瑪試煉"},
+      "hints": ["昇華試煉，需要芭芭拉的巨靈之幣；可現在做或晚點做"]
+    },
+    "ExpeditionSubArea_Kalguur_Act2": {
+      "act": 2,
+      "name": {"en": "Skull of the Titan", "zh-TW": "泰坦之顱"},
+      "hints": ["符文探求者支線區域（選做）"]
+    },
+    "G3_1": {
+      "act": 3, "level": 29,
+      "name": {"en": "Sandswept Marsh", "zh-TW": "風沙沼澤"},
+      "hints": ["第 3 章路線資料尚未建立"]
+    },
+    "G3_town": {
+      "act": 3, "town": true,
+      "name": {"en": "Ziggurat Encampment", "zh-TW": "Ziggurat Encampment（中文名待確認）"},
+      "hints": ["第 3 章路線資料尚未建立"]
+    }
+  }
+}

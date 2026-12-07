@@ -1,0 +1,33 @@
+{
+  "id": "warrior",
+  "name": {
+    "en": "Warrior",
+    "zh-TW": "戰士"
+  },
+  "build": "滾地重擊（Rolling Slam）＋碎骨（Boneshatter）",
+  "game_version": "0.5.5",
+  "sources": [
+    "https://mobalytics.gg/poe-2/builds/warrior-leveling-woolie",
+    "https://game8.co/games/Path-of-Exile-2/archives/572625"
+  ],
+  "tips": {
+    "a1-02": [
+      "Rolling Slam 清怪；Boss 用 Mace Strike"
+    ],
+    "a1-03": [
+      "神秘營區寶石切 Boneshatter：Rolling Slam 第一下後立刻用碎骨取消動作"
+    ],
+    "a1-04": [
+      "吞噬獸 2 級寶石升級 Rolling Slam；輔助 Impact Shockwave 給 Boneshatter"
+    ],
+    "a1-05": [
+      "阿瑞涅輔助：Rapid Attacks I 給 Rolling Slam（或 Brink I）"
+    ],
+    "a1-22": [
+      "精魂寶石：Herald of Ash 或 War Banner"
+    ],
+    "a1-24": [
+      "劊子手給 5 級寶石：Perfect Strike（不喜歡可繼續用 Mace Strike）"
+    ]
+  }
+}
