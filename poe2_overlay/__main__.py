@@ -54,8 +54,12 @@ def catch_up(state: GuideState, parser: LineParser, path: str, has_progress: boo
 def _ensure_std_streams() -> None:
     # A windowed (no-console) exe has no stdout/stderr; printing would raise.
     for name in ("stdout", "stderr"):
-        if getattr(sys, name) is None:
+        stream = getattr(sys, name)
+        if stream is None:
             setattr(sys, name, open(os.devnull, "w", encoding="utf-8"))
+        elif hasattr(stream, "reconfigure"):
+            # Non-UTF-8 consoles (e.g. cp1252) can't encode the Chinese UI text.
+            stream.reconfigure(errors="replace")
 
 
 def ask_for_client_txt() -> str | None:
