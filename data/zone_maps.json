@@ -1,0 +1,1716 @@
+{
+  "version": "2026-12-08",
+  "game_version": "0.5.x（1.0 前）",
+  "about": "每個區域的靜態「典型佈局」參考卡：頭目、任務物品、地形提示與示意圖。PoE2 每次進入區域的地形都隨機產生，這裡只描述通常的情況，不是本次實際地圖。 verified=true 表示有遊戲資料（poe2db 區域頁／佈局拓樸／Exile-UI 佈局圖）或兩個以上來源互相印證；false 表示只有單一攻略文字或為推估。 示意圖的 x 是離入口的相對路程（0–100，非方位），y 只用來分開岔路。",
+  "sources": {
+    "poe2db_zone": {
+      "name": "poe2db 區域頁",
+      "url": "https://poe2db.tw/tw/Act_1",
+      "note": "遊戲資料：區域頭目、相連區域。"
+    },
+    "poe2db_topology": {
+      "name": "poe2db 佈局拓樸",
+      "url": "https://poe2db.tw/tw/The_Riverbank",
+      "note": "遊戲資料：每個區域所有佈局變體的拓樸圖；本檔把各變體中地標離入口的相對路程取平均。"
+    },
+    "poe2db_guide": {
+      "name": "poe2db 章節攻略",
+      "url": "https://poe2db.tw/tw/Act_1",
+      "note": "社群 Wiki 攻略文字（第 1–4 章、間歇）。"
+    },
+    "exileui_guide": {
+      "name": "Exile-UI 練功路線",
+      "url": "https://github.com/Lailloken/Exile-UI",
+      "note": "Lailloken，MIT。data/english/[leveltracker] default guide 2.json 的找路提示（含方位箭頭）。"
+    },
+    "exileui_layouts": {
+      "name": "Exile-UI 佈局圖",
+      "url": "https://github.com/Lailloken/Exile-UI/tree/main/img/GUI/act-decoder/zones%202",
+      "note": "Lailloken，MIT。act-decoder 各區域的小地圖佈局變體圖（入口、目標、頭目標記）。只參考、未複製圖檔。"
+    }
+  },
+  "zones": {
+    "G1_1": {
+      "variants": 5,
+      "bosses": [
+        {"name": "浮腫米勒", "name_en": "The Bloated Miller", "optional": false, "where": "沿河走到區域最深處（每種佈局都在路程 80–100%）", "arena": "河岸邊或渡河處的開闊場地", "src": ["poe2db_zone", "poe2db_topology"], "verified": true}
+      ],
+      "quest_items": [
+        {"item": "第一顆未切割技能寶石", "where": "區域中段路邊的大箱子", "src": ["poe2db_guide"], "verified": false}
+      ],
+      "layout_tips": [
+        {"text": "一條沿河延伸的路線，頭目在盡頭；途中只有少數死路", "src": ["poe2db_topology"], "verified": true},
+        {"text": "本區沒有傳送點；打完頭目往前就是皆伐營地", "src": ["poe2db_zone", "poe2db_guide"], "verified": true}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "入口"},
+          {"id": "boss", "kind": "boss", "x": 88, "y": 50, "label": "浮腫米勒"},
+          {"id": "out", "kind": "exit", "x": 97, "y": 50, "label": "皆伐營地", "label_at": "above"}
+        ],
+        "edges": [["in", "boss"], ["boss", "out"]],
+        "src": ["poe2db_topology", "poe2db_zone"],
+        "verified": true
+      }
+    },
+    "G1_2": {
+      "variants": 18,
+      "bosses": [
+        {"name": "腐敗獸群．貝伊拉", "name_en": "Beira of the Rotten Pack", "optional": false, "where": "區域中段（平均約路程 57%），開闊地帶而非封閉競技場", "arena": "", "src": ["poe2db_zone", "poe2db_topology"], "verified": true}
+      ],
+      "quest_items": [
+        {"item": "凜冬狼的頭顱（+10% 冰冷抗性）", "where": "擊殺貝伊拉掉落，拾取使用即永久生效", "src": ["poe2db_guide"], "verified": false}
+      ],
+      "layout_tips": [
+        {"text": "營地入口在地圖邊緣（佈局有北／東／南三種方向）；往葛瑞爾林的出口通常在較遠的另一側（約 73%）", "src": ["poe2db_topology"], "verified": true},
+        {"text": "神秘營區與泥沼陋居入口都在中段附近，確切位置每次不同", "src": ["poe2db_topology"], "verified": true},
+        {"text": "傳送點在泥沼陋居入口附近", "src": ["poe2db_guide"], "verified": false}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "入口"},
+          {"id": "j", "kind": "poi", "x": 38, "y": 50, "label": ""},
+          {"id": "camp", "kind": "poi", "x": 51, "y": 18, "label": "神秘營區", "label_at": "right"},
+          {"id": "boss", "kind": "boss", "x": 57, "y": 50, "label": "貝伊拉", "label_at": "above"},
+          {"id": "mud", "kind": "exit", "x": 57, "y": 84, "label": "泥沼陋居", "label_at": "right"},
+          {"id": "out", "kind": "exit", "x": 74, "y": 50, "label": "葛瑞爾林", "label_at": "right"}
+        ],
+        "edges": [["in", "j"], ["j", "boss"], ["boss", "out"], ["j", "camp"], ["j", "mud"]],
+        "src": ["poe2db_topology"],
+        "verified": true
+      }
+    },
+    "G1_3": {
+      "variants": 4,
+      "bosses": [
+        {"name": "吞噬獸", "name_en": "The Devourer", "optional": true, "where": "狹窄地道的後段（約路程 60%）", "arena": "", "src": ["poe2db_zone", "poe2db_topology"], "verified": true}
+      ],
+      "layout_tips": [
+        {"text": "選做的死路區域，只連回皆伐；打完原路回去", "src": ["poe2db_zone", "poe2db_guide"], "verified": true}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "入口"},
+          {"id": "boss", "kind": "boss_optional", "x": 60, "y": 50, "label": "吞噬獸（選打）", "label_at": "above"},
+          {"id": "end", "kind": "poi", "x": 85, "y": 50, "label": "死路"}
+        ],
+        "edges": [["in", "boss"], ["boss", "end"]],
+        "src": ["poe2db_topology", "poe2db_zone"],
+        "verified": true
+      }
+    },
+    "G1_4": {
+      "variants": 12,
+      "bosses": [
+        {"name": "忘卻女巫．阿瑞涅", "name_en": "Areagne, Forgotten Witch", "optional": true, "where": "女巫小屋內（選打：輔助寶石＋中型藥劑）", "arena": "", "src": ["poe2db_guide", "exileui_guide"], "verified": true},
+        {"name": "荊棘懼怪", "name_en": "The Brambleghast", "optional": true, "where": "區域內的小競技場，位置不固定", "arena": "", "src": ["poe2db_zone", "exileui_guide"], "verified": false}
+      ],
+      "quest_items": [
+        {"item": "3 個符文之印（用符文尖刺打破）", "where": "攝魂之樹附近；第二次來時才能打破", "src": ["poe2db_guide", "exileui_guide"], "verified": false}
+      ],
+      "layout_tips": [
+        {"text": "沿河往上游走是赤谷：河的下游（約 32%）離入口近、上游（約 53%）較遠，赤谷入口約在 69%", "src": ["poe2db_topology", "exileui_guide"], "verified": true},
+        {"text": "跟著發光的樹根可以找到傳送點", "src": ["exileui_guide"], "verified": false},
+        {"text": "藍綠色蘑菇指向纏縛陰林入口，先記下位置", "src": ["exileui_guide"], "verified": false}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "皆伐入口"},
+          {"id": "rs", "kind": "poi", "x": 32, "y": 62, "label": "河流下游"},
+          {"id": "rh", "kind": "poi", "x": 53, "y": 62, "label": "河流上游"},
+          {"id": "rv", "kind": "exit", "x": 69, "y": 62, "label": "赤谷", "label_at": "right"}
+        ],
+        "edges": [["in", "rs"], ["rs", "rh"], ["rh", "rv"]],
+        "src": ["poe2db_topology"],
+        "verified": true,
+        "note": "纏縛陰林入口與女巫小屋位置不固定，未畫出"
+      }
+    },
+    "G1_5": {
+      "variants": 8,
+      "bosses": [
+        {"name": "鐵鏽之王", "name_en": "The Rust King", "optional": false, "where": "與第三座（最後一座）鐵鏽方尖碑互動時現身", "arena": "", "src": ["poe2db_zone", "poe2db_guide"], "verified": false}
+      ],
+      "quest_items": [
+        {"item": "符文護帶 ×3", "where": "3 座鐵鏽方尖碑各清一波怪取得；第三座由鐵鏽之王掉落", "src": ["poe2db_guide", "exileui_guide"], "verified": false}
+      ],
+      "layout_tips": [
+        {"text": "方尖碑分散在河流與橋兩側，約在路程 35–60% 的開闊地", "src": ["poe2db_topology"], "verified": true},
+        {"text": "本區只連回葛瑞爾林，打完開傳送門回營地", "src": ["poe2db_zone"], "verified": true},
+        {"text": "精製武器架：近戰武器", "src": ["exileui_guide"], "verified": false}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "入口"},
+          {"id": "b", "kind": "poi", "x": 50, "y": 50, "label": "橋"},
+          {"id": "o1", "kind": "quest", "x": 36, "y": 22, "label": "方尖碑"},
+          {"id": "o2", "kind": "quest", "x": 48, "y": 80, "label": "方尖碑"},
+          {"id": "o3", "kind": "quest", "x": 62, "y": 22, "label": "方尖碑"}
+        ],
+        "edges": [["in", "b"], ["o1", "b"], ["b", "o3"], ["b", "o2"]],
+        "src": ["poe2db_topology"],
+        "verified": true
+      }
+    },
+    "G1_6": {
+      "variants": 4,
+      "bosses": [
+        {"name": "腐敗的德魯伊", "name_en": "The Rotten Druid", "optional": true, "where": "出口前不遠（約路程 85%）", "arena": "", "src": ["poe2db_zone", "poe2db_topology"], "verified": true}
+      ],
+      "layout_tips": [
+        {"text": "狹長蜿蜒的單線區域，出口（不朽帝國之墓）在最遠端", "src": ["poe2db_topology", "poe2db_guide"], "verified": true},
+        {"text": "開頭樹根擋路：與烏娜對話，觸碰檢查點可跳過", "src": ["exileui_guide"], "verified": false}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "入口"},
+          {"id": "boss", "kind": "boss_optional", "x": 85, "y": 22, "label": "腐敗的德魯伊（選打）"},
+          {"id": "out", "kind": "exit", "x": 97, "y": 50, "label": "不朽帝國之墓", "label_at": "above"}
+        ],
+        "edges": [["in", "out"]],
+        "src": ["poe2db_topology"],
+        "verified": true
+      }
+    },
+    "G1_7": {
+      "variants": 12,
+      "bosses": [
+        {"name": "無盡悲歌的拉克朗", "name_en": "Lachlann of Endless Lament", "optional": false, "where": "紀念之門後方的家族墓；大門靠近傳送點", "arena": "門後的墓園空地，打完往前通往獵場", "src": ["poe2db_zone", "poe2db_guide", "exileui_guide"], "verified": true}
+      ],
+      "quest_items": [
+        {"item": "回憶之鑰碎片 ×2", "where": "分別由配偶的墓室（阿席妮雅）與政務官陵墓（德雷文）的頭目掉落", "src": ["poe2db_guide", "exileui_guide"], "verified": true}
+      ],
+      "layout_tips": [
+        {"text": "入口大約在地圖中間；配偶的墓室與政務官陵墓入口分在不同方向，各有好幾種位置", "src": ["exileui_layouts"], "verified": true},
+        {"text": "古老遺跡（地圖邊緣）：戒指", "src": ["exileui_guide", "exileui_layouts"], "verified": true},
+        {"text": "兩把鑰匙到手後，用檢查點傳回傳送點去開門", "src": ["exileui_guide"], "verified": false}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "入口"},
+          {"id": "gate", "kind": "poi", "x": 18, "y": 25, "label": "紀念之門"},
+          {"id": "boss", "kind": "boss", "x": 35, "y": 25, "label": "拉克朗", "label_at": "above"},
+          {"id": "hunt", "kind": "exit", "x": 48, "y": 25, "label": "獵場", "label_at": "right"},
+          {"id": "tomb", "kind": "exit", "x": 60, "y": 72, "label": "配偶的墓室", "label_at": "above"},
+          {"id": "maus", "kind": "exit", "x": 84, "y": 50, "label": "政務官陵墓", "label_at": "above"},
+          {"id": "ring", "kind": "poi", "x": 92, "y": 85, "label": "古老遺跡", "label_at": "left"}
+        ],
+        "edges": [["in", "gate"], ["gate", "boss"], ["boss", "hunt"], ["in", "tomb"], ["in", "maus"], ["in", "ring"]],
+        "src": ["exileui_layouts", "poe2db_guide"],
+        "verified": false,
+        "note": "依 Exile-UI 佈局圖估計；三個方向每次不同"
+      }
+    },
+    "G1_8": {
+      "variants": 12,
+      "bosses": [
+        {"name": "永恆政務官．德雷文", "name_en": "Draven, the Eternal Praetor", "optional": false, "where": "陵墓最深處（約路程 90%）", "arena": "", "src": ["poe2db_zone", "poe2db_topology"], "verified": true}
+      ],
+      "quest_items": [
+        {"item": "德雷文的回憶之鑰碎片", "where": "擊敗德雷文掉落", "src": ["poe2db_guide", "exileui_guide"], "verified": true}
+      ],
+      "layout_tips": [
+        {"text": "地下陵墓：中段有中央大廳，旁邊的密門後是被隱藏的錢財（輔助寶石）", "src": ["poe2db_topology", "exileui_guide"], "verified": true}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "入口"},
+          {"id": "c", "kind": "poi", "x": 44, "y": 50, "label": "中央大廳", "label_at": "above"},
+          {"id": "s", "kind": "poi", "x": 50, "y": 85, "label": "密門：被隱藏的錢財", "label_at": "right"},
+          {"id": "boss", "kind": "boss", "x": 91, "y": 50, "label": "德雷文", "label_at": "above"}
+        ],
+        "edges": [["in", "c"], ["c", "boss"], ["c", "s"]],
+        "src": ["poe2db_topology"],
+        "verified": true
+      }
+    },
+    "G1_9": {
+      "variants": 12,
+      "bosses": [
+        {"name": "政務官配偶．阿席妮雅", "name_en": "Asinia, the Praetor's Consort", "optional": false, "where": "墓室最深處（約路程 96%）", "arena": "", "src": ["poe2db_zone", "poe2db_topology"], "verified": true}
+      ],
+      "quest_items": [
+        {"item": "阿席妮雅的回憶之鑰碎片", "where": "擊敗阿席妮雅掉落", "src": ["poe2db_guide", "exileui_guide"], "verified": true}
+      ],
+      "layout_tips": [
+        {"text": "中段有分岔與密室；爭戰的寶庫：稀有怪掉輔助寶石", "src": ["poe2db_topology", "exileui_guide"], "verified": true}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "入口"},
+          {"id": "m", "kind": "poi", "x": 55, "y": 50, "label": "墓室中段", "label_at": "above"},
+          {"id": "s", "kind": "poi", "x": 64, "y": 85, "label": "密室", "label_at": "right"},
+          {"id": "boss", "kind": "boss", "x": 96, "y": 50, "label": "阿席妮雅", "label_at": "above"}
+        ],
+        "edges": [["in", "m"], ["m", "boss"], ["m", "s"]],
+        "src": ["poe2db_topology"],
+        "verified": true
+      }
+    },
+    "G1_10": {
+      "variants": 4,
+      "bosses": [
+        {"name": "腐敗的德魯伊", "name_en": "The Rotten Druid", "optional": false, "where": "單線短區域的盡頭", "arena": "", "src": ["poe2db_zone", "poe2db_topology"], "verified": false}
+      ],
+      "layout_tips": [
+        {"text": "「黑衣幽魂的請求」劇情區，主線路線不必特別進入", "src": ["poe2db_guide"], "verified": false}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "入口"},
+          {"id": "end", "kind": "boss", "x": 95, "y": 50, "label": "盡頭", "label_at": "above"}
+        ],
+        "edges": [["in", "end"]],
+        "src": ["poe2db_topology"],
+        "verified": true
+      }
+    },
+    "G1_11": {
+      "variants": 12,
+      "bosses": [
+        {"name": "鴉鈴", "name_en": "The Crowbell", "optional": true, "where": "靠區域邊緣，約路程 40–65%（各佈局不同）", "arena": "擊敗掉專精之書（+2 天賦點）", "src": ["poe2db_zone", "poe2db_topology", "exileui_guide"], "verified": true}
+      ],
+      "quest_items": [
+        {"item": "專精之書", "where": "鴉鈴掉落，使用 +2 武器套裝天賦點", "src": ["poe2db_guide", "exileui_guide"], "verified": true}
+      ],
+      "layout_tips": [
+        {"text": "從墓地進來後沿著區域邊緣走，可依序遇到奧格姆農地入口、鴉鈴、弗雷索恩入口", "src": ["exileui_guide"], "verified": false},
+        {"text": "奧格姆農地與弗雷索恩的入口都在較遠處（約 70%），方向不同", "src": ["poe2db_topology"], "verified": true},
+        {"text": "樹靈祭祀：輔助寶石", "src": ["exileui_guide"], "verified": false}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "墓地入口"},
+          {"id": "j", "kind": "poi", "x": 35, "y": 50, "label": ""},
+          {"id": "crow", "kind": "boss_optional", "x": 55, "y": 85, "label": "鴉鈴（選打）", "label_at": "right"},
+          {"id": "farm", "kind": "exit", "x": 69, "y": 18, "label": "奧格姆農地", "label_at": "right"},
+          {"id": "frey", "kind": "exit", "x": 73, "y": 55, "label": "弗雷索恩", "label_at": "right"}
+        ],
+        "edges": [["in", "j"], ["j", "farm"], ["j", "frey"], ["j", "crow"]],
+        "src": ["poe2db_topology"],
+        "verified": true
+      }
+    },
+    "G1_12": {
+      "variants": 12,
+      "bosses": [
+        {"name": "迷霧之王", "name_en": "The King in the Mists", "optional": false, "where": "清完 3 個祭祀後，到區域頂端的大型祭祀壇開啟最終儀式", "arena": "大型祭祀壇周圍，先清一波怪再出現", "src": ["poe2db_guide", "exileui_guide"], "verified": true}
+      ],
+      "quest_items": [
+        {"item": "寶石花顱骨（+30 精魂＋精魂寶石）", "where": "迷霧之王掉落", "src": ["poe2db_guide", "exileui_guide"], "verified": true}
+      ],
+      "layout_tips": [
+        {"text": "3 個小祭祀分散各處，完成的祭祀會指向下一個", "src": ["exileui_guide"], "verified": false},
+        {"text": "懸在獵場上方的木製走道區域", "src": ["poe2db_guide"], "verified": false},
+        {"text": "第一次來只要拿傳送點，交完魯特琴再回來打", "src": ["exileui_guide"], "verified": false}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "入口"},
+          {"id": "r1", "kind": "quest", "x": 30, "y": 22, "label": "祭祀"},
+          {"id": "r2", "kind": "quest", "x": 52, "y": 78, "label": "祭祀"},
+          {"id": "r3", "kind": "quest", "x": 70, "y": 22, "label": "祭祀"},
+          {"id": "boss", "kind": "boss", "x": 93, "y": 50, "label": "迷霧之王（大祭壇）", "label_at": "above"}
+        ],
+        "edges": [["in", "r1"], ["r1", "r2"], ["r2", "r3"], ["r3", "boss"]],
+        "src": ["exileui_layouts", "poe2db_guide"],
+        "verified": false,
+        "note": "依 Exile-UI 兩張佈局圖估計"
+      }
+    },
+    "G1_13_1": {
+      "variants": 16,
+      "quest_items": [
+        {"item": "烏娜的魯特琴（交給烏娜 +2 天賦點）", "where": "烏娜的小屋，離入口不遠（約路程 27%）；道路會指向小屋", "src": ["poe2db_topology", "exileui_guide"], "verified": true}
+      ],
+      "layout_tips": [
+        {"text": "沿路走到奧格姆村入口，通常在最遠端（約 89%）", "src": ["poe2db_topology", "exileui_guide"], "verified": true},
+        {"text": "麥田圈（伏擊）：稀有狼掉 4 級技能寶石", "src": ["poe2db_guide", "exileui_guide"], "verified": false}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "獵場入口"},
+          {"id": "hut", "kind": "quest", "x": 27, "y": 18, "label": "烏娜的小屋：魯特琴", "label_at": "right"},
+          {"id": "ham", "kind": "poi", "x": 34, "y": 72, "label": "小村落", "label_at": "right"},
+          {"id": "out", "kind": "exit", "x": 89, "y": 50, "label": "奧格姆村", "label_at": "above"}
+        ],
+        "edges": [["in", "hut"], ["in", "ham"], ["ham", "out"]],
+        "src": ["poe2db_topology"],
+        "verified": true
+      }
+    },
+    "G1_13_2": {
+      "variants": 12,
+      "bosses": [
+        {"name": "劊子手", "name_en": "The Executioner", "optional": false, "where": "村子裡的刑場平台（位置不固定），擊敗後解救平台上的蕾堤絲", "arena": "", "src": ["poe2db_zone", "poe2db_guide", "exileui_guide"], "verified": false}
+      ],
+      "quest_items": [
+        {"item": "倫利的鍛造工具＋鐵匠箱子", "where": "倫利的工作坊（鐵匠鋪），離入口不遠（約路程 29%）", "src": ["poe2db_topology", "exileui_guide", "poe2db_guide"], "verified": true}
+      ],
+      "layout_tips": [
+        {"text": "往宅第壁壘的出口在後段（約 70–85%）", "src": ["poe2db_topology"], "verified": true},
+        {"text": "第一次來只要拿傳送點就回城", "src": ["exileui_guide"], "verified": false}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "農地入口"},
+          {"id": "fire", "kind": "poi", "x": 18, "y": 80, "label": "營火", "label_at": "right"},
+          {"id": "smith", "kind": "quest", "x": 29, "y": 22, "label": "工作坊：工具", "label_at": "right"},
+          {"id": "out", "kind": "exit", "x": 76, "y": 50, "label": "宅第壁壘", "label_at": "above"}
+        ],
+        "edges": [["in", "smith"], ["in", "fire"], ["in", "out"]],
+        "src": ["poe2db_topology"],
+        "verified": true,
+        "note": "劊子手位置不固定，未畫出"
+      }
+    },
+    "G1_14": {
+      "variants": 6,
+      "layout_tips": [
+        {"text": "絞刑架（外圍）：吊屍掉輔助寶石，約在路程中段", "src": ["poe2db_topology", "exileui_guide"], "verified": true},
+        {"text": "沒有任務與頭目，往前找奧格姆宅第入口", "src": ["poe2db_guide"], "verified": false}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "入口"},
+          {"id": "g", "kind": "poi", "x": 51, "y": 20, "label": "絞刑架", "label_at": "right"},
+          {"id": "out", "kind": "exit", "x": 95, "y": 50, "label": "奧格姆宅第", "label_at": "above"}
+        ],
+        "edges": [["in", "out"], ["in", "g"]],
+        "src": ["poe2db_topology", "poe2db_guide"],
+        "verified": false,
+        "note": "出口位置來自攻略描述"
+      }
+    },
+    "G1_15": {
+      "variants": 16,
+      "bosses": [
+        {"name": "存活儀式．燭光", "name_en": "Candlemass, the Living Rite", "optional": true, "where": "1 樓（打完 +20 最大生命）", "arena": "", "src": ["poe2db_zone", "poe2db_guide", "exileui_guide"], "verified": true},
+        {"name": "吉恩諾伯爵", "name_en": "Count Geonor", "optional": false, "where": "3 樓（最上層），第 1 章最終頭目", "arena": "", "src": ["poe2db_zone", "poe2db_guide", "exileui_guide"], "verified": true}
+      ],
+      "layout_tips": [
+        {"text": "多層室內：1 樓打燭光，往上走到 3 樓打吉恩諾", "src": ["poe2db_guide", "exileui_guide"], "verified": true},
+        {"text": "樓梯與破洞的位置每次不同", "src": ["exileui_layouts"], "verified": true},
+        {"text": "吉恩諾半血後進入霧中階段，會從霧裡撲出", "src": ["poe2db_guide"], "verified": false}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "入口（1 樓）"},
+          {"id": "c", "kind": "boss_optional", "x": 35, "y": 80, "label": "燭光（1 樓）", "label_at": "right"},
+          {"id": "s", "kind": "poi", "x": 60, "y": 50, "label": "往上的樓梯", "label_at": "above"},
+          {"id": "g", "kind": "boss", "x": 95, "y": 50, "label": "吉恩諾（3 樓）", "label_at": "above"}
+        ],
+        "edges": [["in", "c"], ["in", "s"], ["s", "g"]],
+        "src": ["poe2db_guide", "exileui_guide"],
+        "verified": false,
+        "note": "樓層示意"
+      }
+    },
+    "G2_1": {
+      "variants": 8,
+      "bosses": [
+        {"name": "撕裂者", "name_en": "Rathbreaker", "optional": false, "where": "區域最深處（約路程 98%）", "arena": "", "src": ["poe2db_zone", "poe2db_topology"], "verified": true}
+      ],
+      "layout_tips": [
+        {"text": "一進來先打入口附近的鬣狗劫匪（約 17%）", "src": ["poe2db_topology", "poe2db_guide"], "verified": true},
+        {"text": "跟著地上的長矛線走可找到撕裂者", "src": ["exileui_guide"], "verified": false},
+        {"text": "帳篷箱子：2 級輔助寶石", "src": ["poe2db_guide"], "verified": false}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "入口"},
+          {"id": "hy", "kind": "poi", "x": 17, "y": 50, "label": "鬣狗劫匪", "label_at": "above"},
+          {"id": "lm", "kind": "poi", "x": 60, "y": 22, "label": "地標", "label_at": "right"},
+          {"id": "ms", "kind": "poi", "x": 81, "y": 50, "label": "里程碑", "label_at": "above"},
+          {"id": "boss", "kind": "boss", "x": 96, "y": 50, "label": "撕裂者", "label_at": "below"}
+        ],
+        "edges": [["in", "hy"], ["hy", "ms"], ["ms", "boss"], ["hy", "lm"]],
+        "src": ["poe2db_topology"],
+        "verified": true
+      }
+    },
+    "G2_10_1": {
+      "variants": 8,
+      "layout_tips": [
+        {"text": "莫頓礦坑入口在最遠端", "src": ["poe2db_topology"], "verified": true},
+        {"text": "沿外牆可找到法里登戰爭密盒（工匠石）", "src": ["exileui_guide"], "verified": false}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "入口"},
+          {"id": "c1", "kind": "poi", "x": 40, "y": 50, "label": "檢查點", "label_at": "above"},
+          {"id": "c2", "kind": "poi", "x": 88, "y": 50, "label": "檢查點", "label_at": "below"},
+          {"id": "out", "kind": "exit", "x": 98, "y": 50, "label": "莫頓礦坑", "label_at": "above"}
+        ],
+        "edges": [["in", "c1"], ["c1", "c2"], ["c2", "out"]],
+        "src": ["poe2db_topology"],
+        "verified": true
+      }
+    },
+    "G2_10_2": {
+      "variants": 4,
+      "bosses": [
+        {"name": "恐懼工程師．魯賈", "name_en": "Rudja, the Dread Engineer", "optional": false, "where": "後段（約路程 84%），過了中段的岔路口之後", "arena": "", "src": ["poe2db_zone", "poe2db_topology"], "verified": true}
+      ],
+      "layout_tips": [
+        {"text": "Exile-UI：從入口往北／東北方向", "src": ["exileui_guide"], "verified": false},
+        {"text": "擊敗後放出籠中的芮蘇並對話", "src": ["poe2db_guide", "exileui_guide"], "verified": true}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "入口"},
+          {"id": "x", "kind": "poi", "x": 62, "y": 50, "label": "岔路口", "label_at": "above"},
+          {"id": "boss", "kind": "boss", "x": 84, "y": 25, "label": "魯賈", "label_at": "right"}
+        ],
+        "edges": [["in", "x"], ["x", "boss"]],
+        "src": ["poe2db_topology"],
+        "verified": true
+      }
+    },
+    "G2_2": {
+      "variants": 8,
+      "bosses": [
+        {"name": "叛徒．芭芭拉", "name_en": "Balbala, the Traitor", "optional": true, "where": "丁字路口貼符咒的那一側（入口約在路程 80%）", "arena": "", "src": ["poe2db_zone", "poe2db_topology", "exileui_guide"], "verified": true}
+      ],
+      "quest_items": [
+        {"item": "芭芭拉的巨靈之幣（昇華試煉鑰匙）", "where": "擊敗芭芭拉掉落", "src": ["poe2db_guide", "exileui_guide"], "verified": true}
+      ],
+      "layout_tips": [
+        {"text": "往哈拉妮關口的出口在後段（約 82%），沿空白牆面走", "src": ["poe2db_topology", "exileui_guide"], "verified": true},
+        {"text": "鳴鐘寶箱：技能寶石", "src": ["exileui_guide"], "verified": false}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "入口"},
+          {"id": "st", "kind": "poi", "x": 28, "y": 50, "label": "階梯", "label_at": "above"},
+          {"id": "sp", "kind": "poi", "x": 51, "y": 82, "label": "蜘蛛區", "label_at": "right"},
+          {"id": "j", "kind": "poi", "x": 62, "y": 50, "label": "丁字路口", "label_at": "above"},
+          {"id": "bal", "kind": "boss_optional", "x": 83, "y": 18, "label": "芭芭拉", "label_at": "right"},
+          {"id": "out", "kind": "exit", "x": 84, "y": 72, "label": "哈拉妮關口", "label_at": "right"}
+        ],
+        "edges": [["in", "st"], ["st", "j"], ["j", "bal"], ["j", "out"], ["st", "sp"]],
+        "src": ["poe2db_topology"],
+        "verified": true
+      }
+    },
+    "G2_3A": {
+      "variants": 1,
+      "layout_tips": [
+        {"text": "尚未開放的關口版本：先完成叛徒之路", "src": ["poe2db_zone", "poe2db_guide"], "verified": true}
+      ]
+    },
+    "G2_3": {
+      "variants": 12,
+      "bosses": [
+        {"name": "崛起之王．賈嫚拉", "name_en": "Jamanra, the Risen King", "optional": false, "where": "區域最遠端（第三道門之後）", "arena": "打到低血量會撤進腐化車隊，走競技場角落出現的階梯追過去", "src": ["poe2db_zone", "poe2db_topology", "poe2db_guide"], "verified": true}
+      ],
+      "layout_tips": [
+        {"text": "沿路先過兩座橋（約 17%、33%），之後召喚阿薩拉、保護她打開三道門", "src": ["poe2db_topology", "poe2db_guide"], "verified": true},
+        {"text": "後段（約 72%）有一隻小頭目", "src": ["poe2db_topology"], "verified": true}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "入口"},
+          {"id": "b1", "kind": "poi", "x": 17, "y": 50, "label": "橋", "label_at": "above"},
+          {"id": "b2", "kind": "poi", "x": 33, "y": 50, "label": "橋", "label_at": "below"},
+          {"id": "mini", "kind": "boss_optional", "x": 72, "y": 22, "label": "小頭目", "label_at": "right"},
+          {"id": "boss", "kind": "boss", "x": 96, "y": 50, "label": "賈嫚拉", "label_at": "below"}
+        ],
+        "edges": [["in", "b1"], ["b1", "b2"], ["b2", "boss"], ["b2", "mini"]],
+        "src": ["poe2db_topology"],
+        "verified": true
+      }
+    },
+    "G2_4_1": {
+      "variants": 4,
+      "bosses": [
+        {"name": "蟒蛇女王．卡巴拉", "name_en": "Kabala, Constrictor Queen", "optional": true, "where": "中段（約路程 55%），跟著蛇群走會帶到她", "arena": "擊敗 +2 天賦點", "src": ["poe2db_zone", "poe2db_topology", "exileui_guide"], "verified": true}
+      ],
+      "quest_items": [
+        {"item": "卡巴拉部落聖物", "where": "殺蛇掉落（也可能在失落之城／掩埋神殿掉）", "src": ["poe2db_guide", "exileui_guide"], "verified": true}
+      ],
+      "layout_tips": [
+        {"text": "失落之城入口在區域最遠端", "src": ["poe2db_topology", "exileui_guide"], "verified": true}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "入口"},
+          {"id": "kab", "kind": "boss_optional", "x": 55, "y": 20, "label": "卡巴拉", "label_at": "right"},
+          {"id": "out", "kind": "exit", "x": 97, "y": 50, "label": "失落之城", "label_at": "above"}
+        ],
+        "edges": [["in", "out"], ["in", "kab"]],
+        "src": ["poe2db_topology"],
+        "verified": true
+      }
+    },
+    "G2_4_2": {
+      "variants": 4,
+      "layout_tips": [
+        {"text": "中段（約 50%）有斷橋與完好的橋；沿邊緣找 V 形橋，掩埋神殿出口在最遠端", "src": ["poe2db_topology", "exileui_guide"], "verified": true},
+        {"text": "第一條走廊大致指出前進方向", "src": ["exileui_guide"], "verified": false}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "入口"},
+          {"id": "bb", "kind": "poi", "x": 50, "y": 20, "label": "斷橋", "label_at": "right"},
+          {"id": "br", "kind": "poi", "x": 54, "y": 50, "label": "橋", "label_at": "above"},
+          {"id": "out", "kind": "exit", "x": 96, "y": 50, "label": "掩埋神殿", "label_at": "above"}
+        ],
+        "edges": [["in", "br"], ["br", "out"], ["in", "bb"]],
+        "src": ["poe2db_topology"],
+        "verified": true
+      }
+    },
+    "G2_4_3": {
+      "variants": 8,
+      "bosses": [
+        {"name": "遺忘之子．阿薩里恩", "name_en": "Azarian, the Forsaken Son", "optional": false, "where": "最深處的競技場（約路程 85–90%）", "arena": "", "src": ["poe2db_zone", "poe2db_topology", "exileui_guide"], "verified": true}
+      ],
+      "quest_items": [
+        {"item": "水之精髓", "where": "擊敗阿薩里恩後與水之女神互動、點燃無盡熾炎取得", "src": ["poe2db_guide", "exileui_guide"], "verified": true}
+      ],
+      "layout_tips": [
+        {"text": "中段（約 50%）有小頭目與兵馬俑地標", "src": ["poe2db_topology"], "verified": true},
+        {"text": "元素奉獻：三選一抗性戒指（建議火），在打王前的路上", "src": ["exileui_guide", "poe2db_guide"], "verified": false},
+        {"text": "競技場四角有大鍋，被打破會燒地；帶火抗", "src": ["poe2db_guide"], "verified": false}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "入口"},
+          {"id": "mini", "kind": "boss_optional", "x": 48, "y": 20, "label": "小頭目", "label_at": "right"},
+          {"id": "tc", "kind": "poi", "x": 52, "y": 78, "label": "兵馬俑", "label_at": "right"},
+          {"id": "boss", "kind": "boss", "x": 88, "y": 50, "label": "阿薩里恩", "label_at": "above"}
+        ],
+        "edges": [["in", "tc"], ["tc", "boss"], ["in", "mini"]],
+        "src": ["poe2db_topology"],
+        "verified": true
+      }
+    },
+    "G2_5_1": {
+      "variants": 12,
+      "layout_tips": [
+        {"text": "骨坑入口在後段（約 92%）；跟著地面裂縫走", "src": ["poe2db_topology", "exileui_guide"], "verified": true},
+        {"text": "無光通道附近有傳送點", "src": ["exileui_guide"], "verified": false}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "入口"},
+          {"id": "lm", "kind": "poi", "x": 55, "y": 50, "label": "地標", "label_at": "above"},
+          {"id": "su", "kind": "poi", "x": 74, "y": 20, "label": "召喚者", "label_at": "right"},
+          {"id": "out", "kind": "exit", "x": 92, "y": 50, "label": "骨坑", "label_at": "above"}
+        ],
+        "edges": [["in", "lm"], ["lm", "out"], ["lm", "su"]],
+        "src": ["poe2db_topology"],
+        "verified": true
+      }
+    },
+    "G2_5_2": {
+      "variants": 4,
+      "bosses": [
+        {"name": "遠古之蹄．埃克巴勃", "name_en": "Ekbab, Ancient Steed", "optional": false, "where": "區域最深處", "arena": "", "src": ["poe2db_zone", "poe2db_topology"], "verified": true}
+      ],
+      "quest_items": [
+        {"item": "乳齒象象牙", "where": "擊敗埃克巴勃掉落", "src": ["poe2db_guide", "exileui_guide"], "verified": true},
+        {"item": "太陽部落聖物", "where": "殺鬣狗掉落，給泰坦之谷祭壇用", "src": ["poe2db_guide", "exileui_guide"], "verified": true}
+      ],
+      "layout_tips": [
+        {"text": "攻略另提到死亡領主．伊克塔也在本區", "src": ["poe2db_guide"], "verified": false}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "入口"},
+          {"id": "c", "kind": "poi", "x": 41, "y": 50, "label": "檢查點", "label_at": "above"},
+          {"id": "u", "kind": "poi", "x": 66, "y": 20, "label": "稀有怪", "label_at": "right"},
+          {"id": "boss", "kind": "boss", "x": 96, "y": 50, "label": "埃克巴勃", "label_at": "above"}
+        ],
+        "edges": [["in", "c"], ["c", "boss"], ["c", "u"]],
+        "src": ["poe2db_topology"],
+        "verified": true
+      }
+    },
+    "G2_6": {
+      "layout_tips": [
+        {"text": "三條峽谷，每條盡頭各有一個古代封印", "src": ["poe2db_guide", "exileui_guide"], "verified": true},
+        {"text": "傳送點附近的遺跡祭壇：放入兩個部落聖物，二選一護符增益（可回來改）", "src": ["poe2db_guide", "exileui_guide"], "verified": true},
+        {"text": "第三個封印開啟泰坦石窟入口", "src": ["poe2db_guide"], "verified": false}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "入口"},
+          {"id": "wp", "kind": "waypoint", "x": 25, "y": 50, "label": "傳送點／祭壇", "label_at": "below"},
+          {"id": "s1", "kind": "quest", "x": 90, "y": 15, "label": "封印", "label_at": "left"},
+          {"id": "s2", "kind": "quest", "x": 90, "y": 50, "label": "封印", "label_at": "left"},
+          {"id": "s3", "kind": "quest", "x": 90, "y": 85, "label": "封印", "label_at": "left"}
+        ],
+        "edges": [["in", "wp"], ["wp", "s1"], ["wp", "s2"], ["wp", "s3"]],
+        "src": ["poe2db_guide", "exileui_guide"],
+        "verified": false,
+        "note": "三條峽谷的示意"
+      }
+    },
+    "G2_7": {
+      "variants": 8,
+      "bosses": [
+        {"name": "巨像．札爾瑪拉斯", "name_en": "Zalmarath, the Colossus", "optional": false, "where": "區域最深處", "arena": "", "src": ["poe2db_zone", "poe2db_topology"], "verified": true}
+      ],
+      "quest_items": [
+        {"item": "火焰紅寶石", "where": "擊敗札爾瑪拉斯掉落", "src": ["poe2db_guide", "exileui_guide"], "verified": true}
+      ],
+      "layout_tips": [
+        {"text": "中段（約 50%）有往下的階梯", "src": ["poe2db_topology"], "verified": true}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "入口"},
+          {"id": "st", "kind": "poi", "x": 51, "y": 50, "label": "下樓階梯", "label_at": "above"},
+          {"id": "boss", "kind": "boss", "x": 96, "y": 50, "label": "札爾瑪拉斯", "label_at": "above"}
+        ],
+        "edges": [["in", "st"], ["st", "boss"]],
+        "src": ["poe2db_topology"],
+        "verified": true
+      }
+    },
+    "G2_8": {
+      "variants": 4,
+      "quest_items": [
+        {"item": "遺書（交給夏布林 +2 天賦點）", "where": "戰死部下的屍體", "src": ["poe2db_guide", "exileui_guide"], "verified": false}
+      ],
+      "layout_tips": [
+        {"text": "悼念之路入口在最遠端", "src": ["poe2db_topology"], "verified": true}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "入口"},
+          {"id": "lm", "kind": "poi", "x": 50, "y": 50, "label": "地標", "label_at": "above"},
+          {"id": "out", "kind": "exit", "x": 97, "y": 50, "label": "悼念之路", "label_at": "above"}
+        ],
+        "edges": [["in", "lm"], ["lm", "out"]],
+        "src": ["poe2db_topology"],
+        "verified": true
+      }
+    },
+    "G2_9_1": {
+      "variants": 12,
+      "layout_tips": [
+        {"text": "沒有任務或頭目；往上的階梯（戴斯哈尖塔）在最遠端", "src": ["poe2db_topology", "poe2db_guide"], "verified": true}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "入口"},
+          {"id": "lm", "kind": "poi", "x": 54, "y": 50, "label": "地標", "label_at": "above"},
+          {"id": "out", "kind": "exit", "x": 97, "y": 50, "label": "戴斯哈尖塔", "label_at": "above"}
+        ],
+        "edges": [["in", "lm"], ["lm", "out"]],
+        "src": ["poe2db_topology"],
+        "verified": true
+      }
+    },
+    "G2_9_2": {
+      "variants": 4,
+      "bosses": [
+        {"name": "玷汙者托爾．谷爾", "name_en": "Tor Gul, the Defiler", "optional": false, "where": "Exile-UI：區域最遠端", "arena": "", "src": ["poe2db_zone", "exileui_guide", "exileui_layouts"], "verified": false}
+      ],
+      "quest_items": [
+        {"item": "卡洛翰的姐妹神像（+10% 閃電抗性）", "where": "地圖上呈 G 字形的地方", "src": ["exileui_guide"], "verified": false}
+      ],
+      "layout_tips": [
+        {"text": "poe2db 佈局資料顯示頭目競技場約在路程中段，與攻略的「最遠端」不一致", "src": ["poe2db_topology"], "verified": true}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "入口"},
+          {"id": "sis", "kind": "quest", "x": 45, "y": 20, "label": "卡洛翰的姐妹", "label_at": "right"},
+          {"id": "boss", "kind": "boss", "x": 96, "y": 50, "label": "托爾．谷爾", "label_at": "above"}
+        ],
+        "edges": [["in", "sis"], ["in", "boss"]],
+        "src": ["exileui_layouts", "exileui_guide"],
+        "verified": false,
+        "note": "依 Exile-UI 佈局圖"
+      }
+    },
+    "G2_12": {
+      "variants": 1,
+      "bosses": [
+        {"name": "憎惡者．賈嫚拉", "name_en": "Jamanra, the Abomination", "optional": false, "where": "區域最深處，第 2 章最終頭目", "arena": "", "src": ["poe2db_zone", "poe2db_topology"], "verified": true}
+      ],
+      "layout_tips": [
+        {"text": "中段（約 56%）有小頭目；怪物密度高", "src": ["poe2db_topology", "poe2db_guide"], "verified": true}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "入口"},
+          {"id": "fc", "kind": "poi", "x": 44, "y": 50, "label": "", "label_at": "above"},
+          {"id": "mini", "kind": "boss_optional", "x": 56, "y": 20, "label": "小頭目", "label_at": "right"},
+          {"id": "dn", "kind": "poi", "x": 78, "y": 50, "label": "無畏戰車", "label_at": "below"},
+          {"id": "boss", "kind": "boss", "x": 96, "y": 50, "label": "賈嫚拉", "label_at": "above"}
+        ],
+        "edges": [["in", "fc"], ["fc", "dn"], ["dn", "boss"], ["fc", "mini"]],
+        "src": ["poe2db_topology"],
+        "verified": true
+      }
+    },
+    "G2_13": {
+      "variants": 1,
+      "layout_tips": [
+        {"text": "昇華試煉（需要芭芭拉的巨靈之幣），可現在做或晚點做", "src": ["poe2db_guide", "exileui_guide"], "verified": true}
+      ]
+    },
+    "EXPEDITIONSUBAREA_KALGUUR_ACT2": {
+      "layout_tips": [
+        {"text": "符文探求者支線：地圖左邊出現泰坦之顱，進入符文寶庫", "src": ["poe2db_guide"], "verified": false}
+      ]
+    },
+    "G3_1": {
+      "variants": 8,
+      "bosses": [
+        {"name": "根淤", "name_en": "Rootdredge", "optional": true, "where": "競技場有幾個可能位置", "arena": "選打：9 級技能寶石", "src": ["poe2db_zone", "exileui_guide", "exileui_layouts"], "verified": false}
+      ],
+      "layout_tips": [
+        {"text": "從車隊旁的渡口進入戰鬥區，穿越沼澤到高地神塔營地", "src": ["poe2db_guide"], "verified": false},
+        {"text": "吊樹屍體：魔法戒指；歐洛克營火：低階工匠石（靠近出口）", "src": ["poe2db_guide", "exileui_guide"], "verified": true}
+      ]
+    },
+    "G3_3": {
+      "bosses": [
+        {"name": "神威銀拳", "name_en": "Mighty Silverfist", "optional": true, "where": "區域中央", "arena": "選打：+2 天賦點", "src": ["poe2db_zone", "exileui_guide"], "verified": false}
+      ],
+      "layout_tips": [
+        {"text": "沿水道邊緣走可找到傳送點", "src": ["exileui_guide"], "verified": false},
+        {"text": "劇毒墓穴入口在傳送點附近，跟著蛇走", "src": ["poe2db_guide", "exileui_guide"], "verified": true},
+        {"text": "瑪特蘭水道入口一開始淹在水下；之後用大型靈魂核心啟動石壇讓它浮出", "src": ["poe2db_guide", "exileui_guide"], "verified": true},
+        {"text": "石壇位置兩個來源不一致：Exile-UI 寫在叢林遺跡，poe2db 攻略寫在感染荒地", "src": ["poe2db_guide", "exileui_guide"], "verified": false},
+        {"text": "叢林墓園：召喚瑟維，選一條稀有腰帶", "src": ["poe2db_guide"], "verified": false}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "入口"},
+          {"id": "wp", "kind": "waypoint", "x": 35, "y": 50, "label": "傳送點", "label_at": "below"},
+          {"id": "cr", "kind": "exit", "x": 45, "y": 15, "label": "劇毒墓穴", "label_at": "right"},
+          {"id": "sf", "kind": "boss_optional", "x": 55, "y": 82, "label": "銀拳（中央）", "label_at": "right"},
+          {"id": "ib", "kind": "exit", "x": 62, "y": 32, "label": "感染荒地", "label_at": "right"},
+          {"id": "mw", "kind": "exit", "x": 85, "y": 58, "label": "瑪特蘭水道", "label_at": "below"}
+        ],
+        "edges": [["in", "wp"], ["wp", "cr"], ["wp", "ib"], ["wp", "sf"], ["wp", "mw"]],
+        "src": ["poe2db_guide", "exileui_guide"],
+        "verified": false,
+        "note": "依攻略文字排列"
+      }
+    },
+    "G3_4": {
+      "variants": 4,
+      "quest_items": [
+        {"item": "屍蛇毒液", "where": "區域深處的屍體（約路程 80–90%）；跟著人形敵人走", "src": ["poe2db_topology", "exileui_guide", "poe2db_guide"], "verified": true}
+      ],
+      "layout_tips": [
+        {"text": "拿到毒液後旁邊會開一道小門，通往叢林遺跡（感染荒地附近）", "src": ["poe2db_guide", "exileui_guide"], "verified": true},
+        {"text": "交給瑟維選永久增益（之後不能改）", "src": ["poe2db_guide", "exileui_guide"], "verified": true}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "入口"},
+          {"id": "cr", "kind": "poi", "x": 50, "y": 50, "label": "小墓室群", "label_at": "above"},
+          {"id": "sv", "kind": "quest", "x": 86, "y": 50, "label": "屍蛇毒液", "label_at": "below"},
+          {"id": "out", "kind": "exit", "x": 96, "y": 20, "label": "小門→叢林遺跡", "label_at": "left"}
+        ],
+        "edges": [["in", "cr"], ["cr", "sv"], ["sv", "out"]],
+        "src": ["poe2db_topology", "poe2db_guide"],
+        "verified": true
+      }
+    },
+    "G3_2_1": {
+      "layout_tips": [
+        {"text": "動亂營地的 NPC 可告訴你龍蜥濕地的方位", "src": ["poe2db_guide", "exileui_guide"], "verified": true},
+        {"text": "出口分在地圖不同邊緣，佈局有 2 種", "src": ["exileui_layouts"], "verified": true},
+        {"text": "神祕避難所（符文探求者支線）入口也在這裡", "src": ["poe2db_guide", "poe2db_zone"], "verified": true}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "入口"},
+          {"id": "camp", "kind": "poi", "x": 40, "y": 22, "label": "動亂營地", "label_at": "right"},
+          {"id": "out", "kind": "exit", "x": 95, "y": 50, "label": "龍蜥濕地", "label_at": "above"}
+        ],
+        "edges": [["in", "camp"], ["in", "out"]],
+        "src": ["exileui_layouts", "poe2db_guide"],
+        "verified": false
+      }
+    },
+    "G3_5": {
+      "variants": 20,
+      "bosses": [
+        {"name": "龍蜥．欽路錫安", "name_en": "Xyclucian, the Chimera", "optional": false, "where": "守在吉卡尼的機械迷城入口前（約路程 90%）", "arena": "", "src": ["poe2db_zone", "poe2db_topology", "poe2db_guide"], "verified": true}
+      ],
+      "quest_items": [
+        {"item": "龍蜥最後通牒雕刻（混沌神殿鑰匙）", "where": "擊敗欽路錫安掉落", "src": ["poe2db_guide", "exileui_guide"], "verified": true}
+      ],
+      "layout_tips": [
+        {"text": "混沌神殿入口在後段（約 75%），沿邊緣找", "src": ["poe2db_topology", "exileui_guide"], "verified": true},
+        {"text": "殘摧營地的日誌可顯示混沌神殿位置", "src": ["exileui_guide"], "verified": false}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "入口"},
+          {"id": "lm", "kind": "poi", "x": 60, "y": 50, "label": "地標", "label_at": "above"},
+          {"id": "tr", "kind": "exit", "x": 74, "y": 15, "label": "混沌神殿", "label_at": "right"},
+          {"id": "boss", "kind": "boss", "x": 86, "y": 62, "label": "欽路錫安", "label_at": "below"},
+          {"id": "out", "kind": "exit", "x": 97, "y": 62, "label": "機械迷城", "label_at": "above"}
+        ],
+        "edges": [["in", "lm"], ["lm", "boss"], ["boss", "out"], ["lm", "tr"]],
+        "src": ["poe2db_topology"],
+        "verified": true
+      }
+    },
+    "G3_6_1": {
+      "variants": 12,
+      "bosses": [
+        {"name": "遺忘的黑顎", "name_en": "Blackjaw, the Remnant", "optional": true, "where": "側邊的房間（約路程 76%）", "arena": "火焰核心：+10% 火焰抗性", "src": ["poe2db_zone", "poe2db_topology", "exileui_guide"], "verified": true}
+      ],
+      "quest_items": [
+        {"item": "小型靈魂核心 ×2", "where": "第 1 顆開啟最初的機關；第 2 顆打開聖域入口（鎖住的出口跟著紅線走）", "src": ["poe2db_guide", "exileui_guide"], "verified": true}
+      ],
+      "layout_tips": [
+        {"text": "往吉卡尼的聖域的出口在最遠端", "src": ["poe2db_topology"], "verified": true}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "入口"},
+          {"id": "col", "kind": "poi", "x": 21, "y": 50, "label": "坍塌處", "label_at": "above"},
+          {"id": "gm", "kind": "poi", "x": 58, "y": 78, "label": "魔像", "label_at": "right"},
+          {"id": "bj", "kind": "boss_optional", "x": 76, "y": 18, "label": "黑顎（側室）", "label_at": "right"},
+          {"id": "out", "kind": "exit", "x": 97, "y": 50, "label": "聖域（需核心）", "label_at": "below"}
+        ],
+        "edges": [["in", "col"], ["col", "out"], ["col", "gm"], ["col", "bj"]],
+        "src": ["poe2db_topology"],
+        "verified": true
+      }
+    },
+    "G3_6_2": {
+      "variants": 4,
+      "bosses": [
+        {"name": "核心守衛．茲科亞特", "name_en": "Zicoatl, Warden of the Core", "optional": false, "where": "回到起點附近，啟動大型靈魂核心後開戰", "arena": "三角形擴張猛擊時站在頂點附近", "src": ["poe2db_zone", "poe2db_guide", "exileui_guide"], "verified": true}
+      ],
+      "quest_items": [
+        {"item": "中型靈魂核心 ×2", "where": "位置隨機；放進中段的兩台發電機（V 字形分布）", "src": ["poe2db_topology", "exileui_guide", "poe2db_guide"], "verified": true},
+        {"item": "大型靈魂核心", "where": "擊敗茲科亞特掉落，拿去讓瑪特蘭水道浮出", "src": ["poe2db_guide", "exileui_guide"], "verified": true}
+      ],
+      "layout_tips": [
+        {"text": "先召喚起點附近的艾瓦對話", "src": ["poe2db_guide"], "verified": false}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "入口（打王處）"},
+          {"id": "boss", "kind": "boss", "x": 12, "y": 18, "label": "茲科亞特", "label_at": "right"},
+          {"id": "g1", "kind": "quest", "x": 55, "y": 18, "label": "發電機", "label_at": "right"},
+          {"id": "g2", "kind": "quest", "x": 55, "y": 82, "label": "發電機", "label_at": "right"},
+          {"id": "gl", "kind": "poi", "x": 90, "y": 50, "label": "雕文", "label_at": "above"}
+        ],
+        "edges": [["in", "g1"], ["g1", "gl"], ["in", "g2"], ["g2", "gl"], ["in", "boss"]],
+        "src": ["poe2db_topology", "exileui_guide"],
+        "verified": true
+      }
+    },
+    "G3_2_2": {
+      "variants": 1,
+      "layout_tips": [
+        {"text": "拉壓桿排水才能前進；目標是區域盡頭的大壓桿（機關）", "src": ["poe2db_guide", "exileui_guide"], "verified": true},
+        {"text": "阿札克泥沼入口也在這區", "src": ["poe2db_zone", "poe2db_guide"], "verified": true},
+        {"text": "納瑞格的小屋：稀有怪掉稀有武器", "src": ["poe2db_guide", "exileui_guide"], "verified": true}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "入口"},
+          {"id": "wp", "kind": "waypoint", "x": 40, "y": 50, "label": "傳送點", "label_at": "below"},
+          {"id": "bog", "kind": "exit", "x": 60, "y": 18, "label": "阿札克泥沼", "label_at": "right"},
+          {"id": "me", "kind": "quest", "x": 97, "y": 50, "label": "大壓桿", "label_at": "above"}
+        ],
+        "edges": [["in", "wp"], ["wp", "me"], ["wp", "bog"]],
+        "src": ["poe2db_guide", "exileui_guide"],
+        "verified": false
+      }
+    },
+    "G3_7": {
+      "variants": 4,
+      "bosses": [
+        {"name": "沼澤女巫．尹娜杜克", "name_en": "Ignagduk, the Bog Witch", "optional": false, "where": "區域最深處（約路程 94%）；起點的競技場與傳送點會指向她", "arena": "", "src": ["poe2db_zone", "poe2db_topology", "exileui_guide"], "verified": true}
+      ],
+      "quest_items": [
+        {"item": "傑洛特顱骨（+30 精魂＋精魂寶石）", "where": "尹娜杜克掉落", "src": ["poe2db_guide", "exileui_guide"], "verified": true},
+        {"item": "尹娜杜克的幽暗長矛", "where": "尹娜杜克掉落，交給瑟維換護符", "src": ["poe2db_guide"], "verified": false}
+      ],
+      "layout_tips": [
+        {"text": "火膚儀式在中後段（約 67%），碰完周圍遺像得大量火抗", "src": ["poe2db_topology", "poe2db_guide"], "verified": true}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "入口"},
+          {"id": "bm", "kind": "poi", "x": 67, "y": 20, "label": "火膚儀式", "label_at": "right"},
+          {"id": "boss", "kind": "boss", "x": 94, "y": 50, "label": "尹娜杜克", "label_at": "above"}
+        ],
+        "edges": [["in", "boss"], ["in", "bm"]],
+        "src": ["poe2db_topology"],
+        "verified": true
+      }
+    },
+    "G3_8": {
+      "variants": 4,
+      "layout_tips": [
+        {"text": "前段（約 20%）有路障；熔岩寶庫與污垢頂峰的出口都在後段（約 87%／91%）", "src": ["poe2db_topology"], "verified": true},
+        {"text": "從營地東邊樓梯往下進入", "src": ["poe2db_guide"], "verified": false},
+        {"text": "移動的茶色球體會造成溺水，別站太久", "src": ["poe2db_guide"], "verified": false}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "入口"},
+          {"id": "bl", "kind": "poi", "x": 20, "y": 50, "label": "路障", "label_at": "above"},
+          {"id": "br", "kind": "poi", "x": 52, "y": 50, "label": "橋", "label_at": "above"},
+          {"id": "mv", "kind": "exit", "x": 87, "y": 18, "label": "熔岩寶庫", "label_at": "left"},
+          {"id": "ap", "kind": "exit", "x": 91, "y": 72, "label": "污垢頂峰", "label_at": "left"}
+        ],
+        "edges": [["in", "bl"], ["bl", "br"], ["br", "mv"], ["br", "ap"]],
+        "src": ["poe2db_topology"],
+        "verified": true
+      }
+    },
+    "G3_9": {
+      "variants": 1,
+      "bosses": [
+        {"name": "冶煉師範．梅克圖", "name_en": "Mektul, the Forgemaster", "optional": true, "where": "沿熔金流向繞一圈，拉水閘拉桿搭升降機下到競技場；競技場離入口不遠", "arena": "4 分鐘內熔金會淹滿", "src": ["poe2db_zone", "poe2db_topology", "poe2db_guide"], "verified": false}
+      ],
+      "quest_items": [
+        {"item": "卡瑪薩之錘", "where": "梅克圖掉落，交給奧斯瓦德", "src": ["poe2db_guide"], "verified": false}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "入口"},
+          {"id": "boss", "kind": "boss_optional", "x": 17, "y": 82, "label": "梅克圖（升降機下）", "label_at": "right"},
+          {"id": "gs", "kind": "poi", "x": 33, "y": 22, "label": "熔金源", "label_at": "right"},
+          {"id": "lm", "kind": "poi", "x": 67, "y": 50, "label": "地標", "label_at": "above"},
+          {"id": "end", "kind": "poi", "x": 95, "y": 50, "label": "盡頭", "label_at": "above"}
+        ],
+        "edges": [["in", "gs"], ["gs", "lm"], ["lm", "end"], ["in", "boss"]],
+        "src": ["poe2db_topology"],
+        "verified": true
+      }
+    },
+    "G3_10_AIRLOCK": {
+      "variants": 1,
+      "layout_tips": [
+        {"text": "昇華試煉：需要龍蜥最後通牒雕刻；可之後再做", "src": ["poe2db_guide", "exileui_guide"], "verified": true}
+      ]
+    },
+    "G3_11": {
+      "variants": 6,
+      "bosses": [
+        {"name": "污垢女王", "name_en": "The Queen of Filth", "optional": false, "where": "佈局資料顯示在後段（約路程 80%）；攻略寫在區域中央", "arena": "", "src": ["poe2db_zone", "poe2db_topology", "poe2db_guide"], "verified": false}
+      ],
+      "quest_items": [
+        {"item": "神殿大門神像", "where": "擊敗污垢女王掉落", "src": ["poe2db_guide", "exileui_guide"], "verified": true}
+      ],
+      "layout_tips": [
+        {"text": "入口不遠有大門（約 14%），之後經過污水池", "src": ["poe2db_topology"], "verified": true},
+        {"text": "鍋爐守護者：大鍋在傳送點與起點的對面；三色蘑菇放入換品質藥劑", "src": ["exileui_guide"], "verified": false}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "入口"},
+          {"id": "gate", "kind": "poi", "x": 14, "y": 50, "label": "大門", "label_at": "above"},
+          {"id": "fp", "kind": "poi", "x": 29, "y": 80, "label": "污水池", "label_at": "right"},
+          {"id": "sg", "kind": "poi", "x": 57, "y": 50, "label": "小門", "label_at": "above"},
+          {"id": "boss", "kind": "boss", "x": 80, "y": 50, "label": "污垢女王", "label_at": "below"}
+        ],
+        "edges": [["in", "gate"], ["gate", "sg"], ["sg", "boss"], ["gate", "fp"]],
+        "src": ["poe2db_topology"],
+        "verified": true
+      }
+    },
+    "G3_12": {
+      "variants": 8,
+      "bosses": [
+        {"name": "豔陽神聖主教．凱亞祖利", "name_en": "Ketzuli, High Priest of the Sun", "optional": false, "where": "頂樓；從神殿角落的樓梯上去", "arena": "", "src": ["poe2db_zone", "poe2db_guide", "exileui_guide"], "verified": true}
+      ],
+      "layout_tips": [
+        {"text": "三角形的神殿；1 樓往上的樓梯在角落（有幾個可能位置），約路程 65%", "src": ["poe2db_topology", "exileui_layouts"], "verified": true},
+        {"text": "待在陰影裡，陽光會累積灼燒", "src": ["poe2db_guide"], "verified": false}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "入口"},
+          {"id": "sun", "kind": "poi", "x": 31, "y": 50, "label": "陽光區", "label_at": "above"},
+          {"id": "st", "kind": "poi", "x": 65, "y": 22, "label": "上樓樓梯（角落）", "label_at": "right"},
+          {"id": "door", "kind": "poi", "x": 69, "y": 75, "label": "門", "label_at": "right"},
+          {"id": "boss", "kind": "boss", "x": 96, "y": 50, "label": "凱亞祖利（頂樓）", "label_at": "below"}
+        ],
+        "edges": [["in", "sun"], ["sun", "st"], ["st", "boss"], ["sun", "door"]],
+        "src": ["poe2db_topology", "poe2db_guide", "exileui_guide"],
+        "verified": true
+      }
+    },
+    "G3_14": {
+      "variants": 4,
+      "bosses": [
+        {"name": "邪魔毒蛇．納普阿茲", "name_en": "Viper Napuatzi", "optional": false, "where": "後段（約路程 71%）；跟著戰吼聲找", "arena": "", "src": ["poe2db_zone", "poe2db_topology", "exileui_guide"], "verified": true}
+      ],
+      "quest_items": [
+        {"item": "犧牲之心", "where": "瓦爾巨獸隨機掉落，帶去阿戈拉的獻祭講臺（+2 天賦點）", "src": ["poe2db_guide", "exileui_guide"], "verified": true}
+      ],
+      "layout_tips": [
+        {"text": "奧札爾是淹沒之城的過去樣貌，佈局結構相同", "src": ["poe2db_topology"], "verified": true},
+        {"text": "往阿戈拉的出口在最遠端（約 92%）", "src": ["poe2db_topology"], "verified": true},
+        {"text": "古怪的財寶：黃金神像可賣給奧斯瓦德", "src": ["poe2db_guide"], "verified": false}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "入口"},
+          {"id": "bl", "kind": "poi", "x": 20, "y": 50, "label": "路障", "label_at": "above"},
+          {"id": "br", "kind": "poi", "x": 52, "y": 50, "label": "橋", "label_at": "above"},
+          {"id": "boss", "kind": "boss", "x": 71, "y": 18, "label": "納普阿茲", "label_at": "right"},
+          {"id": "out", "kind": "exit", "x": 92, "y": 60, "label": "阿戈拉", "label_at": "below"}
+        ],
+        "edges": [["in", "bl"], ["bl", "br"], ["br", "out"], ["br", "boss"]],
+        "src": ["poe2db_topology"],
+        "verified": true
+      }
+    },
+    "G3_16": {
+      "variants": 6,
+      "quest_items": [
+        {"item": "獻祭講臺（放犧牲之心 +2 天賦點）", "where": "從廣場呈 Y 字形往外找", "src": ["exileui_guide", "poe2db_guide"], "verified": false}
+      ],
+      "layout_tips": [
+        {"text": "阿戈拉是污垢頂峰的過去樣貌，佈局結構相同", "src": ["poe2db_topology"], "verified": true},
+        {"text": "跟著聲音走到廣場與檢查點", "src": ["exileui_guide"], "verified": false},
+        {"text": "往漆黑密室的出口在後段（約 86%）", "src": ["poe2db_topology"], "verified": true}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "入口"},
+          {"id": "fr", "kind": "poi", "x": 29, "y": 50, "label": "節慶河道", "label_at": "above"},
+          {"id": "gate", "kind": "poi", "x": 43, "y": 50, "label": "大門", "label_at": "below"},
+          {"id": "out", "kind": "exit", "x": 86, "y": 50, "label": "漆黑密室", "label_at": "above"}
+        ],
+        "edges": [["in", "fr"], ["fr", "gate"], ["gate", "out"]],
+        "src": ["poe2db_topology"],
+        "verified": true
+      }
+    },
+    "G3_17": {
+      "variants": 1,
+      "bosses": [
+        {"name": "皇家奇術師．多里亞尼", "name_en": "Doryani, Royal Thaumaturge", "optional": false, "where": "穿過以橋相連的迷宮後的試煉巨坑（約路程 67%）", "arena": "之後還有「多里亞尼的凱旋」階段", "src": ["poe2db_zone", "poe2db_topology", "poe2db_guide", "exileui_guide"], "verified": true}
+      ],
+      "layout_tips": [
+        {"text": "區域是以橋連接的幾塊迷宮", "src": ["poe2db_topology", "exileui_guide"], "verified": true}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "入口"},
+          {"id": "b1", "kind": "poi", "x": 11, "y": 50, "label": "長橋", "label_at": "above"},
+          {"id": "b2", "kind": "poi", "x": 26, "y": 50, "label": "橋", "label_at": "below"},
+          {"id": "mz", "kind": "poi", "x": 44, "y": 22, "label": "迷宮", "label_at": "right"},
+          {"id": "boss", "kind": "boss", "x": 67, "y": 50, "label": "多里亞尼", "label_at": "above"}
+        ],
+        "edges": [["in", "b1"], ["b1", "b2"], ["b2", "boss"], ["b2", "mz"]],
+        "src": ["poe2db_topology"],
+        "verified": true
+      }
+    },
+    "EXPEDITIONSUBAREA_KALGUUR_ACT3": {
+      "layout_tips": [
+        {"text": "符文探求者支線：從感染荒地進入", "src": ["poe2db_guide", "poe2db_zone"], "verified": true}
+      ]
+    },
+    "G4_1_1": {
+      "bosses": [
+        {"name": "眼盲巨獸", "name_en": "The Blind Beast", "optional": true, "where": "離入口最遠的區塊（佈局有 3 種）", "arena": "選打：高階空白符文", "src": ["poe2db_zone", "exileui_layouts"], "verified": true}
+      ],
+      "quest_items": [
+        {"item": "撕碎的地圖碎片 1/4", "where": "被剝皮的水手（海岸線／小船）", "src": ["poe2db_guide", "exileui_guide"], "verified": true}
+      ],
+      "layout_tips": [
+        {"text": "獸欄：稀有野獸掉 4 級輔助寶石", "src": ["poe2db_guide", "exileui_guide"], "verified": true},
+        {"text": "魔痕尖塔：本區暫時增益（移速、抗性、傷害）", "src": ["poe2db_guide"], "verified": false}
+      ]
+    },
+    "G4_1_2": {
+      "bosses": [
+        {"name": "金氏領主．克魯托克", "name_en": "Krutog, Lord of Kin", "optional": false, "where": "沿岩漿往上游走到底的王座廳（離入口最遠）", "arena": "", "src": ["poe2db_zone", "exileui_layouts", "exileui_guide", "poe2db_guide"], "verified": true}
+      ],
+      "layout_tips": [
+        {"text": "火山之巢（側邊支線）：兩隻稀有魔像各掉一枚戒指", "src": ["exileui_layouts", "poe2db_guide", "exileui_guide"], "verified": true},
+        {"text": "馬提奇可能被關在任一個第 4 章頭目處，記得解救", "src": ["exileui_guide"], "verified": false}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "入口"},
+          {"id": "nest", "kind": "poi", "x": 55, "y": 82, "label": "火山之巢", "label_at": "right"},
+          {"id": "boss", "kind": "boss", "x": 96, "y": 50, "label": "克魯托克（王座廳）", "label_at": "above"}
+        ],
+        "edges": [["in", "boss"], ["in", "nest"]],
+        "src": ["exileui_layouts", "exileui_guide"],
+        "verified": true
+      }
+    },
+    "G4_2_1": {
+      "quest_items": [
+        {"item": "撕碎的地圖碎片 2/4", "where": "亡者之箱", "src": ["poe2db_guide", "exileui_guide"], "verified": true}
+      ],
+      "layout_tips": [
+        {"text": "狹長的海岸線：沿著海灘走，入口與旅程之末在兩端", "src": ["exileui_guide", "exileui_layouts"], "verified": true},
+        {"text": "廢船：必掉低階工匠石", "src": ["poe2db_guide"], "verified": false}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "入口"},
+          {"id": "out", "kind": "exit", "x": 97, "y": 50, "label": "旅程之末", "label_at": "above"}
+        ],
+        "edges": [["in", "out"]],
+        "src": ["exileui_layouts", "exileui_guide"],
+        "verified": true
+      }
+    },
+    "G4_2_2": {
+      "bosses": [
+        {"name": "哈特林統帥", "name_en": "Captain Hartlin", "optional": false, "where": "離入口最遠的一端", "arena": "", "src": ["poe2db_zone", "exileui_layouts"], "verified": true},
+        {"name": "恐懼造物．歐姆弗畢亞", "name_en": "Omniphobia, Fear Manifest", "optional": false, "where": "回來用維里西姆尖矢解救芙雷雅（卡魯圖騰）後出現", "arena": "", "src": ["poe2db_guide", "exileui_guide"], "verified": true}
+      ],
+      "quest_items": [
+        {"item": "維里西姆錠", "where": "哈特林掉落，回城交給丹尼格換維里西姆尖矢", "src": ["poe2db_guide", "exileui_guide"], "verified": true}
+      ],
+      "layout_tips": [
+        {"text": "一進來先啟動傳送點", "src": ["exileui_guide"], "verified": false}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "入口"},
+          {"id": "fr", "kind": "quest", "x": 12, "y": 18, "label": "芙雷雅（圖騰）", "label_at": "right"},
+          {"id": "boss", "kind": "boss", "x": 96, "y": 50, "label": "哈特林", "label_at": "above"}
+        ],
+        "edges": [["in", "boss"], ["in", "fr"]],
+        "src": ["exileui_layouts", "poe2db_guide"],
+        "verified": false
+      }
+    },
+    "G4_3_1": {
+      "bosses": [
+        {"name": "大白鯊", "name_en": "Great White One", "optional": true, "where": "鯊坑，在區域邊緣", "arena": "", "src": ["poe2db_zone", "poe2db_guide", "exileui_guide", "exileui_layouts"], "verified": true}
+      ],
+      "quest_items": [
+        {"item": "鯊魚鰭", "where": "大白鯊掉落；交給尼加卡努的凱馬拿換永久增益", "src": ["poe2db_guide", "exileui_guide"], "verified": true},
+        {"item": "撕碎的地圖碎片 3/4", "where": "石化海盜", "src": ["poe2db_guide", "exileui_guide"], "verified": true}
+      ],
+      "layout_tips": [
+        {"text": "蟹殼洞穴：稀有螃蟹掉 4 級輔助寶石", "src": ["poe2db_guide", "exileui_guide"], "verified": true}
+      ]
+    },
+    "G4_3_2": {
+      "bosses": [
+        {"name": "死亡之謠．黛莫拉", "name_en": "Diamora, Song of Death", "optional": false, "where": "跟著歌聲走，在離入口最遠的一端", "arena": "", "src": ["poe2db_zone", "exileui_guide", "exileui_layouts"], "verified": true}
+      ],
+      "quest_items": [
+        {"item": "嗡鳴珍珠", "where": "呼喚之蚌：互動、擊退伏擊後再互動；交給羅格換珠光項鍊", "src": ["poe2db_guide", "exileui_guide"], "verified": true}
+      ],
+      "layout_tips": [
+        {"text": "建議帶解凍護符（石化之歌）", "src": ["poe2db_guide"], "verified": false}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "入口"},
+          {"id": "boss", "kind": "boss", "x": 96, "y": 50, "label": "黛莫拉", "label_at": "above"}
+        ],
+        "edges": [["in", "boss"]],
+        "src": ["exileui_layouts", "exileui_guide"],
+        "verified": true
+      }
+    },
+    "G4_4_1": {
+      "layout_tips": [
+        {"text": "與馬提奇、娜瓦莉對話並凝視傳承之井，再完成 3 項考驗", "src": ["poe2db_guide", "exileui_guide"], "verified": true},
+        {"text": "沉默之廳（+5% 最大魔力）通常在外圍邊緣、最後一項考驗之後", "src": ["exileui_guide", "poe2db_guide"], "verified": true},
+        {"text": "往亡者之殿的出口在地圖另一端", "src": ["exileui_layouts"], "verified": true}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "入口"},
+          {"id": "t1", "kind": "quest", "x": 28, "y": 82, "label": "考驗", "label_at": "right"},
+          {"id": "t2", "kind": "quest", "x": 48, "y": 18, "label": "考驗", "label_at": "right"},
+          {"id": "t3", "kind": "quest", "x": 68, "y": 82, "label": "考驗", "label_at": "right"},
+          {"id": "sh", "kind": "poi", "x": 82, "y": 18, "label": "沉默之廳", "label_at": "left"},
+          {"id": "out", "kind": "exit", "x": 97, "y": 50, "label": "亡者之殿", "label_at": "below"}
+        ],
+        "edges": [["in", "t1"], ["t1", "t2"], ["t2", "t3"], ["t3", "out"], ["t3", "sh"]],
+        "src": ["exileui_layouts", "exileui_guide"],
+        "verified": false,
+        "note": "考驗順序依 Exile-UI 佈局圖估計"
+      }
+    },
+    "G4_4_2": {
+      "bosses": [
+        {"name": "白之亞瑪", "name_en": "Yama The White", "optional": false, "where": "區域內的競技場；完成考驗後在盡頭入口前要再擊敗一次", "arena": "+2 武器套裝天賦點", "src": ["poe2db_zone", "poe2db_guide", "exileui_layouts"], "verified": false}
+      ],
+      "quest_items": [
+        {"item": "空白刺青 ×3", "where": "3 項力量考驗各得一個，交給圖騰換屬性／抗性刺青（不可逆）", "src": ["poe2db_guide", "exileui_guide"], "verified": true}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "入口"},
+          {"id": "t1", "kind": "quest", "x": 30, "y": 15, "label": "考驗", "label_at": "right"},
+          {"id": "t2", "kind": "quest", "x": 50, "y": 85, "label": "考驗", "label_at": "right"},
+          {"id": "t3", "kind": "quest", "x": 70, "y": 15, "label": "考驗", "label_at": "right"},
+          {"id": "y", "kind": "boss", "x": 55, "y": 50, "label": "白之亞瑪", "label_at": "above"},
+          {"id": "out", "kind": "exit", "x": 97, "y": 50, "label": "祖靈的試煉", "label_at": "below"}
+        ],
+        "edges": [["in", "y"], ["y", "out"], ["in", "t1"], ["in", "t2"], ["y", "t3"]],
+        "src": ["exileui_layouts", "poe2db_guide"],
+        "verified": false
+      }
+    },
+    "G4_4_3": {
+      "layout_tips": [
+        {"text": "試煉頂端與娜瓦莉對話：悉妮蔻拉的刺青（+2 武器套裝天賦點）", "src": ["poe2db_guide", "exileui_guide"], "verified": true}
+      ]
+    },
+    "G4_5_1": {
+      "quest_items": [
+        {"item": "教堂鑰匙", "where": "殺死靈法師掉落；在教堂選正義女神的藥劑增益（可回來改）", "src": ["poe2db_guide", "exileui_guide"], "verified": true}
+      ],
+      "layout_tips": [
+        {"text": "裝備庫密室：拉附近的槓桿進入", "src": ["poe2db_guide"], "verified": false}
+      ]
+    },
+    "G4_5_2": {
+      "bosses": [
+        {"name": "囚犯", "name_en": "The Prisoner", "optional": false, "where": "沿著海邊走到區域盡頭", "arena": "", "src": ["poe2db_zone", "exileui_guide", "exileui_layouts"], "verified": true}
+      ],
+      "layout_tips": [
+        {"text": "囚犯在 50%／25%／10% 生命會再生，用競技場邊緣的弩炮打斷", "src": ["poe2db_guide"], "verified": false}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "入口"},
+          {"id": "boss", "kind": "boss", "x": 96, "y": 50, "label": "囚犯", "label_at": "above"}
+        ],
+        "edges": [["in", "boss"]],
+        "src": ["exileui_layouts", "exileui_guide"],
+        "verified": true
+      }
+    },
+    "G4_7": {
+      "bosses": [
+        {"name": "天之禍殃", "name_en": "Scourge of the Skies", "optional": false, "where": "區域是一個大圓圈；沿圈走到底，競技場在圓內側的終點", "arena": "", "src": ["poe2db_zone", "exileui_guide", "exileui_layouts"], "verified": true}
+      ],
+      "quest_items": [
+        {"item": "撕碎的地圖碎片 4/4", "where": "屍骸巢穴", "src": ["poe2db_guide", "exileui_guide"], "verified": true}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "入口"},
+          {"id": "arc", "kind": "poi", "x": 50, "y": 15, "label": "大圓圈外圍", "label_at": "below"},
+          {"id": "boss", "kind": "boss", "x": 96, "y": 50, "label": "天之禍殃", "label_at": "below"}
+        ],
+        "edges": [["in", "arc"], ["arc", "boss"]],
+        "src": ["exileui_layouts", "exileui_guide"],
+        "verified": true
+      }
+    },
+    "G4_8A": {
+      "layout_tips": [
+        {"text": "和平時期：與僕從瑪里亞斯對話開啟法師商店", "src": ["poe2db_guide", "exileui_guide"], "verified": true}
+      ]
+    },
+    "G4_8B": {
+      "bosses": [
+        {"name": "救贖者之手．托維安", "name_en": "Torvian, Hand of the Saviour", "optional": false, "where": "區域盡頭，往挖掘的出口前", "arena": "周圍三座法師平台會強化他", "src": ["poe2db_zone", "poe2db_guide", "exileui_layouts"], "verified": true}
+      ],
+      "quest_items": [
+        {"item": "黃金之鐘 ×2", "where": "一座在城鎮廣場（3 富豪石）、一座在懸崖邊緣（3 崇高石）", "src": ["poe2db_guide", "exileui_guide"], "verified": true}
+      ],
+      "layout_tips": [
+        {"text": "跟著傳道士羅蘭迪斯，之後遭到背叛，突破防線", "src": ["poe2db_guide", "exileui_guide"], "verified": true},
+        {"text": "托維安丟巨石後貼近法師平台閃避，可打斷強化", "src": ["poe2db_guide"], "verified": false}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "入口"},
+          {"id": "b1", "kind": "poi", "x": 40, "y": 18, "label": "鐘（廣場）", "label_at": "right"},
+          {"id": "b2", "kind": "poi", "x": 70, "y": 82, "label": "鐘（懸崖）", "label_at": "right"},
+          {"id": "boss", "kind": "boss", "x": 90, "y": 50, "label": "托維安", "label_at": "above"},
+          {"id": "out", "kind": "exit", "x": 98, "y": 50, "label": "挖掘", "label_at": "below"}
+        ],
+        "edges": [["in", "boss"], ["boss", "out"], ["in", "b1"], ["in", "b2"]],
+        "src": ["exileui_layouts", "poe2db_guide"],
+        "verified": false
+      }
+    },
+    "G4_10": {
+      "bosses": [
+        {"name": "烏托邦的第一使者．本篤特斯", "name_en": "Benedictus, First Herald of Utopia", "optional": false, "where": "離入口最遠的一端", "arena": "注意大地迷宮機制", "src": ["poe2db_zone", "exileui_layouts"], "verified": false}
+      ],
+      "layout_tips": [
+        {"text": "擊敗後跟著進入遺址（過場動畫）", "src": ["poe2db_guide", "exileui_guide"], "verified": true}
+      ]
+    },
+    "G4_11_1A": {
+      "layout_tips": [
+        {"text": "盧哈奇：鐵匠鋪（攻擊武器）；凱馬拿：交鯊魚鰭選永久增益（不可改），也賣首飾", "src": ["poe2db_guide", "exileui_guide"], "verified": true}
+      ]
+    },
+    "G4_11_1B": {
+      "layout_tips": [
+        {"text": "部落陷入狂怒；狹長的村莊，入口與部族之心入口在對角兩端", "src": ["exileui_layouts", "poe2db_guide"], "verified": true}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "入口"},
+          {"id": "out", "kind": "exit", "x": 97, "y": 50, "label": "部族之心", "label_at": "above"}
+        ],
+        "edges": [["in", "out"]],
+        "src": ["exileui_layouts"],
+        "verified": true
+      }
+    },
+    "G4_11_2": {
+      "bosses": [
+        {"name": "酋長．塔瓦凱", "name_en": "Tavakai, the Chieftain", "optional": false, "where": "區域最遠端", "arena": "多階段，四種元素都有", "src": ["poe2db_zone", "exileui_layouts"], "verified": false}
+      ],
+      "layout_tips": [
+        {"text": "檢查點常帶你走進死路的支線，別跟著走", "src": ["exileui_guide"], "verified": false},
+        {"text": "聚會所：被寶箱包圍的房間，打王前最後升級", "src": ["poe2db_guide"], "verified": false}
+      ]
+    },
+    "G4_13": {
+      "layout_tips": [
+        {"text": "集滿 4 片撕碎的地圖碎片後解鎖（選做，探險機制）", "src": ["poe2db_guide", "exileui_guide"], "verified": true}
+      ]
+    },
+    "P2_1": {
+      "bosses": [
+        {"name": "最終之刺．艾克提", "name_en": "Akthi, the Final Sting", "optional": false, "where": "從城鎮入口往東", "arena": "與沙蟲．艾能德同場；+2 武器套裝天賦點", "src": ["poe2db_zone", "exileui_guide", "exileui_layouts"], "verified": true},
+        {"name": "沙蟲．艾能德", "name_en": "Anundr, the Sandworm", "optional": false, "where": "與艾克提同場（城鎮入口往東）", "arena": "", "src": ["poe2db_zone", "exileui_guide", "exileui_layouts"], "verified": true}
+      ],
+      "quest_items": [
+        {"item": "熔岩神殿增益（+5% 最大生命）", "where": "城鎮入口往北／西北的骷髏階梯競技場", "src": ["exileui_guide", "exileui_layouts"], "verified": true}
+      ],
+      "layout_tips": [
+        {"text": "城鎮入口在地圖中央", "src": ["exileui_layouts"], "verified": true},
+        {"text": "賈萊關口：沿西側邊緣往西北；卡塔爾之塘：往西", "src": ["exileui_guide", "exileui_layouts"], "verified": true},
+        {"text": "行商馬車（首飾／法器）：往東或東北", "src": ["exileui_guide"], "verified": false}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "城鎮入口（中央）"},
+          {"id": "st", "kind": "quest", "x": 35, "y": 15, "label": "骷髏階梯", "label_at": "right"},
+          {"id": "boss", "kind": "boss", "x": 55, "y": 85, "label": "艾克提＋艾能德（東）", "label_at": "right"},
+          {"id": "pl", "kind": "exit", "x": 80, "y": 55, "label": "卡塔爾之塘（西）", "label_at": "above"},
+          {"id": "gg", "kind": "exit", "x": 95, "y": 18, "label": "賈萊關口（西北）", "label_at": "left"}
+        ],
+        "edges": [["in", "st"], ["in", "boss"], ["in", "pl"], ["in", "gg"]],
+        "src": ["exileui_guide", "exileui_layouts"],
+        "verified": false,
+        "note": "中央放射狀的區域；括號為 Exile-UI 標示的方位"
+      }
+    },
+    "P2_2": {
+      "layout_tips": [
+        {"text": "入口與往塞爾卡里庇護所的出口在地圖兩端", "src": ["exileui_layouts"], "verified": true}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "入口"},
+          {"id": "out", "kind": "exit", "x": 97, "y": 50, "label": "塞爾卡里庇護所", "label_at": "above"}
+        ],
+        "edges": [["in", "out"]],
+        "src": ["exileui_layouts"],
+        "verified": true
+      }
+    },
+    "P2_3": {
+      "bosses": [
+        {"name": "眼鏡蛇領主．艾爾札拉", "name_en": "Elzarah, the Cobra Lord", "optional": false, "where": "十字形神殿的另一端（入口在一角，她在對角）", "arena": "", "src": ["poe2db_zone", "exileui_layouts"], "verified": true}
+      ],
+      "quest_items": [
+        {"item": "巨靈之幣 ×2", "where": "放到邊緣的基座：戒指／護身符／珠寶（選做）", "src": ["exileui_guide", "exileui_layouts"], "verified": true}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "入口"},
+          {"id": "p1", "kind": "quest", "x": 50, "y": 15, "label": "基座（邊緣）", "label_at": "right"},
+          {"id": "p2", "kind": "quest", "x": 50, "y": 85, "label": "基座（邊緣）", "label_at": "right"},
+          {"id": "boss", "kind": "boss", "x": 96, "y": 50, "label": "艾爾札拉", "label_at": "above"}
+        ],
+        "edges": [["in", "boss"], ["in", "p1"], ["in", "p2"]],
+        "src": ["exileui_layouts", "exileui_guide"],
+        "verified": true
+      }
+    },
+    "P2_5": {
+      "bosses": [
+        {"name": "墮炎．沃納斯", "name_en": "Vornas, the Fell Flame", "optional": false, "where": "守在奇瑪入口前（地圖另一端）", "arena": "", "src": ["poe2db_zone", "exileui_guide", "exileui_layouts"], "verified": true}
+      ],
+      "layout_tips": [
+        {"text": "第一次來先拿傳送點就回卡里交匯道", "src": ["exileui_guide"], "verified": false}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "入口"},
+          {"id": "boss", "kind": "boss", "x": 88, "y": 50, "label": "沃納斯", "label_at": "above"},
+          {"id": "out", "kind": "exit", "x": 97, "y": 50, "label": "奇瑪", "label_at": "below"}
+        ],
+        "edges": [["in", "boss"], ["boss", "out"]],
+        "src": ["exileui_layouts", "exileui_guide"],
+        "verified": true
+      }
+    },
+    "P2_6": {
+      "quest_items": [
+        {"item": "七靈柱（永久增益）", "where": "側室：沿北側邊緣，或在競技場入口／出口的東南方", "src": ["exileui_guide", "exileui_layouts"], "verified": true}
+      ],
+      "layout_tips": [
+        {"text": "入口在西南、往奇瑪水源地的出口在東北", "src": ["exileui_layouts"], "verified": true}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "入口"},
+          {"id": "pl", "kind": "quest", "x": 45, "y": 18, "label": "七靈柱（側室，幾種位置）", "label_at": "right"},
+          {"id": "out", "kind": "exit", "x": 97, "y": 50, "label": "奇瑪水源地", "label_at": "above"}
+        ],
+        "edges": [["in", "out"], ["in", "pl"]],
+        "src": ["exileui_layouts", "exileui_guide"],
+        "verified": true
+      }
+    },
+    "P2_7": {
+      "bosses": [
+        {"name": "法里登王子．亞茲馬迪", "name_en": "Azmadi, the Faridun Prince", "optional": false, "where": "區域最遠端（從入口一路往東北）", "arena": "", "src": ["poe2db_zone", "exileui_layouts"], "verified": false}
+      ],
+      "quest_items": [
+        {"item": "2 瓶藥水＋神聖之井", "where": "第 1 瓶直接用、第 2 瓶到側室的井；開箱拿通貨（選做）", "src": ["exileui_guide"], "verified": false}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "入口"},
+          {"id": "boss", "kind": "boss", "x": 96, "y": 50, "label": "亞茲馬迪", "label_at": "above"}
+        ],
+        "edges": [["in", "boss"]],
+        "src": ["exileui_layouts"],
+        "verified": false
+      }
+    },
+    "P3_1": {
+      "layout_tips": [
+        {"text": "庫萊亞村出口在入口的另一側（佈局有 3 種）", "src": ["exileui_layouts"], "verified": true},
+        {"text": "遠古紀念碑：技能寶石", "src": ["exileui_guide"], "verified": false}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "入口"},
+          {"id": "out", "kind": "exit", "x": 97, "y": 50, "label": "庫萊亞村", "label_at": "above"}
+        ],
+        "edges": [["in", "out"]],
+        "src": ["exileui_layouts"],
+        "verified": true
+      }
+    },
+    "P3_2": {
+      "bosses": [
+        {"name": "迷失長矛．萊塔拉", "name_en": "Lythara, the Wayward Spear", "optional": false, "where": "村內（位置未確認）", "arena": "", "src": ["poe2db_zone", "exileui_guide"], "verified": false}
+      ],
+      "layout_tips": [
+        {"text": "狹長的村莊：入口在東、往冰川湖泊的出口在西", "src": ["exileui_layouts"], "verified": true}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "入口"},
+          {"id": "out", "kind": "exit", "x": 97, "y": 50, "label": "冰川湖泊", "label_at": "above"}
+        ],
+        "edges": [["in", "out"]],
+        "src": ["exileui_layouts"],
+        "verified": true
+      }
+    },
+    "P3_3": {
+      "bosses": [
+        {"name": "凍結之爪．拉卡爾", "name_en": "Rakkar, the Frozen Talon", "optional": false, "where": "沿西北邊緣走，守在庫萊亞山巔入口", "arena": "", "src": ["poe2db_zone", "exileui_guide", "exileui_layouts"], "verified": true}
+      ],
+      "layout_tips": [
+        {"text": "狂嗥洞穴入口：沿東側邊緣", "src": ["exileui_guide", "exileui_layouts"], "verified": true},
+        {"text": "一進來先啟動傳送點", "src": ["exileui_guide"], "verified": false}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "入口"},
+          {"id": "cv", "kind": "exit", "x": 60, "y": 82, "label": "狂嗥洞穴（東）", "label_at": "right"},
+          {"id": "boss", "kind": "boss", "x": 85, "y": 25, "label": "拉卡爾", "label_at": "below"},
+          {"id": "out", "kind": "exit", "x": 97, "y": 15, "label": "庫萊亞山巔（西北）", "label_at": "left"}
+        ],
+        "edges": [["in", "cv"], ["in", "boss"], ["boss", "out"]],
+        "src": ["exileui_guide", "exileui_layouts"],
+        "verified": true
+      }
+    },
+    "P3_4": {
+      "bosses": [
+        {"name": "怪異雪獸", "name_en": "The Abominable Yeti", "optional": false, "where": "洞穴最深處（南端）", "arena": "+2 武器套裝天賦點", "src": ["poe2db_zone", "exileui_layouts"], "verified": true}
+      ],
+      "quest_items": [
+        {"item": "雪獸象牙", "where": "怪異雪獸掉落，交給林間空地的希爾妲", "src": ["exileui_guide"], "verified": false}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "入口"},
+          {"id": "boss", "kind": "boss", "x": 96, "y": 50, "label": "怪異雪獸", "label_at": "above"}
+        ],
+        "edges": [["in", "boss"]],
+        "src": ["exileui_layouts"],
+        "verified": true
+      }
+    },
+    "P3_5": {
+      "layout_tips": [
+        {"text": "蜿蜒的山路：入口在東南、往蝕刻溪谷的出口在西北", "src": ["exileui_layouts"], "verified": true},
+        {"text": "選做：貓頭鷹標示的邊緣通道（長老馬朵克斯，獨特物品）", "src": ["exileui_guide"], "verified": false}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "入口"},
+          {"id": "out", "kind": "exit", "x": 97, "y": 50, "label": "蝕刻溪谷", "label_at": "above"}
+        ],
+        "edges": [["in", "out"]],
+        "src": ["exileui_layouts"],
+        "verified": true
+      }
+    },
+    "P3_6": {
+      "bosses": [
+        {"name": "守護者．風暴血獸", "name_en": "Stormgore, the Guardian", "optional": false, "where": "溪谷路上（位置未確認）", "arena": "", "src": ["poe2db_zone"], "verified": false}
+      ],
+      "layout_tips": [
+        {"text": "細長的單線溪谷，出口在另一端", "src": ["exileui_layouts"], "verified": true}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "入口"},
+          {"id": "out", "kind": "exit", "x": 97, "y": 50, "label": "庫阿西克寶庫", "label_at": "above"}
+        ],
+        "edges": [["in", "out"]],
+        "src": ["exileui_layouts"],
+        "verified": true
+      }
+    },
+    "P3_7": {
+      "bosses": [
+        {"name": "鮮血祭司．佐林", "name_en": "Zolin, Blood Priest", "optional": false, "where": "寶庫最深處（入口的對角）", "arena": "", "src": ["poe2db_zone", "exileui_layouts"], "verified": true},
+        {"name": "鮮血女祭司．澤莉娜", "name_en": "Zelina, Blood Priestess", "optional": false, "where": "與佐林同場", "arena": "", "src": ["poe2db_zone", "exileui_layouts"], "verified": true}
+      ],
+      "layout_tips": [
+        {"text": "打完與多里亞尼對話", "src": ["exileui_guide"], "verified": false}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "入口"},
+          {"id": "boss", "kind": "boss", "x": 96, "y": 50, "label": "佐林＋澤莉娜", "label_at": "above"}
+        ],
+        "edges": [["in", "boss"]],
+        "src": ["exileui_layouts"],
+        "verified": true
+      }
+    },
+    "P1_1": {
+      "bosses": [
+        {"name": "白色幽影．伊索德", "name_en": "Isolde of the White Shroud", "optional": false, "where": "往瑟雷之石入口的路上", "arena": "", "src": ["poe2db_zone", "exileui_guide"], "verified": false},
+        {"name": "漆黑燃焰．希爾德菈", "name_en": "Heldra of the Black Pyre", "optional": false, "where": "與伊索德同場", "arena": "", "src": ["poe2db_zone", "exileui_guide"], "verified": false}
+      ],
+      "layout_tips": [
+        {"text": "黑暗之牆與瑟雷之石入口都在西側；先摸黑暗之牆旁的檢查點", "src": ["exileui_layouts", "exileui_guide"], "verified": true},
+        {"text": "黑木林出口在南側，要等瑟雷之石打完、穿過黑暗之牆才能走", "src": ["exileui_layouts", "exileui_guide"], "verified": false},
+        {"text": "路邊屍體：技能寶石（選做）", "src": ["exileui_guide"], "verified": false}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "入口（東北）"},
+          {"id": "wall", "kind": "poi", "x": 75, "y": 25, "label": "黑暗之牆（檢查點）", "label_at": "left"},
+          {"id": "sr", "kind": "exit", "x": 90, "y": 55, "label": "瑟雷之石", "label_at": "left"},
+          {"id": "bw", "kind": "exit", "x": 97, "y": 85, "label": "黑木林", "label_at": "left"}
+        ],
+        "edges": [["in", "wall"], ["wall", "sr"], ["wall", "bw"]],
+        "src": ["exileui_layouts", "exileui_guide"],
+        "verified": false
+      }
+    },
+    "P1_2": {
+      "bosses": [
+        {"name": "迷霧之刃．希奧拉", "name_en": "Siora, Blade of the Mists", "optional": false, "where": "找到 6 座巨石後在中央出現", "arena": "", "src": ["poe2db_zone", "exileui_guide", "exileui_layouts"], "verified": true}
+      ],
+      "layout_tips": [
+        {"text": "打完與烏娜對話，等任務提示「返回…」再回火噬農地", "src": ["exileui_guide"], "verified": false}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "入口"},
+          {"id": "m", "kind": "quest", "x": 35, "y": 18, "label": "巨石 ×6（分散）", "label_at": "right"},
+          {"id": "boss", "kind": "boss", "x": 60, "y": 50, "label": "希奧拉（中央）", "label_at": "below"}
+        ],
+        "edges": [["in", "m"], ["in", "boss"]],
+        "src": ["exileui_layouts", "exileui_guide"],
+        "verified": false
+      }
+    },
+    "P1_3": {
+      "layout_tips": [
+        {"text": "入口與霍爾登出口在兩端", "src": ["exileui_layouts"], "verified": true},
+        {"text": "幽暗徵兆祭壇：預兆（選做）", "src": ["exileui_guide"], "verified": false}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "入口"},
+          {"id": "out", "kind": "exit", "x": 97, "y": 50, "label": "霍爾登", "label_at": "above"}
+        ],
+        "edges": [["in", "out"]],
+        "src": ["exileui_layouts"],
+        "verified": true
+      }
+    },
+    "P1_4": {
+      "bosses": [
+        {"name": "玷污誓言．席格伯特", "name_en": "Sigbert of the Sullied Oath", "optional": false, "where": "城內（位置未確認）", "arena": "", "src": ["poe2db_zone"], "verified": false},
+        {"name": "破碎教則．戈德溫", "name_en": "Godwin of the Shattered Creed", "optional": false, "where": "城內（位置未確認）", "arena": "", "src": ["poe2db_zone"], "verified": false}
+      ],
+      "layout_tips": [
+        {"text": "狼之要塞：沿東北邊緣；霍爾登宅第：沿北側邊緣", "src": ["exileui_guide", "exileui_layouts"], "verified": true},
+        {"text": "檢查點商人（高階符文）：沿東北邊緣到橋，過橋往西南", "src": ["exileui_guide"], "verified": false}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "入口（東南）"},
+          {"id": "mr", "kind": "poi", "x": 45, "y": 70, "label": "符文商人", "label_at": "right"},
+          {"id": "wh", "kind": "exit", "x": 90, "y": 22, "label": "狼之要塞（東北）", "label_at": "left"},
+          {"id": "he", "kind": "exit", "x": 95, "y": 80, "label": "霍爾登宅第（北）", "label_at": "left"}
+        ],
+        "edges": [["in", "wh"], ["in", "he"], ["in", "mr"]],
+        "src": ["exileui_guide", "exileui_layouts"],
+        "verified": false
+      }
+    },
+    "P1_5": {
+      "bosses": [
+        {"name": "恐懼典獄長．歐斯溫", "name_en": "Oswin, the Dread Warden", "optional": false, "where": "區域盡頭（東北或西北端）", "arena": "+2 武器套裝天賦點", "src": ["poe2db_zone", "exileui_guide", "exileui_layouts"], "verified": true}
+      ],
+      "layout_tips": [
+        {"text": "打完用檢查點回霍爾登", "src": ["exileui_guide"], "verified": false}
+      ],
+      "diagram": {
+        "nodes": [
+          {"id": "in", "kind": "entrance", "x": 3, "y": 50, "label": "入口"},
+          {"id": "boss", "kind": "boss", "x": 96, "y": 50, "label": "歐斯溫", "label_at": "above"}
+        ],
+        "edges": [["in", "boss"]],
+        "src": ["exileui_layouts", "exileui_guide"],
+        "verified": true
+      }
+    },
+    "P1_6": {
+      "bosses": [
+        {"name": "沃夫里克領主", "name_en": "Thane Wulfric", "optional": false, "where": "宅第中央的競技場；先找往下一層／競技場的入口", "arena": "", "src": ["poe2db_zone", "exileui_layouts"], "verified": false},
+        {"name": "艾兒薇絲女士", "name_en": "Lady Elswyth", "optional": false, "where": "與沃夫里克同場", "arena": "", "src": ["poe2db_zone", "exileui_layouts"], "verified": false}
+      ]
+    }
+  }
+}

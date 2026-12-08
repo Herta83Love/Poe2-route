@@ -5,7 +5,7 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 from typing import Optional
 
-from .data import GuideData, Step, normalize_area_id
+from .data import GuideData, Step, ZoneMap, normalize_area_id
 from .logparse import AreaEntered, AreaGenerated, Event, LevelUp, PartyJoined, SceneSource
 
 # How far ahead a zone change may jump the route. Towns get a short window because
@@ -33,6 +33,32 @@ class View:
     npcs: list[str] = field(default_factory=list)
     class_name: Optional[str] = None
     class_tips: list[str] = field(default_factory=list)
+    zone_map: Optional[ZoneMap] = None
+
+
+MAP_DISCLAIMER = "典型佈局參考：PoE2 每次進入區域的地形都是隨機產生，請以遊戲內小地圖為準。"
+UNVERIFIED = "（未驗證）"
+
+
+def map_summary(zm: ZoneMap) -> str:
+    parts = []
+    if zm.bosses:
+        parts.append(f"頭目 {len(zm.bosses)}")
+    if zm.quest_items:
+        parts.append(f"任務物品 {len(zm.quest_items)}")
+    if zm.layout_tips:
+        parts.append(f"地形提示 {len(zm.layout_tips)}")
+    return "・".join(parts)
+
+
+def boss_line(b) -> str:
+    name = b.name + (f"（{b.name_en}）" if b.name_en else "")
+    if b.optional:
+        name += "［選打］"
+    s = f"{name}：{b.where}"
+    if b.arena:
+        s += f"；場地：{b.arena}"
+    return s
 
 
 class GuideState:
@@ -162,10 +188,26 @@ class GuideState:
             npcs=zone.npcs if zone else [],
             class_name=layer.names.get(self.lang, layer.id) if layer else None,
             class_tips=layer.tips_for(step if on_route else None, self.area_id) if layer else [],
+            zone_map=self.data.zone_map(self.area_id),
         )
 
 
-def render_text(v: View) -> str:
+def render_map_text(zm: ZoneMap) -> list[str]:
+    def mark(e) -> str:
+        return "" if e.verified else UNVERIFIED
+
+    out = [f"  [區域地圖卡] {MAP_DISCLAIMER}"]
+    out += [f"   ☠ {boss_line(b)}{mark(b)}" for b in zm.bosses]
+    out += [f"   ★ {q.item}：{q.where}{mark(q)}" for q in zm.quest_items]
+    out += [f"   ▹ {t.text}{mark(t)}" for t in zm.layout_tips]
+    if zm.diagram:
+        d = zm.diagram
+        stops = " → ".join(n.label for n in sorted(d.nodes, key=lambda n: n.x) if n.kind != "poi")
+        out.append(f"   示意（由入口往深處）：{stops}{mark(d)}")
+    return out
+
+
+def render_text(v: View, map_card: bool = True) -> str:
     """Plain-text rendering, used by headless mode and tests."""
     out = []
     head = f"[{v.act_label}] {v.zone_name}" if v.act_label else v.zone_name
@@ -190,4 +232,6 @@ def render_text(v: View) -> str:
     if v.class_tips:
         out.append(f"  [{v.class_name}]")
         out += [f"   ◆ {t}" for t in v.class_tips]
+    if map_card and v.zone_map:
+        out += render_map_text(v.zone_map)
     return "\n".join(out)

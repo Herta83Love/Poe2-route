@@ -37,6 +37,8 @@ jobs:
       - name: Smoke test exe (headless replay)
         shell: pwsh
         run: |
+          $v = Start-Process -FilePath dist\PoE2LevelingOverlay\PoE2LevelingOverlay.exe -ArgumentList '--validate' -Wait -PassThru
+          if ($v.ExitCode -ne 0) { throw "exe --validate failed with $($v.ExitCode)" }
           $p = Start-Process -FilePath dist\PoE2LevelingOverlay\PoE2LevelingOverlay.exe `
             -ArgumentList '--replay','samples\campaign-en.log','--headless','--interval','0','--settings',"$env:RUNNER_TEMP\smoke.json" `
             -Wait -PassThru
