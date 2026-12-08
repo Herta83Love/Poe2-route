@@ -223,8 +223,22 @@ class OverlayWindow(QWidget):
         for val in (1.0, 0.88, 0.75, 0.6):
             om.addAction(f"{int(val * 100)}%", lambda v=val: self._set_opacity(v))
         m.addSeparator()
+        m.addAction("市場觀察", self._open_market)
         m.addAction("結束", QApplication.instance().quit)
         return m
+
+    def _open_market(self):
+        from .market_ui import MarketWindow
+        if not hasattr(self, '_market'):
+            self._market = MarketWindow(self)
+            self._market.new_summary = self._market_notice
+        self._market.show()
+        self._market.raise_()
+        self._market.activateWindow()
+
+    def _market_notice(self, message):
+        if self.tray and QSystemTrayIcon.supportsMessages():
+            self.tray.showMessage('PoE2 市場觀察', message)
 
     def _prev(self):
         self.state.step_back()
