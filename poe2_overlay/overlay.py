@@ -5,7 +5,7 @@ from __future__ import annotations
 import html
 from typing import Callable, Optional
 
-from PySide6.QtCore import QObject, QPoint, Qt, Signal
+from PySide6.QtCore import QObject, QPoint, Qt, QTimer, Signal
 from PySide6.QtGui import QAction, QActionGroup, QColor, QFont, QIcon, QPainter, QPixmap
 from PySide6.QtWidgets import QApplication, QLabel, QMenu, QSystemTrayIcon, QVBoxLayout, QWidget
 
@@ -121,7 +121,7 @@ class OverlayWindow(QWidget):
         lay.setContentsMargins(14, 10, 14, 12)
         lay.addWidget(self.label)
         self.map_panel = ZoneMapPanel(f, self)
-        self.map_panel.toggle_requested.connect(self._toggle_map_card)
+        self.map_panel.toggle_requested.connect(self._toggle_map_card, Qt.QueuedConnection)
         lay.addWidget(self.map_panel)
 
         self.setFixedWidth(settings.width)
@@ -281,9 +281,18 @@ class OverlayWindow(QWidget):
         maps = self.state.data.maps
         self.map_panel.set_card(view.zone_map, self.settings.map_card, maps.sources if maps else {},
                                 interactive=not self.settings.click_through)
+        self._fit_height()
+        # Word-wrapped labels only know their final height after pending layout requests run.
+        QTimer.singleShot(0, self._fit_height)
+
+    def _fit_height(self) -> None:
         # adjustSize() caps top-level windows at 2/3 of the screen, which cuts off long map cards.
+        for lay in (self.map_panel.layout(), self.layout()):
+            lay.invalidate()
+            lay.activate()
         lay = self.layout()
-        lay.activate()
         h = lay.heightForWidth(self.width()) if lay.hasHeightForWidth() else lay.sizeHint().height()
-        self.resize(self.width(), max(h, lay.minimumSize().height()))
-        self.update()
+        h = max(h, lay.minimumSize().height())
+        if h != self.height():
+            self.resize(self.width(), h)
+        self.repaint()
