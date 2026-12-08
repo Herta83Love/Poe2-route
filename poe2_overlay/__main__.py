@@ -27,6 +27,8 @@ def build_arg_parser() -> argparse.ArgumentParser:
     p.add_argument("--start-step", help="從指定步驟 ID 開始，如 a4-21")
     p.add_argument("--reset", action="store_true", help="重設進度")
     p.add_argument("--unlocked", action="store_true", help="啟動時不鎖定（可拖曳）")
+    p.add_argument("--map-card", choices=("expanded", "collapsed", "hidden"),
+                   help="區域地圖卡：展開／收合／隱藏（預設沿用上次設定）")
     p.add_argument("--settings", default=None, help="設定檔路徑")
     p.add_argument("--data-dir", default=guide_data.DATA_DIR)
     p.add_argument("--validate", action="store_true", help="檢查路線資料後結束")
@@ -80,6 +82,11 @@ def main(argv=None) -> int:
     if args.validate:
         for pr in problems:
             print("問題:", pr)
+        cov = guide_data.map_coverage(gd)
+        print(f"地圖卡 {cov['cards']}/{cov['zones']} 區域（示意圖 {cov['diagrams']}）：頭目 {cov['bosses']}、"
+              f"任務物品 {cov['quest_items']}、地形提示 {cov['tips']}；未驗證 {cov['unverified']}/{cov['entries']} 筆")
+        if cov["missing"]:
+            print("尚無地圖卡：", "、".join(cov["missing"]))
         print(f"區域 {len(gd.zones)}、步驟 {len(gd.steps)}、職業 {len(gd.classes)}；"
               f"{'OK' if not problems else f'{len(problems)} 個問題'}")
         return 1 if problems else 0
@@ -92,6 +99,8 @@ def main(argv=None) -> int:
         settings.class_id = args.class_id
     if args.unlocked:
         settings.click_through = False
+    if args.map_card:
+        settings.map_card = args.map_card
 
     state = GuideState(gd, lang=settings.lang, class_id=settings.class_id)
     has_progress = bool(settings.progress) and not args.reset and not replay
@@ -150,13 +159,15 @@ def main(argv=None) -> int:
 
 
 def run_headless(state, parser, args, log_path, save) -> int:
+    map_card = args.map_card != "hidden"
+
     def on_line(line: str) -> None:
         if state.feed(parser.parse(line)):
-            print(render_text(state.view()), flush=True)
+            print(render_text(state.view(), map_card), flush=True)
             print("-" * 40, flush=True)
             save()
 
-    print(render_text(state.view()), flush=True)
+    print(render_text(state.view(), map_card), flush=True)
     if args.replay:
         ReplaySource(args.replay, on_line, speed=args.speed, max_gap=args.max_gap,
                      fixed_interval=args.interval).run()

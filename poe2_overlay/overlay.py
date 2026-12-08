@@ -5,12 +5,13 @@ from __future__ import annotations
 import html
 from typing import Callable, Optional
 
-from PySide6.QtCore import QObject, QPoint, Qt, Signal
+from PySide6.QtCore import QObject, QPoint, Qt, QTimer, Signal
 from PySide6.QtGui import QAction, QActionGroup, QColor, QFont, QIcon, QPainter, QPixmap
 from PySide6.QtWidgets import QApplication, QLabel, QMenu, QSystemTrayIcon, QVBoxLayout, QWidget
 
 from .guide import GuideState, View
 from .logparse import LineParser
+from .mapcard import MODE_NAMES, MODES, ZoneMapPanel
 from .settings import Settings
 from .winapi import apply_overlay_styles
 
@@ -119,6 +120,9 @@ class OverlayWindow(QWidget):
         lay = QVBoxLayout(self)
         lay.setContentsMargins(14, 10, 14, 12)
         lay.addWidget(self.label)
+        self.map_panel = ZoneMapPanel(f, self)
+        self.map_panel.toggle_requested.connect(self._toggle_map_card, Qt.QueuedConnection)
+        lay.addWidget(self.map_panel)
 
         self.setFixedWidth(settings.width)
         self.move(settings.x, settings.y)
@@ -205,6 +209,16 @@ class OverlayWindow(QWidget):
             a.triggered.connect(lambda _=False, c=cid: self._set_class(c))
             grp.addAction(a)
             cm.addAction(a)
+        mm = m.addMenu("區域地圖卡（典型佈局參考）")
+        mgrp = QActionGroup(mm)
+        self.map_actions = {}
+        for mode in MODES:
+            a = QAction(MODE_NAMES[mode], mm, checkable=True)
+            a.setChecked(self.settings.map_card == mode)
+            a.triggered.connect(lambda _=False, md=mode: self._set_map_card(md))
+            mgrp.addAction(a)
+            mm.addAction(a)
+            self.map_actions[mode] = a
         om = m.addMenu("透明度")
         for val in (1.0, 0.88, 0.75, 0.6):
             om.addAction(f"{int(val * 100)}%", lambda v=val: self._set_opacity(v))
@@ -239,6 +253,15 @@ class OverlayWindow(QWidget):
         self.setWindowOpacity(v)
         self._save()
 
+    def _set_map_card(self, mode: str) -> None:
+        self.settings.map_card = mode
+        if mode in self.map_actions:
+            self.map_actions[mode].setChecked(True)
+        self._changed()
+
+    def _toggle_map_card(self) -> None:
+        self._set_map_card("collapsed" if self.settings.map_card == "expanded" else "expanded")
+
     # ---- data flow ----------------------------------------------------
     def on_line(self, line: str) -> None:
         if self.state.feed(self.parser.parse(line)):
@@ -249,10 +272,27 @@ class OverlayWindow(QWidget):
         self._save()
 
     def refresh(self) -> None:
-        body = render_html(self.state.view())
+        view = self.state.view()
+        body = render_html(view)
         if not self.settings.click_through:
             body += (f"<div style='color:{COLORS['warn']};margin-top:6px'>"
                      "未鎖定：可拖曳移動，右鍵開選單。鎖定後滑鼠會穿透。</div>")
         self.label.setText(body)
-        self.adjustSize()
-        self.update()
+        maps = self.state.data.maps
+        self.map_panel.set_card(view.zone_map, self.settings.map_card, maps.sources if maps else {},
+                                interactive=not self.settings.click_through)
+        self._fit_height()
+        # Word-wrapped labels only know their final height after pending layout requests run.
+        QTimer.singleShot(0, self._fit_height)
+
+    def _fit_height(self) -> None:
+        # adjustSize() caps top-level windows at 2/3 of the screen, which cuts off long map cards.
+        for lay in (self.map_panel.layout(), self.layout()):
+            lay.invalidate()
+            lay.activate()
+        lay = self.layout()
+        h = lay.heightForWidth(self.width()) if lay.hasHeightForWidth() else lay.sizeHint().height()
+        h = max(h, lay.minimumSize().height())
+        if h != self.height():
+            self.resize(self.width(), h)
+        self.repaint()

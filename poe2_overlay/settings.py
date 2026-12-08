@@ -24,6 +24,7 @@ class Settings:
     opacity: float = 0.88
     font_size: int = 11
     click_through: bool = True
+    map_card: str = "expanded"  # expanded | collapsed | hidden
     entered_patterns: list[str] = field(default_factory=list)
     progress: dict = field(default_factory=dict)
 
