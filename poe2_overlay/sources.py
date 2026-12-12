@@ -134,9 +134,19 @@ class ReplaySource:
             self.on_done()
 
 
+def windows_game_exes(log: str) -> tuple[str, ...]:
+    if os.name != "nt":
+        return ()
+    root = os.path.dirname(os.path.dirname(os.path.abspath(log)))
+    names = ("PathOfExile.exe", "PathOfExileSteam.exe", "PathOfExile_x64.exe",
+             "PathOfExile_x64Steam.exe", "PathOfExileEGS.exe", "PathOfExile_x64EGS.exe")
+    return tuple(path for n in names if os.path.isfile(path := os.path.join(root, n)))
+
+
 def default_client_txt_candidates() -> list[str]:
     candidates = []
     for base in (r"C:\Program Files (x86)", r"C:\Program Files", r"D:\\", r"E:\\"):
+        candidates.append(os.path.join(base, "poe2", "logs", "Client.txt"))
         candidates.append(os.path.join(base, "Grinding Gear Games", "Path of Exile 2", "logs", "Client.txt"))
         candidates.append(os.path.join(base, "Steam", "steamapps", "common", "Path of Exile 2", "logs", "Client.txt"))
         candidates.append(os.path.join(base, "SteamLibrary", "steamapps", "common", "Path of Exile 2", "logs", "Client.txt"))

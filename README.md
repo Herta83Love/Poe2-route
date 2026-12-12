@@ -1,5 +1,13 @@
 # PoE2 練功導覽覆蓋層
 
+## Windows 安裝與自動更新
+
+1. 從 [GitHub Releases](https://github.com/Herta83Love/Poe2-route/releases/latest/download/setup.exe) 下載 **setup.exe**（Windows 10/11 x64），雙擊安裝。不必另外裝 Python 或 Git，也不需管理員權限。
+2. 若先前用手動安裝版，先從舊版系統匣選「結束」，之後改用新的 **PoE2 Route Overlay** 捷徑。共用的外觀設定與進度會保留。第一次開啟找不到遊戲記錄時，選擇遊戲資料夾下的 `logs\\Client.txt`。
+3. 每次更新 `main`，GitHub Actions 通過測試後發布新安裝檔。安裝版啟動後及每 6 小時檢查 GitHub Releases；只接收此專案較新的正式版本，核對 GitHub 提供的 SHA-256，並在你從系統匣結束導航後背景安裝。下一次打開就是新版。可在系統匣取消勾選「自動更新」。
+4. 更新不會重啟遊戲、修改遊戲資料、上傳 Client.txt 或重置跑章進度。便攜 ZIP 不自動更新。現有版本未做 Windows Authenticode 簽署，Windows 可能提示未知發行者；只從上述正式連結下載。
+
+
 《流亡黯道 2》劇情練功用的**唯讀**即時導覽。它只讀取遊戲的 `Client.txt` 記錄檔來判斷你目前在哪個區域，然後用一個置頂、半透明、滑鼠可穿透的小視窗顯示：
 
 - 這個區域要做什麼（主線目標、選做獎勵、下一站）

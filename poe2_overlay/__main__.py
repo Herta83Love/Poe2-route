@@ -6,12 +6,13 @@ import argparse
 import os
 import sys
 import threading
+from pathlib import Path
 
 from . import data as guide_data
 from .guide import GuideState, render_text
 from .logparse import AreaGenerated, LevelUp, LineParser
 from .settings import Settings, default_settings_path
-from .sources import LogTailer, ReplaySource, find_client_txt, read_tail_lines
+from .sources import LogTailer, ReplaySource, find_client_txt, read_tail_lines, windows_game_exes
 
 
 def build_arg_parser() -> argparse.ArgumentParser:
@@ -92,6 +93,10 @@ def main(argv=None) -> int:
         return 1 if problems else 0
 
     replay = bool(args.replay)
+    from . import update
+    installed = update.installed_version() if not (replay or args.headless or args.settings) else None
+    if installed and not update.acquire_app_mutex():
+        return 0
     settings_path = args.settings or (os.path.join(os.path.dirname(default_settings_path()), "replay.json")
                                       if replay else default_settings_path())
     settings = Settings.load(settings_path)
@@ -139,13 +144,59 @@ def main(argv=None) -> int:
     if args.headless:
         return run_headless(state, parser, args, log_path, save)
 
+    from PySide6.QtCore import QObject, QTimer, Signal
     from PySide6.QtWidgets import QApplication
     from .overlay import OverlayWindow
 
     app = QApplication.instance() or QApplication(sys.argv[:1])
     app.setQuitOnLastWindowClosed(False)
-    win = OverlayWindow(state, settings, save, parser, title_suffix="（重播）" if replay else "")
-    win.show()
+    game_exes = windows_game_exes(log_path) if log_path else ()
+    win = OverlayWindow(state, settings, save, parser,
+                        title_suffix="（重播）" if replay else "", game_exes=game_exes)
+    win.sync_visibility()
+    pending = None
+    if installed:
+        class UpdateBridge(QObject):
+            result = Signal(object)
+
+        bridge = UpdateBridge(app)
+        checking = False
+        check_timer = QTimer(app)
+
+        def receive(result):
+            nonlocal pending, checking
+            checking = False
+            if settings.auto_update:
+                pending = result
+                if pending and win.tray:
+                    win.tray.showMessage("PoE2 跑章導航", "新版已下載，退出導航時會自動安裝。")
+
+        def check():
+            nonlocal checking
+            if settings.auto_update and not checking and not pending:
+                checking = True
+                cache = Path(default_settings_path()).parent / "updates"
+                update.check_in_background(installed, cache, bridge.result.emit)
+
+        def toggle(enabled):
+            nonlocal pending
+            settings.auto_update = enabled
+            if not enabled:
+                pending = None
+            save()
+            if enabled:
+                check()
+
+        bridge.result.connect(receive)
+        from PySide6.QtGui import QAction
+        auto = QAction("自動更新", win.menu)
+        win.menu.insertAction(win.menu.actions()[-1], auto)
+        auto.setCheckable(True)
+        auto.setChecked(settings.auto_update)
+        auto.toggled.connect(toggle)
+        check_timer.timeout.connect(check)
+        check_timer.start(6 * 60 * 60 * 1000)
+        QTimer.singleShot(3000, check)
     if replay:
         src = ReplaySource(args.replay, win.bridge.line.emit, speed=args.speed, max_gap=args.max_gap,
                            fixed_interval=args.interval, on_done=win.bridge.done.emit)
@@ -155,6 +206,8 @@ def main(argv=None) -> int:
     rc = app.exec()
     src.stop()
     save()
+    if pending and settings.auto_update and rc == 0:
+        update.launch_installer(*pending, restart=False)
     return rc
 
 

@@ -238,6 +238,12 @@ class ZoneMapPanel(QWidget):
         lay.addWidget(self.body)
         self.zone_map: Optional[ZoneMap] = None
 
+    def set_text_font(self, font: QFont) -> None:
+        self.header.setFont(font)
+        body_font = QFont(font)
+        body_font.setPointSize(max(8, font.pointSize() - 1))
+        self.body.setFont(body_font)
+
     def set_card(self, zm: Optional[ZoneMap], mode: str, sources: dict, interactive: bool) -> None:
         self.zone_map = zm
         if zm is None or mode == "hidden":

@@ -56,7 +56,7 @@ def main() -> int:
 
     shutil.copytree("data", os.path.join(dist, "data"))
     shutil.copytree("samples", os.path.join(dist, "samples"))
-    for fn in ("README.md", "CREDITS.md"):
+    for fn in ("README.md", "CREDITS.md", "MARKET.md"):
         shutil.copy(fn, dist)
     archive = shutil.make_archive(os.path.join("dist", NAME), "zip", "dist", NAME)
     print(f"built {dist} and {archive}")

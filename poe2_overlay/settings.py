@@ -21,9 +21,12 @@ class Settings:
     x: int = 40
     y: int = 120
     width: int = 420
+    auto_update: bool = True
+    height: int = 0  # auto-fit when zero
     opacity: float = 0.88
-    font_size: int = 11
+    font_size: int = 14
     click_through: bool = True
+    panel_collapsed: bool = False
     map_card: str = "expanded"  # expanded | collapsed | hidden
     entered_patterns: list[str] = field(default_factory=list)
     progress: dict = field(default_factory=dict)
