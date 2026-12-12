@@ -47,7 +47,7 @@ jobs:
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: PoE2Route-setup
-          path: dist/installer/setup.exe
+          path: dist/installer/PoE2RouteSetup.exe
           if-no-files-found: error
 
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
@@ -89,12 +89,12 @@ jobs:
             echo "This run already published its release."
             exit 0
           elif [ "$status" = true ]; then
-            gh release upload "$TAG" release/setup.exe --clobber
+            gh release upload "$TAG" release/PoE2RouteSetup.exe --clobber
           else
-            gh release create "$TAG" release/setup.exe --draft --target "$GITHUB_SHA" \
+            gh release create "$TAG" release/PoE2RouteSetup.exe --draft --target "$GITHUB_SHA" \
               --title "PoE2 Route Overlay $TAG" --notes "Windows x64 setup. Built and tested from $GITHUB_SHA."
           fi
-          expected="sha256:$(sha256sum release/setup.exe | cut -d' ' -f1)"
-          digest=$(gh api "repos/$GH_REPO/releases" --jq ".[] | select(.tag_name == \"$TAG\") | .assets[] | select(.name == \"setup.exe\") | .digest")
+          expected="sha256:$(sha256sum release/PoE2RouteSetup.exe | cut -d' ' -f1)"
+          digest=$(gh api "repos/$GH_REPO/releases" --jq ".[] | select(.tag_name == \"$TAG\") | .assets[] | select(.name == \"PoE2RouteSetup.exe\") | .digest")
           test "$digest" = "$expected"
           gh release edit "$TAG" --draft=false --latest

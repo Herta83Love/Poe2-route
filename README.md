@@ -2,7 +2,7 @@
 
 ## Windows 安裝與自動更新
 
-1. 從 [GitHub Releases](https://github.com/Herta83Love/Poe2-route/releases/latest/download/setup.exe) 下載 **setup.exe**（Windows 10/11 x64），雙擊安裝。不必另外裝 Python 或 Git，也不需管理員權限。
+1. 從 [GitHub Releases](https://github.com/Herta83Love/Poe2-route/releases/latest/download/PoE2RouteSetup.exe) 下載 **PoE2RouteSetup.exe**（Windows 10/11 x64），雙擊安裝。不必另外裝 Python 或 Git，也不需管理員權限。
 2. 若先前用手動安裝版，先從舊版系統匣選「結束」，之後改用新的 **PoE2 Route Overlay** 捷徑。共用的外觀設定與進度會保留。第一次開啟找不到遊戲記錄時，選擇遊戲資料夾下的 `logs\\Client.txt`。
 3. 每次更新 `main`，GitHub Actions 通過測試後發布新安裝檔。安裝版啟動後及每 6 小時檢查 GitHub Releases；只接收此專案較新的正式版本，核對 GitHub 提供的 SHA-256，並在你從系統匣結束導航後背景安裝。下一次打開就是新版。可在系統匣取消勾選「自動更新」。
 4. 更新不會重啟遊戲、修改遊戲資料、上傳 Client.txt 或重置跑章進度。便攜 ZIP 不自動更新。現有版本未做 Windows Authenticode 簽署，Windows 可能提示未知發行者；只從上述正式連結下載。

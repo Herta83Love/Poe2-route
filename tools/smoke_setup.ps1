@@ -4,7 +4,7 @@ $stage = Join-Path $(if ($env:RUNNER_TEMP) {$env:RUNNER_TEMP} else {$env:TEMP}) 
 $null = New-Item -ItemType Directory -Path $stage
 $env:APPDATA = Join-Path $stage config
 $install = Join-Path $stage app
-$setup = (Resolve-Path 'dist\installer\setup.exe').Path
+$setup = (Resolve-Path 'dist\installer\PoE2RouteSetup.exe').Path
 $sample = (Resolve-Path 'samples\campaign-en.log').Path
 function Run($file, $arguments) {
     $p = Start-Process -FilePath $file -ArgumentList $arguments -WindowStyle Hidden -Wait -PassThru

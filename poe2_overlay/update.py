@@ -22,7 +22,7 @@ REPO = "Herta83Love/Poe2-route"
 APP_MUTEX = r"Local\PoE2RouteInstalled"
 LATEST = f"https://api.github.com/repos/{REPO}/releases/latest"
 MAX_INSTALLER = 180 * 1024 * 1024
-ASSET = "setup.exe"
+ASSET = "PoE2RouteSetup.exe"
 VERSION = re.compile(r"(0|[1-9][0-9]{0,4})\.(0|[1-9][0-9]{0,4})\.(0|[1-9][0-9]{0,4})")
 TRUSTED_HOSTS = {"api.github.com", "github.com", "release-assets.githubusercontent.com",
                  "objects.githubusercontent.com"}

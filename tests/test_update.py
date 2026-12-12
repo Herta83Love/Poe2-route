@@ -8,8 +8,8 @@ from poe2_overlay import update
 
 def release_json(**asset_changes):
     data = b"test installer"
-    asset = {"name": "setup.exe", "state": "uploaded", "size": len(data),
-             "browser_download_url": f"https://github.com/{update.REPO}/releases/download/v0.2.10/setup.exe",
+    asset = {"name": "PoE2RouteSetup.exe", "state": "uploaded", "size": len(data),
+             "browser_download_url": f"https://github.com/{update.REPO}/releases/download/v0.2.10/PoE2RouteSetup.exe",
              "digest": "sha256:" + hashlib.sha256(data).hexdigest()}
     asset.update(asset_changes)
     return {"tag_name": "v0.2.10", "draft": False, "prerelease": False, "assets": [asset]}, data
@@ -26,7 +26,7 @@ def test_only_newer_complete_stable_project_release():
 
 @pytest.mark.parametrize("changes", [
     {"digest": None}, {"size": update.MAX_INSTALLER + 1}, {"name": "other.exe"},
-    {"browser_download_url": "https://github.com/other/project/releases/download/v0.2.10/setup.exe"},
+    {"browser_download_url": "https://github.com/other/project/releases/download/v0.2.10/PoE2RouteSetup.exe"},
 ])
 def test_rejects_wrong_assets(changes):
     info, _ = release_json(**changes)
