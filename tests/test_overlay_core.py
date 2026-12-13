@@ -41,7 +41,7 @@ def test_data_is_consistent():
     act1 = {s.area for s in GD.steps if s.act == 1}
     assert {"G1_1", "G1_TOWN", "G1_15"} <= act1
     assert {s.act for s in GD.steps} == {1, 2, 3, 4, 5, 6}
-    assert GD.act_label(5) == "間歇"
+    assert GD.act_label(5) == "舊間歇（0.5.x）"
 
 
 def test_route_advances_and_town_tasks():
@@ -160,3 +160,25 @@ def test_tailer_reads_appended_lines_and_handles_truncation(tmp_path):
     t.poll_once()
     assert got[-1] == "new"
     assert read_tail_lines(str(f)) == ["new"]
+
+
+def test_recorded_act1_shortcuts_advance_the_navigation():
+    from poe2_overlay.guide import GuideState
+    state = GuideState(GD)
+    assert state.jump_to_step("a1-06")
+    state.enter("G1_4")
+    assert state.view().step.id == "a1-08"
+    state.enter("G1_6")
+    assert state.view().step.id == "a1-10"
+    assert state.jump_to_step("a1-20")
+    state.enter("G1_14")
+    assert state.view().step.id == "a1-26"
+
+
+def test_act4_transition_does_not_direct_players_into_old_interludes():
+    from poe2_overlay.guide import GuideState
+    state = GuideState(GD)
+    assert state.jump_to_step("a4-24")
+    view = state.view()
+    assert view.next_zone_name is None
+    assert "第 5 章" in view.step.title

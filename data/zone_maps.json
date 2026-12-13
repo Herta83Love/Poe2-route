@@ -159,7 +159,7 @@
       ],
       "layout_tips": [
         {"text": "狹長蜿蜒的單線區域，出口（不朽帝國之墓）在最遠端", "src": ["poe2db_topology", "poe2db_guide"], "verified": true},
-        {"text": "開頭樹根擋路：與烏娜對話，觸碰檢查點可跳過", "src": ["exileui_guide"], "verified": false}
+        {"text": "入口根鬚擋路時，依遊戲的烏娜任務追蹤處理；到達檢查點不等於通過根鬚", "src": ["exileui_guide"], "verified": false}
       ],
       "diagram": {
         "nodes": [
